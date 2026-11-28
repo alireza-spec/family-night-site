@@ -9906,6 +9906,13 @@ function fnPlayerTrySidecar() {
     }
   } catch (e) {}
   var cands = fnPlayerSubCandidates(p.play_url || '');
+  /* FN-SUB-URL v1 (2026-11-29): muxed-subtitle rows — the Persian track
+     lives INSIDE the mkv (ffprobe: subrip, per/fa). Browsers never expose
+     MKV-embedded subtitle tracks via video.textTracks, so fnPlayerCheckInband
+     can never find them, and no separate .srt exists at the source. The
+     extracted .srt is hosted with the archive (Pages, ACAO:*) and wired to
+     the row as p.sub_url; it is tried FIRST, before the derived candidates. */
+  if (p.sub_url) cands.unshift(p.sub_url);
   if (!cands.length) { FNP.subState = 'failed'; fnPlayerPaintSubMenu(); return; }
   FNP.subState = 'loading'; fnPlayerPaintSubMenu();
   var i = 0;
