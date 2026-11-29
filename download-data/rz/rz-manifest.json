@@ -2,18 +2,18 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 14873,
- "live_base_head": "1141fcb1790ee8cb2bb3518c4fae550163afba00 (5h run 20261129T145735Z; H3 max #14868 verified from live files, RZ part-1 max #14458)",
- "generated": "2026-11-29 (RezFlix 5-hourly run 20261129T145735Z — merge of 5 new RZ movies #14869 Midori 1992, #14870 Barbara Forever 2026, #14871 The Scout 2025, #14872 Anbil Avan 2026, #14873 Hexed 2026 (11 links total); +4 trailer keys; encode completion Clayface #98 part 1 (+3 RZ SoftSub HC HDRip links, +3 play rows on n:98); no manifest drift; cumulative base: 2026-11-22 RezFlix series full extraction, 2000s)",
+ "end_num": 14877,
+ "live_base_head": "28aecfd768312511d2e9a7a0229e9b4a00c86aea (5h run 20261129T170216Z; H3 max verified from live files)",
+ "generated": "2026-11-29 (RezFlix 5-hourly run 20261129T170216Z — merge of 4 new RZ titles #14874 Ef: A Tale Of Memories & Melodies 2007 (72 links, series), #14875 Rough Diamonds 2023 (23 links, series), #14876 The Shining 1997 (3 links, series), #14877 White Snail 2026 (3 links, movie); +1 trailer key movie:1318811; no completions; no manifest drift)",
  "counts": {
-  "total_titles": 651,
-  "movies": 67,
-  "series": 584,
-  "total_links": 44370,
+  "total_titles": 655,
+  "movies": 68,
+  "series": 587,
+  "total_links": 44471,
   "by_year": {
    "2024": 3,
-   "2026": 56,
-   "2023": 2,
+   "2026": 57,
+   "2023": 3,
    "2025": 12,
    "2014": 3,
    "1955": 2,
@@ -51,9 +51,9 @@
    "1993": 7,
    "1994": 10,
    "2020": 1,
-   "2007": 49,
+   "2007": 50,
    "2017": 4,
-   "1997": 6,
+   "1997": 7,
    "1996": 15,
    "1995": 10,
    "1999": 12,
@@ -78,10 +78,10 @@
    "2012": 1
   },
   "by_quality": {
-   "720p": 21596,
-   "1080p": 3626,
+   "720p": 21629,
+   "1080p": 3658,
    "540p": 292,
-   "480p": 14402,
+   "480p": 14438,
    "CAM 1080p": 118,
    "CAM 720p": 36,
    "Cam 1080p": 1,
@@ -7262,6 +7262,50 @@
    "quality": "CAM 1080p,CAM 720p",
    "rezflix_id": 36253,
    "identity_note": "MANUALLY resolved (check script queued it on the full feed title incl. the Persian suffix): suffix '( نسخه پرده ای )' stripped per DESIGN §5; TMDB 1538497 / tt38077943, years feed 2026 / TMDB 2026 / OMDb 2026; directors Jason Hand / Fawn Veerasunthorn / Josie Trinidad match TMDB; release 2026-11-25; origin US/CA. Persian name طلسم شده (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («818 مگابایت + 1.51 گیگابایت», quality line «720-----1080 پرده ای», in order): CAM 1080p 1.51 GB, CAM 720p 818 MB. Encoder Simba from filename."
+  },
+  {
+   "title": "Ef: A Tale Of Memories & Melodies",
+   "tmdb": 27866,
+   "imdb": "tt1132203",
+   "year": 2007,
+   "num": 14874,
+   "links": 72,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36217,
+   "identity_note": "Check-script resolved: TMDB 27866 / tt1132203, years feed 2008 / TMDB 2007 / OMDb 2007; first_air 2007-10-06, 2 seasons x 12 eps; origin JP. ONE TMDB entry covers both seasons; feed title names season 2 ('Melodies') but the record covers both — files parsed S01/S02 from filenames (puller 'قسمت N' labels conflate seasons). Section SoftSub per live RZ precedent (3,145 SigmaFa files w/o '.SoftSub.' in filename sit in SoftSub sections, e.g. #12781 The Muppet Show, same 1Softsub URL folder). Sizes per-episode from the feed حجم lines (480 100 MB, 720 210 MB, 1080 480 MB). Persian name اِف: داستانی از خاطرات و نغمه‌ها (feed description «نام پارسی»).. Encoder SigmaFa from filename."
+  },
+  {
+   "title": "Rough Diamonds",
+   "tmdb": 223668,
+   "imdb": "tt15469192",
+   "year": 2023,
+   "num": 14875,
+   "links": 23,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36218,
+   "identity_note": "Check-script resolved: TMDB 223668 / tt15469192, years feed 2023 / TMDB 2023 / OMDb 2023; first_air 2023-04-21, 1 season x 8 eps; origin BE. Feed lists 24 sources but S01E08 720p appears TWICE with the identical URL — 23 unique links merged. Sizes per-episode from the feed حجم lines (480 200 MB, 720 420 MB, 1080 998 MB). Persian name الماس‌های نتراشیده (feed description «نام پارسی»).. Encoder SigmaFa from filename."
+  },
+  {
+   "title": "The Shining",
+   "tmdb": 1867,
+   "imdb": "tt0118460",
+   "year": 1997,
+   "num": 14876,
+   "links": 3,
+   "quality": "480p",
+   "rezflix_id": 36219,
+   "identity_note": "Check-script resolved: TMDB 1867 / tt0118460, years feed 1997 / TMDB 1997 / OMDb 1997; first_air 1997-04-27, 3 eps; origin US. Size per-episode from the feed حجم line (480 380 MB). Persian name درخشش (feed description «نام پارسی»).. Encoder SigmaFa from filename."
+  },
+  {
+   "title": "White Snail",
+   "tmdb": 1318811,
+   "imdb": "tt36558094",
+   "year": 2026,
+   "num": 14877,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36254,
+   "identity_note": "Check-script resolved: TMDB 1318811 / tt36558094, years feed 2025 / TMDB 2026 / OMDb 2026 (feed+OMDb agree on 2026 — H3 year 2026); release 2026-01-23; origin DE/AT. Sizes from the feed حجم line (480 556 MB, 720 1 GB, 1080 2 GB, quality line in order). Teaser -> trailer key movie:1318811. Persian name حلزون سفید (feed description «نام پارسی»).. Encoder ZarFilm from filename."
   }
  ],
  "trailer_keys_added": [
@@ -7360,7 +7404,8 @@
   "movie:53064",
   "movie:1403519",
   "movie:1431738",
-  "movie:1538497"
+  "movie:1538497",
+  "movie:1318811"
  ],
  "queued_titles": [
   {
