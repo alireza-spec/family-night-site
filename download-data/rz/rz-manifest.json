@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 14458,
- "live_base_head": "cc143ea6a6b84639ce8d9f5a56e2e8e59ddf9ef8 (5h run 20261128T195950Z; H3 max #14457 verified from live files, RZ part-1 max #14457)",
- "generated": "2026-11-28 (RezFlix 5-hourly run 20261128T195950Z — merge of 1 new RZ movie #14458 Ghosts: The Possession of Button House (movie 2026, 720p + 1080p SoftSub WEBRip, 2 links); 1 teaser (trailer key movie:1643567); no sizes (none in the feed description); no completion; no manifest drift; cumulative base: 2026-11-22 RezFlix series full extraction, 2000s)",
+ "end_num": 14873,
+ "live_base_head": "1141fcb1790ee8cb2bb3518c4fae550163afba00 (5h run 20261129T145735Z; H3 max #14868 verified from live files, RZ part-1 max #14458)",
+ "generated": "2026-11-29 (RezFlix 5-hourly run 20261129T145735Z — merge of 5 new RZ movies #14869 Midori 1992, #14870 Barbara Forever 2026, #14871 The Scout 2025, #14872 Anbil Avan 2026, #14873 Hexed 2026 (11 links total); +4 trailer keys; encode completion Clayface #98 part 1 (+3 RZ SoftSub HC HDRip links, +3 play rows on n:98); no manifest drift; cumulative base: 2026-11-22 RezFlix series full extraction, 2000s)",
  "counts": {
-  "total_titles": 646,
-  "movies": 62,
+  "total_titles": 651,
+  "movies": 67,
   "series": 584,
-  "total_links": 44300,
+  "total_links": 44370,
   "by_year": {
    "2024": 3,
-   "2026": 53,
+   "2026": 56,
    "2023": 2,
-   "2025": 11,
+   "2025": 12,
    "2014": 3,
    "1955": 2,
    "1960": 3,
@@ -47,7 +47,7 @@
    "1990": 7,
    "1998": 19,
    "1991": 5,
-   "1992": 4,
+   "1992": 5,
    "1993": 7,
    "1994": 10,
    "2020": 1,
@@ -78,16 +78,16 @@
    "2012": 1
   },
   "by_quality": {
-   "720p": 21587,
-   "1080p": 3619,
+   "720p": 21596,
+   "1080p": 3626,
    "540p": 292,
-   "480p": 14397,
-   "CAM 1080p": 117,
-   "CAM 720p": 35,
+   "480p": 14402,
+   "CAM 1080p": 118,
+   "CAM 720p": 36,
    "Cam 1080p": 1,
-   "WEB-DL 1080p": 68,
-   "WEB-DL 720p": 68,
-   "WEB-DL 480p": 17,
+   "WEB-DL 1080p": 80,
+   "WEB-DL 720p": 81,
+   "WEB-DL 480p": 27,
    "720p x265": 1067,
    "544p": 140,
    "576p": 181,
@@ -97,8 +97,8 @@
    "360p": 8,
    "HDCAM 720p": 1,
    "HDCAM 1080p": 1,
-   "WEB-DL 1080p 10bit x265": 4,
-   "WEB-DL 720p 10bit x265": 4
+   "WEB-DL 1080p 10bit x265": 10,
+   "WEB-DL 720p 10bit x265": 10
   }
  },
  "films": [
@@ -185,7 +185,7 @@
    "imdb": "tt48685065",
    "year": 2026,
    "num": 12663,
-   "links": 6,
+   "links": 8,
    "quality": "480p,720p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
@@ -6862,7 +6862,7 @@
    "imdb": "tt18224594",
    "year": 2026,
    "num": 13952,
-   "links": 49,
+   "links": 74,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36164,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt18224594). Persian name بلید رانر 2099 (feed description, verified vs synopsis). Series: single episode S01E01, SoftSub, no per-episode sizes (RZ series precedent)."
@@ -7016,7 +7016,7 @@
    "imdb": "tt36843594",
    "year": 2026,
    "num": 14294,
-   "links": 32,
+   "links": 62,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 1080p 10bit x265,WEB-DL 480p,WEB-DL 720p,WEB-DL 720p 10bit x265",
    "rezflix_id": 36191,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt36843594). Persian name حفاری (feed description). Sizes are RANGES across episodes (480: 142-147 MB, 720: 393-406 MB, 1080: 655-675 MB) — no per-file sizes, size_bytes null. Encoder ValaMovie from filename (-ValaMovie.SoftSub). Trailer tv:290826 is the /tizer/ teaser (trailer slot only)."
@@ -7082,8 +7082,8 @@
    "imdb": "tt42576213",
    "year": 2026,
    "num": 14388,
-   "links": 2,
-   "quality": "480p,720p",
+   "links": 4,
+   "quality": "480p,720p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36202,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt42576213). Persian name کنار گذاشته شده 3 بازی پایانی (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («385 + 728 مگابایت», quality line «480------720», in order): 480p 385 MB, 720p 728 MB. Encoder Simba from filename."
   },
@@ -7207,6 +7207,61 @@
    "quality": "1080p,720p",
    "rezflix_id": 36244,
    "identity_note": "Parent-run resolved identity: TMDB 1643567 / tt40311603, years feed 2026 / TMDB 2026 / OMDb 2026 (all three agree); TMDB title 'Ghosts: The Possession of Button House', release_date 2026-10-23, origin GB, popularity 18.8509, votes 29, no fa poster. No sizes: the feed description carries no per-file size for this title — never guessed. Encoder Simba per task instruction (feed encoder field, trailing .simba token); generic encoder_of() would say YTS (7 Dogs precedent #14427)."
+  },
+  {
+   "title": "Midori",
+   "tmdb": 53064,
+   "imdb": "tt0930902",
+   "year": 1992,
+   "num": 14869,
+   "links": 1,
+   "quality": "720p",
+   "rezflix_id": 36249,
+   "identity_note": "Check-script resolved: TMDB 53064 / tt0930902, years feed 1992 / TMDB 1992 / OMDb 1992; release 1992-05-02; origin JP. Persian name میدوری (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («697 مگابایت», quality line «720», in order): 720p 697 MB. Encoder ZarFilm from filename."
+  },
+  {
+   "title": "Barbara Forever",
+   "tmdb": 1596326,
+   "imdb": "tt39150008",
+   "year": 2026,
+   "num": 14870,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36250,
+   "identity_note": "Check-script resolved: TMDB 1596326 / tt39150008, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-09-04; origin US. Persian name باربارا برای همیشه (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («906 مگابایت + 1.7 گیگابایت», quality line «720-------1080», in order): 1080p 1.7 GB, 720p 906 MB. Encoder Simba from filename."
+  },
+  {
+   "title": "The Scout",
+   "tmdb": 1403519,
+   "imdb": "tt36590599",
+   "year": 2025,
+   "num": 14871,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36251,
+   "identity_note": "Check-script resolved: TMDB 1403519 / tt36590599, years feed 2025 / TMDB 2026 / OMDb 2025 (feed+OMDb agree on 2025); TMDB release 2026-09-25; origin US. Persian name دیده‌ بان (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («449 + 817 مگابایت + 1.64 گیگابایت», quality line «480-------720-----1080», in order): 1080p 1.64 GB, 480p 449 MB, 720p 817 MB. Encoder YTS from filename."
+  },
+  {
+   "title": "Anbil Avan",
+   "tmdb": 1431738,
+   "imdb": "tt35682855",
+   "year": 2026,
+   "num": 14872,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36252,
+   "identity_note": "Check-script resolved: TMDB 1431738 / tt35682855, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-10-02; origin IN; Tamil. Persian name اون عاشقه (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («754 مگابایت + 1.5 گیگابایت + 2.5 گیگابایت», quality line «480------720-------1080», in order): 1080p 2.5 GB, 480p 754 MB, 720p 1.5 GB. Encoder RezFlix from filename."
+  },
+  {
+   "title": "Hexed",
+   "tmdb": 1538497,
+   "imdb": "tt38077943",
+   "year": 2026,
+   "num": 14873,
+   "links": 2,
+   "quality": "CAM 1080p,CAM 720p",
+   "rezflix_id": 36253,
+   "identity_note": "MANUALLY resolved (check script queued it on the full feed title incl. the Persian suffix): suffix '( نسخه پرده ای )' stripped per DESIGN §5; TMDB 1538497 / tt38077943, years feed 2026 / TMDB 2026 / OMDb 2026; directors Jason Hand / Fawn Veerasunthorn / Josie Trinidad match TMDB; release 2026-11-25; origin US/CA. Persian name طلسم شده (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («818 مگابایت + 1.51 گیگابایت», quality line «720-----1080 پرده ای», in order): CAM 1080p 1.51 GB, CAM 720p 818 MB. Encoder Simba from filename."
   }
  ],
  "trailer_keys_added": [
@@ -7301,7 +7356,11 @@
   "movie:1078822",
   "movie:114789",
   "movie:1316427",
-  "movie:1643567"
+  "movie:1643567",
+  "movie:53064",
+  "movie:1403519",
+  "movie:1431738",
+  "movie:1538497"
  ],
  "queued_titles": [
   {
@@ -7519,6 +7578,60 @@
     "480p": 1
    },
    "note": "parallel encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality/subset attribution from the live play rows"
+  },
+  {
+   "num": 12663,
+   "title": "Çiçekçi Kız",
+   "imdb": "tt48685065",
+   "links_before": 6,
+   "links_after": 8,
+   "added_quality": {
+    "720p": 2
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 13952,
+   "title": "Blade Runner 2099",
+   "imdb": "tt18224594",
+   "links_before": 49,
+   "links_after": 74,
+   "added_quality": {
+    "1080p": 4,
+    "480p": 3,
+    "720p": 3,
+    "WEB-DL 1080p": 6,
+    "WEB-DL 480p": 3,
+    "WEB-DL 720p": 6
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 14294,
+   "title": "Dig",
+   "imdb": "tt36843594",
+   "links_before": 32,
+   "links_after": 62,
+   "added_quality": {
+    "WEB-DL 1080p": 6,
+    "WEB-DL 1080p 10bit x265": 6,
+    "WEB-DL 480p": 6,
+    "WEB-DL 720p": 6,
+    "WEB-DL 720p 10bit x265": 6
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 14388,
+   "title": "Sidelined 3 End Game",
+   "imdb": "tt42576213",
+   "links_before": 2,
+   "links_after": 4,
+   "added_quality": {
+    "WEB-DL 480p": 1,
+    "WEB-DL 720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
   }
  ]
 }

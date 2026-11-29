@@ -97933,6 +97933,48 @@
     "season": null,
     "size_bytes": null,
     "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.cdn.146.dl150m.info/film1/Clayface.2026.1080p.HC.HDRip.6CH.YIFY.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": 1040187392,
+    "size_text": "992 MB"
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.cdn.146.dl150m.info/film1/Clayface.2026.720p.HC.HDRip.YIFY.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": 2147483648,
+    "size_text": "2 GB"
+   },
+   {
+    "encoder": "PSA",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.cdn.146.dl150m.info/film1/Clayface.2026.iNTERNAL.720p.10bit.HC.HDRip.x265.PSA.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p x265",
+    "quality_label": "720p x265",
+    "season": null,
+    "size_bytes": 686817280,
+    "size_text": "655 MB"
    }
   ],
   "title": "Clayface",
