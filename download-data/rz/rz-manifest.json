@@ -2,16 +2,16 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 14891,
- "live_base_head": "0358e4c76fc4af0788a90f9e0cbb17e7f66a7b8d (5h run 20261130T065724Z; H3 max verified from live files)",
- "generated": "2026-11-30 (RezFlix 5-hourly run 20261130T065724Z — merge of 3 new RZ titles #14889 The Child 2026 (2 links, movie), #14890 Three Too Many 2026 (2 links, movie), #14891 Learning You 2026 (2 links, movie); +3 trailer keys movie:1506401, movie:1498036, movie:1584260; no completions; no manifest drift)",
+ "end_num": 14892,
+ "live_base_head": "1fd35845b29d3b089bb75339c90074d45c614e60 (5h run 20261130T065724Z; H3 max verified from live files)",
+ "generated": "2026-11-30 (RezFlix 5-hourly run 20261130T095721Z — merge of 1 new RZ title #14892 Greatest Cartoons of the Golden Era Vol 4 2024 (2 links, movie); no trailer keys; no completions; no manifest drift)",
  "counts": {
-  "total_titles": 662,
-  "movies": 71,
+  "total_titles": 663,
+  "movies": 72,
   "series": 591,
-  "total_links": 44618,
+  "total_links": 44620,
   "by_year": {
-   "2024": 3,
+   "2024": 4,
    "2026": 61,
    "2023": 3,
    "2025": 13,
@@ -78,8 +78,8 @@
    "2012": 1
   },
   "by_quality": {
-   "720p": 21679,
-   "1080p": 3707,
+   "720p": 21680,
+   "1080p": 3708,
    "540p": 292,
    "480p": 14483,
    "CAM 1080p": 118,
@@ -7383,6 +7383,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36259,
    "identity_note": "Check-script resolved: TMDB 1584260 / tt31956292, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-01-16; origin US; popularity 1.66, votes 1. Sizes from the feed حجم line (720 812 MB, 1080 1.48 GB, quality line in order). Teaser -> trailer key movie:1584260. Persian name آموختن تو (feed description «نام پارسی»).. Encoder YTS from filename."
+  },
+  {
+   "title": "Greatest Cartoons of the Golden Era Vol 4",
+   "tmdb": 1321729,
+   "imdb": "tt32034074",
+   "year": 2024,
+   "num": 14892,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36262,
+   "identity_note": "Check-script resolved: TMDB 1321729 / tt32034074, years feed 2024 / TMDB 2024 / OMDb 2024; release 2024-04-06; origin US; popularity 0.28, votes 1. Sizes from the feed حجم line (720 440 MB, 1080 832 MB, quality line in order). No teaser, no trailer key. Persian name بزرگترین کارتون های دوران طلایی جلد 4 (feed description «نام پارسی»).. Encoder 9Movie from filename."
   }
  ],
  "trailer_keys_added": [
