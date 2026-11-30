@@ -2,18 +2,18 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15022,
- "live_base_head": "e592cd6bcae3175b4bd2c5da5a8703bac887539a (5h run 20261130T155947Z; H3 max verified from live files)",
- "generated": "2026-11-30 (RezFlix 5-hourly run 20261130T155947Z — merge of 1 new RZ title #15022 Between Love and Hate 2006 (3 links, movie); no trailer keys; Whalefall 2026 completion in part 1 (#164: CAM 2 links removed, 4 SoftSub links added) is NOT an RZ-manifest title; no manifest drift)",
+ "end_num": 15024,
+ "live_base_head": "9ee5efb952238cf597e5be4de10497f1250c74b7 (5h run 20261130T205718Z; H3 max verified from live files)",
+ "generated": "2026-12-01 (RezFlix 5-hourly run 20261130T205718Z — merge of 2 new RZ series #15023 The Last Alaskans 2015 (105 links) + #15024 Escaping Twin Flames 2023 (9 links); no trailer keys; feed id 36226 Crime 2021 has 0 sources — not merged; no manifest drift)",
  "counts": {
-  "total_titles": 666,
+  "total_titles": 668,
   "movies": 75,
-  "series": 591,
-  "total_links": 44630,
+  "series": 593,
+  "total_links": 44744,
   "by_year": {
    "2024": 4,
    "2026": 63,
-   "2023": 3,
+   "2023": 4,
    "2025": 13,
    "2014": 3,
    "1955": 2,
@@ -33,7 +33,7 @@
    "1977": 6,
    "1978": 4,
    "1979": 3,
-   "2015": 4,
+   "2015": 5,
    "1980": 2,
    "1981": 6,
    "1982": 7,
@@ -78,10 +78,10 @@
    "2012": 1
   },
   "by_quality": {
-   "720p": 21683,
-   "1080p": 3711,
+   "720p": 21721,
+   "1080p": 3749,
    "540p": 292,
-   "480p": 14487,
+   "480p": 14525,
    "CAM 1080p": 118,
    "CAM 720p": 36,
    "Cam 1080p": 1,
@@ -7427,6 +7427,28 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36266,
    "identity_note": "Check-script resolved: TMDB 137349 / tt0870969, years feed 2006 / TMDB 2006 / OMDb 2006; release 2006-09-07; origin KR; popularity 0.93, votes 3. Sizes from the feed حجم line (480 698 MB, 720 1.2 GB, 1080 2.3 GB, quality line in order). No teaser. Persian name بین عشق و نفرت (feed description «نام پارسی»).. Encoder RezFlix from filename."
+  },
+  {
+   "title": "The Last Alaskans",
+   "tmdb": 65043,
+   "imdb": "tt4715246",
+   "year": 2015,
+   "num": 15023,
+   "links": 105,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36224,
+   "identity_note": "Check-script resolved: TMDB 65043 / tt4715246, years feed 2015 / TMDB 2015 / OMDb 2015; first air 2015-05-25; origin US; popularity 2.08, votes 14. 105 SoftSub links S01-S04 (E01-E08/E01-E08/E01-E09/E01-E10) x 480/720/1080. Feed حجم line gives one figure per quality (480: 170 MB, 720: 350 MB, 1080: 800 MB) — series precedent: no size_text/size_bytes on episode rows. Encoder ZarFilm from filename. Persian name آخرین آلاسکایی‌ها (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Escaping Twin Flames",
+   "tmdb": 236406,
+   "imdb": "tt29388212",
+   "year": 2023,
+   "num": 15024,
+   "links": 9,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36225,
+   "identity_note": "Check-script resolved: TMDB 236406 / tt29388212, years feed 2023 / TMDB 2023 / OMDb 2023; first air 2023-11-08; origin US; popularity 1.42, votes 38. 9 SoftSub links S01E01-E03 x 480/720/1080. Feed حجم line gives one figure per quality (480: 240 MB, 720: 490 MB, 1080: 1.1 GB) — series precedent: no size_text/size_bytes on episode rows. Encoder RezFlix (no encoder token in filename). Persian name فرار از شعله‌های دوقلو (feed description «نام پارسی»)."
   }
  ],
  "trailer_keys_added": [
