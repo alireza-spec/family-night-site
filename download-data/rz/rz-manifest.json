@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 14892,
- "live_base_head": "1fd35845b29d3b089bb75339c90074d45c614e60 (5h run 20261130T065724Z; H3 max verified from live files)",
- "generated": "2026-11-30 (RezFlix 5-hourly run 20261130T095721Z — merge of 1 new RZ title #14892 Greatest Cartoons of the Golden Era Vol 4 2024 (2 links, movie); no trailer keys; no completions; no manifest drift)",
+ "end_num": 15021,
+ "live_base_head": "3ddb16c151f0168a6d9d276c9c2d686cd3a0dfc8 (5h run 20261130T135808Z; H3 max verified from live files)",
+ "generated": "2026-11-30 (RezFlix 5-hourly run 20261130T135808Z — merge of 1 new RZ title #15020 Greatest Cartoons of the Golden Era Vol 4 2024 (2 links, movie); no trailer keys; no completions; no manifest drift; drift repairs: 1)",
  "counts": {
-  "total_titles": 663,
-  "movies": 72,
+  "total_titles": 665,
+  "movies": 74,
   "series": 591,
-  "total_links": 44620,
+  "total_links": 44627,
   "by_year": {
    "2024": 4,
-   "2026": 61,
+   "2026": 63,
    "2023": 3,
    "2025": 13,
    "2014": 3,
@@ -78,10 +78,10 @@
    "2012": 1
   },
   "by_quality": {
-   "720p": 21680,
-   "1080p": 3708,
+   "720p": 21682,
+   "1080p": 3710,
    "540p": 292,
-   "480p": 14483,
+   "480p": 14486,
    "CAM 1080p": 118,
    "CAM 720p": 36,
    "Cam 1080p": 1,
@@ -7357,8 +7357,8 @@
    "imdb": "tt36823912",
    "year": 2026,
    "num": 14889,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 3,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36257,
    "identity_note": "Check-script resolved: TMDB 1506401 / tt36823912, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-11-13; origin ES; popularity 32.72, votes 6. Sizes from the feed حجم line (720 970 MB, 1080 1.95 GB, quality line in order). Teaser -> trailer key movie:1506401. Persian name کودک (feed description «نام پارسی»).. Encoder YTS from filename."
   },
@@ -7394,6 +7394,28 @@
    "quality": "1080p,720p",
    "rezflix_id": 36262,
    "identity_note": "Check-script resolved: TMDB 1321729 / tt32034074, years feed 2024 / TMDB 2024 / OMDb 2024; release 2024-04-06; origin US; popularity 0.28, votes 1. Sizes from the feed حجم line (720 440 MB, 1080 832 MB, quality line in order). No teaser, no trailer key. Persian name بزرگترین کارتون های دوران طلایی جلد 4 (feed description «نام پارسی»).. Encoder 9Movie from filename."
+  },
+  {
+   "title": "Parivarik ManuRanjan",
+   "tmdb": 1493572,
+   "imdb": "tt37200939",
+   "year": 2026,
+   "num": 15020,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36264,
+   "identity_note": "Check-script resolved: TMDB 1493572 / tt37200939, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-11-12; origin IN; popularity 5.58, votes 5. Sizes from the feed حجم line (480 751 MB, 720 1.41 GB, 1080 3.88 GB, quality line in order). +1 teaser -> trailer key movie:1493572. Persian name سرگرمی خانوادگی (feed description «نام پارسی»).. Encoder RezFlix from filename."
+  },
+  {
+   "title": "Vibe",
+   "tmdb": 1654566,
+   "imdb": "tt40856286",
+   "year": 2026,
+   "num": 15021,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36265,
+   "identity_note": "Check-script resolved: TMDB 1654566 / tt40856286, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-09-17; origin IN; popularity 3.59, votes 13. Sizes from the feed حجم line (480 754 MB, 720 1.5 GB, 1080 2.5 GB, quality line in order). +1 teaser -> trailer key movie:1654566. Persian name وایب (feed description «نام پارسی»).. Encoder RezFlix from filename."
   }
  ],
  "trailer_keys_added": [
@@ -7496,7 +7518,9 @@
   "movie:1318811",
   "movie:1506401",
   "movie:1498036",
-  "movie:1584260"
+  "movie:1584260",
+  "movie:1493572",
+  "movie:1654566"
  ],
  "queued_titles": [
   {
@@ -7766,6 +7790,17 @@
    "added_quality": {
     "WEB-DL 480p": 1,
     "WEB-DL 720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 14889,
+   "title": "The Child",
+   "imdb": "tt36823912",
+   "links_before": 2,
+   "links_after": 3,
+   "added_quality": {
+    "480p": 1
    },
    "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
   }
