@@ -9,7 +9,7 @@
   "total_titles": 659,
   "movies": 68,
   "series": 591,
-  "total_links": 44609,
+  "total_links": 44612,
   "by_year": {
    "2024": 3,
    "2026": 58,
@@ -78,8 +78,8 @@
    "2012": 1
   },
   "by_quality": {
-   "720p": 21675,
-   "1080p": 3703,
+   "720p": 21676,
+   "1080p": 3704,
    "540p": 292,
    "480p": 14483,
    "CAM 1080p": 118,
@@ -92,7 +92,7 @@
    "544p": 140,
    "576p": 181,
    "نامشخص": 2586,
-   "CAM ?": 3,
+   "CAM ?": 4,
    "240p": 104,
    "360p": 8,
    "HDCAM 720p": 1,
@@ -7258,8 +7258,8 @@
    "imdb": "tt38077943",
    "year": 2026,
    "num": 14873,
-   "links": 2,
-   "quality": "CAM 1080p,CAM 720p",
+   "links": 3,
+   "quality": "CAM 1080p,CAM 720p,CAM ?",
    "rezflix_id": 36253,
    "identity_note": "MANUALLY resolved (check script queued it on the full feed title incl. the Persian suffix): suffix '( نسخه پرده ای )' stripped per DESIGN §5; TMDB 1538497 / tt38077943, years feed 2026 / TMDB 2026 / OMDb 2026; directors Jason Hand / Fawn Veerasunthorn / Josie Trinidad match TMDB; release 2026-11-25; origin US/CA. Persian name طلسم شده (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («818 مگابایت + 1.51 گیگابایت», quality line «720-----1080 پرده ای», in order): CAM 1080p 1.51 GB, CAM 720p 818 MB. Encoder Simba from filename."
   },
@@ -7302,7 +7302,7 @@
    "imdb": "tt36558094",
    "year": 2026,
    "num": 14877,
-   "links": 3,
+   "links": 5,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36254,
    "identity_note": "Check-script resolved: TMDB 1318811 / tt36558094, years feed 2025 / TMDB 2026 / OMDb 2026 (feed+OMDb agree on 2026 — H3 year 2026); release 2026-01-23; origin DE/AT. Sizes from the feed حجم line (480 556 MB, 720 1 GB, 1080 2 GB, quality line in order). Teaser -> trailer key movie:1318811. Persian name حلزون سفید (feed description «نام پارسی»).. Encoder ZarFilm from filename."
