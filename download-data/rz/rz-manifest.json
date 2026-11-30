@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 14881,
- "live_base_head": "40cbf73649c8a6aca8b2f6232ea7740515744f85 (5h run 20261129T180738Z; H3 max verified from live files)",
- "generated": "2026-11-29 (RezFlix 5-hourly run 20261129T180738Z — merge of 4 new RZ titles #14878 Day Break 2006 (39 links, series), #14879 Amandaland 2025 (36 links, series), #14880 It Gets Worse 2026 (18 links, series), #14881 Chewing Gum 2015 (36 links, series); no trailer keys; no completions; no manifest drift)",
+ "end_num": 14891,
+ "live_base_head": "0358e4c76fc4af0788a90f9e0cbb17e7f66a7b8d (5h run 20261130T065724Z; H3 max verified from live files)",
+ "generated": "2026-11-30 (RezFlix 5-hourly run 20261130T065724Z — merge of 3 new RZ titles #14889 The Child 2026 (2 links, movie), #14890 Three Too Many 2026 (2 links, movie), #14891 Learning You 2026 (2 links, movie); +3 trailer keys movie:1506401, movie:1498036, movie:1584260; no completions; no manifest drift)",
  "counts": {
-  "total_titles": 659,
-  "movies": 68,
+  "total_titles": 662,
+  "movies": 71,
   "series": 591,
-  "total_links": 44612,
+  "total_links": 44618,
   "by_year": {
    "2024": 3,
-   "2026": 58,
+   "2026": 61,
    "2023": 3,
    "2025": 13,
    "2014": 3,
@@ -78,8 +78,8 @@
    "2012": 1
   },
   "by_quality": {
-   "720p": 21676,
-   "1080p": 3704,
+   "720p": 21679,
+   "1080p": 3707,
    "540p": 292,
    "480p": 14483,
    "CAM 1080p": 118,
@@ -7350,6 +7350,39 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36223,
    "identity_note": "Check-script resolved: TMDB 64339 / tt5097050, years feed 2015 / TMDB 2015 / OMDb 2015; first_air 2015-10-06, 2 seasons x 12 eps; origin GB. Filenames carry S01+S02 (puller 'قسمت N' labels conflate seasons) — season+episode parsed from filenames. Sizes per-episode from the feed حجم lines (480 90 MB, 720 200 MB, 1080 450 MB). Persian name آدامس بادکنکی (feed description «نام پارسی»).. Encoder SigmaFa from filename."
+  },
+  {
+   "title": "The Child",
+   "tmdb": 1506401,
+   "imdb": "tt36823912",
+   "year": 2026,
+   "num": 14889,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36257,
+   "identity_note": "Check-script resolved: TMDB 1506401 / tt36823912, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-11-13; origin ES; popularity 32.72, votes 6. Sizes from the feed حجم line (720 970 MB, 1080 1.95 GB, quality line in order). Teaser -> trailer key movie:1506401. Persian name کودک (feed description «نام پارسی»).. Encoder YTS from filename."
+  },
+  {
+   "title": "Three Too Many",
+   "tmdb": 1498036,
+   "imdb": "tt37764533",
+   "year": 2026,
+   "num": 14890,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36258,
+   "identity_note": "Check-script resolved: TMDB 1498036 / tt37764533, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-07-24; origin ES; popularity 2.97, votes 49. Sizes from the feed حجم line (720 903 MB, 1080 1.82 GB, quality line in order). Teaser -> trailer key movie:1498036. Persian name سه‌ تا زیادی (feed description «نام پارسی»).. Encoder YTS from filename."
+  },
+  {
+   "title": "Learning You",
+   "tmdb": 1584260,
+   "imdb": "tt31956292",
+   "year": 2026,
+   "num": 14891,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36259,
+   "identity_note": "Check-script resolved: TMDB 1584260 / tt31956292, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-01-16; origin US; popularity 1.66, votes 1. Sizes from the feed حجم line (720 812 MB, 1080 1.48 GB, quality line in order). Teaser -> trailer key movie:1584260. Persian name آموختن تو (feed description «نام پارسی»).. Encoder YTS from filename."
   }
  ],
  "trailer_keys_added": [
@@ -7449,7 +7482,10 @@
   "movie:1403519",
   "movie:1431738",
   "movie:1538497",
-  "movie:1318811"
+  "movie:1318811",
+  "movie:1506401",
+  "movie:1498036",
+  "movie:1584260"
  ],
  "queued_titles": [
   {
