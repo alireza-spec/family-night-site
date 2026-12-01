@@ -616449,6 +616449,65 @@
   },
   "year": 2025
  },
+ "tt38984184": {
+  "imdb": "tt38984184",
+  "num": 15057,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/film1/418.2026.Telugu.1080p.WEBDL.HardSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": 2662879724,
+    "size_text": "2.48 GB"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/film1/418.2026.Telugu.720p.WEBDL.HardSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": 1599875318,
+    "size_text": "1.49 GB"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/film1/418.2026.Telugu.480p.WEBDL.HardSub.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": 783286272,
+    "size_text": "747 MB"
+   }
+  ],
+  "title": "418",
+  "tmdb_key": "movie:1606527",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
  "tt38992068": {
   "imdb": "tt38992068",
   "num": 14108,
@@ -620516,6 +620575,65 @@
   ],
   "title": "You Can See Everything",
   "tmdb_key": "movie:1765072",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
+ "tt45913691": {
+  "imdb": "tt45913691",
+  "num": 15058,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "Simba",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/film1/My.Tomorrow.Your.Yesterday.1080.simba.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": 1503238554,
+    "size_text": "1.4 GB"
+   },
+   {
+    "encoder": "Simba",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/film1/My.Tomorrow.Your.Yesterday.720.simba.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": 773849088,
+    "size_text": "738 MB"
+   },
+   {
+    "encoder": "Simba",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/film1/My.Tomorrow.Your.Yesterday.480.simba.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": 463470592,
+    "size_text": "442 MB"
+   }
+  ],
+  "title": "My Tomorrow Your Yesterday",
+  "tmdb_key": "movie:1716541",
   "type": "movie",
   "video_mp4": {
    "is_trailer": false,

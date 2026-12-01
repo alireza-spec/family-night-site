@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15049,
- "live_base_head": "c1d83fea8ee43b3e0e4170f713496644983d4908 (sources-check merge 0026; H3 max verified from live files)",
- "generated": "2026-12-01 (sources-check merge 0026 -- rebase onto RezFlix c1d83fea (2 RZ series #15023-15024) + 25 new titles #15025-15049: 5 Simba series into part 16 + 20 DarkNama movies into rz (17 staged by the 2226 build, 3 new this pass: Rowdy #15047, See for Me #15048, The Trial #15049); 2 drift repair(s); trailer key added movie:825808 (See for Me))",
+ "end_num": 15058,
+ "live_base_head": "7c3e9260bdf16facebe73249931aebec9c099c68 (5h run 20261201T105700Z; H3 max verified from live files)",
+ "generated": "2026-12-01 (RezFlix 5-hourly run 20261201T105700Z — merge of 2 new RZ titles #15057 418 2026 (3 links, movie), #15058 My Tomorrow Your Yesterday 2026 (3 links, movie); +2 trailer keys movie:1606527, movie:1711971; +2 encode completions into part 16 (#15054 New Worlds: Machine Uprising +3 links + trailer, #15052 Center Stage for Murder +3 links); no manifest drift)",
  "counts": {
-  "total_titles": 688,
-  "movies": 95,
+  "total_titles": 690,
+  "movies": 97,
   "series": 593,
-  "total_links": 44811,
+  "total_links": 44817,
   "by_year": {
    "2024": 4,
-   "2026": 64,
+   "2026": 66,
    "2023": 8,
    "2025": 13,
    "2014": 3,
@@ -80,10 +80,10 @@
    "1915": 1
   },
   "by_quality": {
-   "720p": 21748,
-   "1080p": 3760,
+   "720p": 21750,
+   "1080p": 3762,
    "540p": 293,
-   "480p": 14538,
+   "480p": 14540,
    "CAM 1080p": 118,
    "CAM 720p": 36,
    "Cam 1080p": 1,
@@ -7672,6 +7672,28 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": null,
    "identity_note": "DarkNama 2226 check-script resolved: TMDB 1443302 / tt27557561; TMDB release 2026-08-21; origin US; popularity 2.004, votes 2. 3 links (1080p,480p,720p) in the rz folder, H3 #15046. Persian name تله. Year flag resolved: TMDB release_date 2026-08-21; all DN filenames say 2026. DN catalog year 2025 is wrong; archive year is 2026. DN catalog year was 2025."
+  },
+  {
+   "title": "418",
+   "tmdb": 1606527,
+   "imdb": "tt38984184",
+   "year": 2026,
+   "num": 15057,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36270,
+   "identity_note": "Check-script resolved: TMDB 1606527 / tt38984184, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-10-22; origin IN; popularity 6.03, votes 8. Sizes from the feed حجم line (480 747 MB, 720 1.49 GB, 1080 2.48 GB, quality line in order). Teaser -> trailer key movie:1606527. Persian name چهارصد و هجده (feed description «نام پارسی»).. Encoder RezFlix from filename."
+  },
+  {
+   "title": "My Tomorrow Your Yesterday",
+   "tmdb": 1716541,
+   "imdb": "tt45913691",
+   "year": 2026,
+   "num": 15058,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36271,
+   "identity_note": "Check-script resolved: TMDB 1716541 / tt45913691, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-09-12; origin CN; popularity 0.69, votes 2. Sizes from the feed حجم line (480 442 MB, 720 738 MB, 1080 1.4 GB, quality line in order). No teaser. Persian name فردای من دیروز تو (feed description «نام پارسی»).. Encoder Simba from filename."
   }
  ],
  "trailer_keys_added": [
@@ -7776,7 +7798,9 @@
   "movie:1498036",
   "movie:1584260",
   "movie:1493572",
-  "movie:1654566"
+  "movie:1654566",
+  "movie:1606527",
+  "movie:1711971"
  ],
  "queued_titles": [
   {
@@ -7910,6 +7934,24 @@
    "links_added": 3,
    "rezflix_id": 36196,
    "note": "dl150m mirror URLs (480p/720p/1080p IMAX WEB-DL Farsi.Sub Film2Media) — same filenames as 3 live abrtech.top links in #162; same-file-different-host mirror per #4 precedent. Trailer movie:1153576 also added."
+  },
+  {
+   "title": "New Worlds: Machine Uprising",
+   "tmdb": 1711971,
+   "imdb": "tt39390281",
+   "num": 15054,
+   "part": 16,
+   "rezflix_id": 36272,
+   "added": "SoftSub 480/720/1080 (YIFY/Film2Media, dlserver9090 mirror of the same encodes already served via abrtech) + trailer movie:1711971; record is the part-16 #15054 (3 Film2Media links); links appended under the existing SoftSub header; play key tt39390281 existed"
+  },
+  {
+   "title": "Center Stage for Murder",
+   "tmdb": 1790062,
+   "imdb": "tt37035680",
+   "num": 15052,
+   "part": 16,
+   "rezflix_id": 36273,
+   "added": "SoftSub 480/720/1080 (YIFY/Film2Media, dlserver9090 mirror of the same encodes already served via abrtech); record is the part-16 #15052 (3 Film2Media links); links appended under the existing SoftSub header; play key tt37035680 existed"
   }
  ],
  "twice_daily_2026_11_24_pm": {
