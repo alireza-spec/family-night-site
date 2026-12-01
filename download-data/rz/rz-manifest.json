@@ -9,7 +9,7 @@
   "total_titles": 688,
   "movies": 95,
   "series": 593,
-  "total_links": 44798,
+  "total_links": 44811,
   "by_year": {
    "2024": 4,
    "2026": 64,
@@ -87,9 +87,9 @@
    "CAM 1080p": 118,
    "CAM 720p": 36,
    "Cam 1080p": 1,
-   "WEB-DL 1080p": 82,
-   "WEB-DL 720p": 83,
-   "WEB-DL 480p": 27,
+   "WEB-DL 1080p": 85,
+   "WEB-DL 720p": 86,
+   "WEB-DL 480p": 29,
    "720p x265": 1067,
    "544p": 140,
    "576p": 181,
@@ -99,8 +99,9 @@
    "360p": 8,
    "HDCAM 720p": 1,
    "HDCAM 1080p": 1,
-   "WEB-DL 1080p 10bit x265": 10,
-   "WEB-DL 720p 10bit x265": 10
+   "WEB-DL 1080p 10bit x265": 11,
+   "WEB-DL 720p 10bit x265": 13,
+   "WEB-DL 1080p x265": 1
   }
  },
  "films": [
@@ -231,8 +232,8 @@
    "imdb": "tt32324552",
    "year": 2026,
    "num": 12667,
-   "links": 3,
-   "quality": "1080p,480p,720p",
+   "links": 6,
+   "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 720p,WEB-DL 480p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
   },
@@ -6908,8 +6909,8 @@
    "imdb": "tt32213169",
    "year": 2026,
    "num": 14096,
-   "links": 6,
-   "quality": "1080p,480p,720p,720p x265,WEB-DL 1080p",
+   "links": 14,
+   "quality": "1080p,480p,720p,720p x265,WEB-DL 1080p,WEB-DL 720p,WEB-DL 720p 10bit x265,WEB-DL 1080p 10bit x265,WEB-DL 480p",
    "rezflix_id": 36171,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt32213169). Persian name راه و رسم کودک جنگجو (feed description, verified vs synopsis). Sizes RESOLVED 2026-11-26: F2M CDN HEAD of identical files 720p YIFY=978 MB, 1080p YIFY=2 GB, 720p x265 PSA=837 MB; 480p ZarFilm=541 MB by elimination (4 files, 4 feed volumes, 3 pinned by measurement). +480p link +1080p x265 PSA (F2M) this run."
   },
@@ -7359,8 +7360,8 @@
    "imdb": "tt36823912",
    "year": 2026,
    "num": 14889,
-   "links": 3,
-   "quality": "1080p,480p,720p",
+   "links": 5,
+   "quality": "1080p,480p,720p,WEB-DL 1080p x265,WEB-DL 720p 10bit x265",
    "rezflix_id": 36257,
    "identity_note": "Check-script resolved: TMDB 1506401 / tt36823912, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-11-13; origin ES; popularity 32.72, votes 6. Sizes from the feed حجم line (720 970 MB, 1080 1.95 GB, quality line in order). Teaser -> trailer key movie:1506401. Persian name کودک (feed description «نام پارسی»).. Encoder YTS from filename."
   },
