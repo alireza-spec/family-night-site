@@ -614548,6 +614548,124 @@
   },
   "year": 2026
  },
+ "tt37304295": {
+  "imdb": "tt37304295",
+  "num": 15060,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Fatherland.2026.1080p.WEB-DL.Farsi.Sub.Film2Media.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": 1610612736,
+    "size_text": "1.5 GB"
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Fatherland.2026.720p.WEB-DL.Farsi.Sub.Film2Media.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": 996147200,
+    "size_text": "950 MB"
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Fatherland.2026.480p.WEB-DL.Farsi.Sub.Film2Media.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": 359661568,
+    "size_text": "343 MB"
+   }
+  ],
+  "title": "Fatherland",
+  "tmdb_key": "movie:1437696",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
+ "tt37433759": {
+  "imdb": "tt37433759",
+  "num": 15061,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "ValaMovie",
+    "episode": "S01E01",
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/tv2/Trinity/fasl1480/Trinity.S01E01.480p.WEB-DL.ValaMovie.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": 1,
+    "size_bytes": 148897792,
+    "size_text": "142 MB"
+   },
+   {
+    "encoder": "ValaMovie",
+    "episode": "S01E01",
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/tv2/Trinity/fasl1720/Trinity.S01E01.720p.WEB-DL.ValaMovie.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
+    "size_bytes": 407896064,
+    "size_text": "389 MB"
+   },
+   {
+    "encoder": "ValaMovie",
+    "episode": "S01E01",
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/tv2/Trinity/fasl11080/Trinity.S01E01.1080p.WEB-DL.6CH.ValaMovie.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": 679477248,
+    "size_text": "648 MB"
+   }
+  ],
+  "title": "Trinity",
+  "tmdb_key": "tv:294607",
+  "type": "series",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
  "tt37438659": {
   "imdb": "tt37438659",
   "num": 12994,

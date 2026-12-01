@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15058,
- "live_base_head": "7c3e9260bdf16facebe73249931aebec9c099c68 (5h run 20261201T105700Z; H3 max verified from live files)",
- "generated": "2026-12-01 (RezFlix 5-hourly run 20261201T105700Z — merge of 2 new RZ titles #15057 418 2026 (3 links, movie), #15058 My Tomorrow Your Yesterday 2026 (3 links, movie); +2 trailer keys movie:1606527, movie:1711971; +2 encode completions into part 16 (#15054 New Worlds: Machine Uprising +3 links + trailer, #15052 Center Stage for Murder +3 links); no manifest drift)",
+ "end_num": 15061,
+ "live_base_head": "eff70d9d3da23d72adb44343fc07c9ded750d19c (5h run 20261201T125812Z; H3 max verified from live files)",
+ "generated": "2026-12-01 (RezFlix 5-hourly run 20261201T125812Z — merge of 2 new RZ titles #15060 Fatherland 2026 (3 links, movie), #15061 Trinity 2026 (3 links, series S01E01); +2 trailer keys movie:1437696, tv:294607; no encode completions; no manifest drift)",
  "counts": {
-  "total_titles": 690,
-  "movies": 97,
-  "series": 593,
-  "total_links": 44817,
+  "total_titles": 692,
+  "movies": 98,
+  "series": 594,
+  "total_links": 44823,
   "by_year": {
    "2024": 4,
-   "2026": 66,
+   "2026": 68,
    "2023": 8,
    "2025": 13,
    "2014": 3,
@@ -80,10 +80,10 @@
    "1915": 1
   },
   "by_quality": {
-   "720p": 21750,
-   "1080p": 3762,
+   "720p": 21752,
+   "1080p": 3764,
    "540p": 293,
-   "480p": 14540,
+   "480p": 14542,
    "CAM 1080p": 118,
    "CAM 720p": 36,
    "Cam 1080p": 1,
@@ -7694,6 +7694,28 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36271,
    "identity_note": "Check-script resolved: TMDB 1716541 / tt45913691, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-09-12; origin CN; popularity 0.69, votes 2. Sizes from the feed حجم line (480 442 MB, 720 738 MB, 1080 1.4 GB, quality line in order). No teaser. Persian name فردای من دیروز تو (feed description «نام پارسی»).. Encoder Simba from filename."
+  },
+  {
+   "title": "Fatherland",
+   "tmdb": 1437696,
+   "imdb": "tt37304295",
+   "year": 2026,
+   "num": 15060,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36275,
+   "identity_note": "Check-script resolved: TMDB 1437696 / tt37304295, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-06-19; origin PL; popularity 6.71, votes 85. Sizes from the feed حجم line (480 343 MB, 720 950 MB, 1080 1.5 GB, quality line in order). Teaser -> trailer key movie:1437696. Persian name میهن (feed description «نام پارسی»).. Encoder Film2Media from filename."
+  },
+  {
+   "title": "Trinity",
+   "tmdb": 294607,
+   "imdb": "tt37433759",
+   "year": 2026,
+   "num": 15061,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36276,
+   "identity_note": "Check-script resolved: TMDB 294607 / tt37433759, years feed 2026 / TMDB 2026 / OMDb 2026; first_air_date 2026-12-01; origin GB, US; popularity 9.33, votes 2. Sizes from the feed حجم line (480 142 MB, 720 389 MB, 1080 648 MB, quality line in order). Teaser -> trailer key tv:294607. Season 1 has 7 episodes (TMDB); feed carries S01E01 only. Persian name ترینیتی (feed description «نام پارسی»).. Encoder ValaMovie from filename."
   }
  ],
  "trailer_keys_added": [
@@ -7800,7 +7822,9 @@
   "movie:1493572",
   "movie:1654566",
   "movie:1606527",
-  "movie:1711971"
+  "movie:1711971",
+  "movie:1437696",
+  "tv:294607"
  ],
  "queued_titles": [
   {
