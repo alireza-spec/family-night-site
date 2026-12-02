@@ -209,6 +209,44 @@
   "sub_url": "/download-data/subs/The.Sisters.Grimm.S02E06.480p.WEB-DL.Farsi.Dubbed.Film2Media.srt",
   "verified_at": "2026-11-30T01:29:05Z"
  },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Treasure.Island/S01.Farsi/Treasure.Island.S01E05.480p.WEB-DL.Farsi.Dubbed.Film2Media.mkv": {
+  "bytes": 569,
+  "cues": 2,
+  "md5": "6ad624a82fb278bd2c52b6d46bd4e08e",
+  "probe": {
+   "duration": 2953.151,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "per",
+     "type": "audio"
+    },
+    {
+     "codec": "aac",
+     "index": 2,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 3,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "source": "muxed",
+  "srt": "Treasure.Island.S01E05.480p.WEB-DL.Farsi.Dubbed.Film2Media.srt",
+  "sub_url": "/download-data/subs/Treasure.Island.S01E05.480p.WEB-DL.Farsi.Dubbed.Film2Media.srt",
+  "verified_at": "2026-12-02T02:48:13Z"
+ },
  "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Tulsa.King/S04.Farsi/Tulsa.King.S04E07.480p.WEB-DL.Farsi.Dubbed.Film2Media.mkv": {
   "bytes": 1862,
   "cues": 18,
