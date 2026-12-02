@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15061,
- "live_base_head": "eff70d9d3da23d72adb44343fc07c9ded750d19c (5h run 20261201T125812Z; H3 max verified from live files)",
- "generated": "2026-12-01 (RezFlix 5-hourly run 20261201T125812Z — merge of 2 new RZ titles #15060 Fatherland 2026 (3 links, movie), #15061 Trinity 2026 (3 links, series S01E01); +2 trailer keys movie:1437696, tv:294607; no encode completions; no manifest drift)",
+ "end_num": 15067,
+ "live_base_head": "db1e0f71fe453d1d318f5f919414477510704804 (5h run 20261202T095711Z; H3 max verified from live files)",
+ "generated": "2026-12-02 (RezFlix 5-hourly run 20261202T095711Z — merge of 4 new RZ movies #15064 Daagi 2025 (3 links) + #15065 Jinsei 2026 (2 links) + #15066 Signs of Life 2026 (2 links) + #15067 Shackled 2026 (2 links); 2 trailer keys movie:1441453, movie:1745446; drift repairs: 1)",
  "counts": {
-  "total_titles": 692,
-  "movies": 98,
+  "total_titles": 696,
+  "movies": 102,
   "series": 594,
-  "total_links": 44823,
+  "total_links": 44835,
   "by_year": {
    "2024": 4,
-   "2026": 68,
+   "2026": 71,
    "2023": 8,
-   "2025": 13,
+   "2025": 14,
    "2014": 3,
    "1955": 2,
    "1960": 3,
@@ -80,10 +80,10 @@
    "1915": 1
   },
   "by_quality": {
-   "720p": 21752,
-   "1080p": 3764,
+   "720p": 21757,
+   "1080p": 3769,
    "540p": 293,
-   "480p": 14542,
+   "480p": 14544,
    "CAM 1080p": 118,
    "CAM 720p": 36,
    "Cam 1080p": 1,
@@ -6986,7 +6986,7 @@
    "imdb": "tt38992068",
    "year": 2026,
    "num": 14108,
-   "links": 9,
+   "links": 12,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36181,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt38992068). Persian name آکوافینا آشپزی که فکرش را نمی کردی (feed description, verified vs synopsis). No sizes: حجم line only covers 480 with a range (214-----269 MB) across episodes."
@@ -7716,6 +7716,50 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36276,
    "identity_note": "Check-script resolved: TMDB 294607 / tt37433759, years feed 2026 / TMDB 2026 / OMDb 2026; first_air_date 2026-12-01; origin GB, US; popularity 9.33, votes 2. Sizes from the feed حجم line (480 142 MB, 720 389 MB, 1080 648 MB, quality line in order). Teaser -> trailer key tv:294607. Season 1 has 7 episodes (TMDB); feed carries S01E01 only. Persian name ترینیتی (feed description «نام پارسی»).. Encoder ValaMovie from filename."
+  },
+  {
+   "title": "Daagi",
+   "tmdb": 1376255,
+   "imdb": "tt34936199",
+   "year": 2025,
+   "num": 15064,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36282,
+   "identity_note": "Check-script resolved: TMDB 1376255 / tt34936199, years feed 2025 / TMDB 2025 / OMDb 2025; release 2025-03-31; origin BD; popularity 0.29, votes 12. 3 HardSub links 480/720/1080. Sizes from the feed حجم line (480: 697 MB, 720: 1.29 GB, 1080: 2.04 GB, quality line in order). No teaser. Encoder RezFlix (no encoder token in filename). Persian name لکه دار (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Jinsei",
+   "tmdb": 1441453,
+   "imdb": "tt36639420",
+   "year": 2026,
+   "num": 15065,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36283,
+   "identity_note": "Check-script resolved: TMDB 1441453 / tt36639420, years feed 2026 / TMDB 2025 / OMDb 2026 (year 2026 per feed+OMDb, Disinvited precedent); release 2025-05-16; origin JP; popularity 1.33, votes 2. 2 SoftSub YTS links 720/1080 + teaser movie:1441453. Sizes from the feed حجم line (720: 852 MB, 1080: 1.72 GB, quality line in order). Encoder YTS from filename. Persian name زندگی بی‌ نام (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Signs of Life",
+   "tmdb": 1222219,
+   "imdb": "tt29289178",
+   "year": 2026,
+   "num": 15066,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36284,
+   "identity_note": "Check-script resolved: TMDB 1222219 / tt29289178, years feed 2026 / TMDB 2025 / OMDb 2026 (year 2026 per feed+OMDb, Disinvited precedent); release 2025-09-05; origin GB; popularity 1.27, votes 4. 2 SoftSub YTS links 720/1080. Sizes from the feed حجم line (720: 799 MB, 1080: 1.61 GB, quality line in order). No teaser. Encoder YTS from filename. Persian name نشانه های زندگ (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Shackled",
+   "tmdb": 1745446,
+   "imdb": "tt39445906",
+   "year": 2026,
+   "num": 15067,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36285,
+   "identity_note": "Check-script resolved: TMDB 1745446 / tt39445906, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-08-11; origin US; popularity 1.76, votes 4. 2 SoftSub YTS links 720/1080 + teaser movie:1745446. Sizes from the feed حجم line (720: 769 MB, 1080: 1.4 GB, quality line in order). Encoder YTS from filename. Persian name در غل و زنجیر (feed description «نام پارسی»)."
   }
  ],
  "trailer_keys_added": [
@@ -7824,7 +7868,9 @@
   "movie:1606527",
   "movie:1711971",
   "movie:1437696",
-  "tv:294607"
+  "tv:294607",
+  "movie:1441453",
+  "movie:1745446"
  ],
  "queued_titles": [
   {
@@ -8151,6 +8197,19 @@
     "720p": 4
    },
    "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the staged part diff (H3==play) with quality attribution from the staged play rows"
+  },
+  {
+   "num": 14108,
+   "title": "The Unlikely Cook with Awkwafina",
+   "imdb": "tt38992068",
+   "links_before": 9,
+   "links_after": 12,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
   }
  ]
 }
