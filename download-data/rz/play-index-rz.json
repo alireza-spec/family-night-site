@@ -620938,6 +620938,51 @@
   },
   "year": 2026
  },
+ "tt45737169": {
+  "imdb": "tt45737169",
+  "num": 15068,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E01",
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/tv2/Susuz%20Yaz/fasl1480/Susuz.Yaz.E001.Hardsub.480p.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": 1,
+    "size_bytes": 633339904,
+    "size_text": "604 MB"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E01",
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/tv2/Susuz%20Yaz/fasl1720/Susuz.Yaz.E001.Hardsub.720p.mp4",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "1.1 GB"
+   }
+  ],
+  "title": "Susuz Yaz",
+  "tmdb_key": "tv:340591",
+  "type": "series",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
  "tt45913691": {
   "imdb": "tt45913691",
   "num": 15058,
