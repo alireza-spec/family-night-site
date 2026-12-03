@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15068,
- "live_base_head": "25933efc34ab1798e80462ed98041da6ce96a6b3 (RezFlix merge run 20261202T112000Z; H3 max verified from live files)",
- "generated": "2026-12-02 (RezFlix merge run 20261202T112000Z — merge of 1 new RZ series #15068 Susuz Yaz 2026 (2 links, S01E01 HardSub); no trailer keys; no manifest drift)",
+ "end_num": 15143,
+ "live_base_head": "f19fee234339921bb6ca162ba95319d038148500 (RezFlix merge run 20261203T110500Z; fresh live base, verified at build time)",
+ "generated": "2026-12-03 (RezFlix merge run 20261203T110500Z — merge of 1 new RZ series #15143 Toos De van der Valk ontvoering 2026 (9 links, S01E01-E03 SoftSub Film2Media); no trailer key (TMDB videos empty); no manifest drift)",
  "counts": {
-  "total_titles": 697,
+  "total_titles": 698,
   "movies": 102,
-  "series": 595,
-  "total_links": 44837,
+  "series": 596,
+  "total_links": 44846,
   "by_year": {
    "2024": 4,
-   "2026": 72,
+   "2026": 73,
    "2023": 8,
    "2025": 14,
    "2014": 3,
@@ -80,10 +80,10 @@
    "1915": 1
   },
   "by_quality": {
-   "720p": 21758,
-   "1080p": 3769,
+   "720p": 21761,
+   "1080p": 3772,
    "540p": 293,
-   "480p": 14545,
+   "480p": 14548,
    "CAM 1080p": 118,
    "CAM 720p": 36,
    "Cam 1080p": 1,
@@ -7771,6 +7771,17 @@
    "quality": "480p,720p",
    "rezflix_id": 36279,
    "identity_note": "Check-script resolved: TMDB 340591 / tt45737169, years feed 2026 / TMDB 2026, OMDb SILENT — user-approved merge on TMDB+IMDb agreement (Cicekci Kiz precedent; user order 2026-12-02 14:49). first_air_date 2026-12-01; origin TR; popularity 2.32, votes 0. 2 HardSub links S01E01 480/720. Sizes from the feed حجم lines (480: 604 MB, 720: 1.1 GB). No teaser. Encoder RezFlix (no encoder token in filename). Season 1 has 3 episodes (TMDB); feed carries S01E01 only. Persian name تابستان بی‌ آب (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Toos De van der Valk ontvoering",
+   "tmdb": 302837,
+   "imdb": "tt38681811",
+   "year": 2026,
+   "num": 15143,
+   "links": 9,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36298,
+   "identity_note": "Check-script resolved: TMDB 302837 / tt38681811, feed 2026, TMDB 2026, OMDb SILENT — user-approved merge on TMDB+IMDb agreement (Toos precedent of Susuz Yaz 2026-12-02; user order 2026-12-03 14:32). first_air_date 2026-11-26; origin NL; status Ended; TMDB 6 episodes (feed carries S01E01-E03); popularity 16.9988, votes 6; genres Drama/Crime; network Netflix. Persian name توس آدم ربایی خانواده فان در فالک (feed description «نام پارسی»). Sizes: feed حجم lines are per-quality RANGES across episodes, not per-file — rows carry size_text '' / size_bytes None. 9 SoftSub Film2Media links + 1 RezFlix teaser (http mp4 — NOT added as trailer key: TMDB videos empty, task rule is trailer key only for a healthy TMDB https trailer)."
   }
  ],
  "trailer_keys_added": [
