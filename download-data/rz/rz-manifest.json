@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15150,
- "live_base_head": "adce47ad04ec1b74ec4fe75e328805875fe63326 (RezFlix merge run 20261203T115946Z; fresh live base at adce47ad, verified at build time)",
- "generated": "2026-12-03 (RezFlix merge run 20261203T115946Z — merge of 7 new RZ titles #15144-#15150 (164 links: Tim and Eric 150 + 6 movies 14); 6 trailer keys (5 new titles + The Line teaser-only); 2 full duplicates dropped (Love Go Go Go, Trust Me Im a Doctor — already live part 16); no manifest drift)",
+ "end_num": 15151,
+ "live_base_head": "f4826fe28a3fad2249e3a88ecf42620be17dddce (RezFlix merge run 20261203T135936Z; fresh live base at f4826fe2, verified at build time)",
+ "generated": "2026-12-03 (RezFlix merge run 20261203T135936Z — merge of 1 new RZ title #15151 (3 links: Pride and Prejudice tv 2026, 3 SoftSub S01E01 Film2Media); 1 trailer key (tv:288672); 0 duplicates dropped; no manifest drift)",
  "counts": {
-  "total_titles": 705,
+  "total_titles": 706,
   "movies": 108,
-  "series": 597,
-  "total_links": 45010,
+  "series": 598,
+  "total_links": 45013,
   "by_year": {
    "2024": 4,
-   "2026": 78,
+   "2026": 79,
    "2023": 8,
    "2025": 14,
    "2014": 3,
@@ -80,10 +80,10 @@
    "1915": 1
   },
   "by_quality": {
-   "720p": 21816,
-   "1080p": 3825,
+   "720p": 21817,
+   "1080p": 3826,
    "540p": 293,
-   "480p": 14603,
+   "480p": 14604,
    "CAM 1080p": 118,
    "CAM 720p": 36,
    "Cam 1080p": 1,
@@ -7859,6 +7859,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36300,
    "identity_note": "Check-script resolved: TMDB 1294462 / tt32502698, feed 2026, TMDB 2026, OMDb 2026. date 2026-01-30; origin ['ES']; popularity 0.567, votes 13; TMDB title 'The Wedding'. No Persian name and no sizes (feed description not fetched) — rows carry size_text '' / size_bytes None. 3 RezFlix links + 1 teaser."
+  },
+  {
+   "title": "Pride and Prejudice",
+   "tmdb": 288672,
+   "imdb": "tt36475261",
+   "year": 2026,
+   "num": 15151,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36303,
+   "identity_note": "Check-script resolved: TMDB 288672 / tt36475261, feed 2026, TMDB 2026, OMDb 2026. date 2026-12-03; origin ['GB']; popularity 10.6448, votes 1; TMDB title 'Pride and Prejudice'. No Persian name and no sizes (feed description not fetched) — rows carry size_text '' / size_bytes None. 3 RezFlix links + 1 teaser."
   }
  ],
  "trailer_keys_added": [
@@ -7975,7 +7986,8 @@
   "movie:1749825",
   "movie:165068",
   "movie:1137888",
-  "movie:1294462"
+  "movie:1294462",
+  "tv:288672"
  ],
  "queued_titles": [
   {
