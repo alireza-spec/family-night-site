@@ -3,8 +3,8 @@
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
  "end_num": 15151,
- "live_base_head": "f4826fe28a3fad2249e3a88ecf42620be17dddce (RezFlix merge run 20261203T135936Z; fresh live base at f4826fe2, verified at build time)",
- "generated": "2026-12-03 (RezFlix merge run 20261203T135936Z — merge of 1 new RZ title #15151 (3 links: Pride and Prejudice tv 2026, 3 SoftSub S01E01 Film2Media); 1 trailer key (tv:288672); 0 duplicates dropped; no manifest drift)",
+ "live_base_head": "a1106d1372a7fe2324a5d00a7c534982828a6dd8 (RezFlix merge run 20261203T170533Z; fresh live base at a1106d13, verified at build time)",
+ "generated": "2026-12-03 (RezFlix merge run 20261203T170533Z — encode completions: Franz #1776 +3 SoftSub, Christmas at the Kringles #23 +2 SoftSub / -3 CAM HDTS Dubbed; 0 new H3; 0 trailer keys; avail imdb +2)",
  "counts": {
   "total_titles": 706,
   "movies": 108,
@@ -8139,6 +8139,24 @@
    "part": 16,
    "rezflix_id": 36273,
    "added": "SoftSub 480/720/1080 (YIFY/Film2Media, dlserver9090 mirror of the same encodes already served via abrtech); record is the part-16 #15052 (3 Film2Media links); links appended under the existing SoftSub header; play key tt37035680 existed"
+  },
+  {
+   "title": "Franz",
+   "tmdb": 1157322,
+   "imdb": "tt17070412",
+   "num": 1776,
+   "part": 1,
+   "rezflix_id": 36304,
+   "added": "SoftSub 480/720/1080 WEB-DL Farsi.Sub Film2Media (RezFlix dlserver1010); record held 3 Hardsub-text WEB-DL Film2Media links under a SoftSub header; trailer key movie:1157322 already live"
+  },
+  {
+   "title": "Christmas at the Kringles",
+   "tmdb": 939541,
+   "imdb": "tt42588704",
+   "num": 23,
+   "part": 1,
+   "rezflix_id": 36305,
+   "added": "SoftSub 720/1080 WEBRip x264 YTS (RezFlix dlserver1010, Simba); record was CAM-only (3 HDTS Dubbed) - CAM links + joined play rows REMOVED per NO-CAM-WHEN-SUBTITLED (subtitled version arrived); playit-only audio row kept; trailer key movie:939541 already live; avail imdb key added [1,1]"
   }
  ],
  "twice_daily_2026_11_24_pm": {

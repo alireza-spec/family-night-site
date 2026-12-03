@@ -38881,6 +38881,48 @@
     "season": null,
     "size_bytes": null,
     "size_text": ""
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Franz.2025.1080p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Franz.2025.720p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Franz.2025.480p.WEB-DL.Farsi.Sub.Film2Media.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
    }
   ],
   "title": "Franz",
@@ -46219,21 +46261,6 @@
   "part": 1,
   "play": [
    {
-    "encoder": "1080p",
-    "episode": null,
-    "group": "Dubbed",
-    "join_ambiguous": 3,
-    "join_tier": 1,
-    "play_type": "dubbled",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Christmas.At.The.Kringles.2026/CAMDUB/Christmas.At.The.Kringles.2026.1080p.HDTS.Farsi.Dubbed.Film2Media.mkv?v=463379421786",
-    "playit_url": "https://www.myf2ms.top/90026/christmas-at-the-kringles-2026/?playit=3a27ba7d2c893ecc6fd53e6a132ef483&play_type=dubbled&quality=HDTS - پرده سینما&type=movies&id=90026",
-    "quality": "HDTS - پرده سینما",
-    "quality_label": "hdts - پرده سینما",
-    "season": null,
-    "size_bytes": 2042027560,
-    "size_text": "1.90 GB"
-   },
-   {
     "encoder": "unknown",
     "episode": null,
     "group": null,
@@ -46248,32 +46275,32 @@
     "size_text": ""
    },
    {
-    "encoder": "Film2Media",
+    "encoder": "Simba",
     "episode": null,
-    "group": "Dubbed",
+    "group": "SoftSub",
     "join_tier": 1,
-    "play_type": "dubbled",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Christmas.At.The.Kringles.2026/CAMDUB/Christmas.At.The.Kringles.2026.720p.HDTS.Farsi.Dubbed.Film2Media.mkv?v=116524669872",
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Christmas.At.The.Kringles.2026.1080p.WEBRip.x264.AAC5.1-YTS.SoftSub.simba.mkv",
     "playit_url": null,
-    "quality": "HDTS",
-    "quality_label": "hdts",
+    "quality": "1080p",
+    "quality_label": "1080p",
     "season": null,
     "size_bytes": null,
-    "size_text": "1.23 GB"
+    "size_text": ""
    },
    {
-    "encoder": "Film2Media",
+    "encoder": "Simba",
     "episode": null,
-    "group": "Dubbed",
+    "group": "SoftSub",
     "join_tier": 1,
-    "play_type": "dubbled",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Christmas.At.The.Kringles.2026/CAMDUB/Christmas.At.The.Kringles.2026.480p.HDTS.Farsi.Dubbed.Film2Media.mkv?v=722720490258",
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Christmas.At.The.Kringles.2026.720p.WEBRip.x264.AAC-YTS.SoftSub.simba.mkv",
     "playit_url": null,
-    "quality": "HDTS",
-    "quality_label": "hdts",
+    "quality": "720p",
+    "quality_label": "720p",
     "season": null,
     "size_bytes": null,
-    "size_text": "511.09 MB"
+    "size_text": ""
    }
   ],
   "title": "Christmas at the Kringles",
