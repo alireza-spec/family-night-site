@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15157,
- "live_base_head": "5531668453ba30e110169772c4c0deed89055c6a (Simba merge 20261204 rebased; H3 max #15157 verified from live files)",
- "generated": "2026-12-04 (Simba merge 20261204 rebased — encode completion In a Holidaze #15145 (+2 links) ONLY; Evil Dress already live as #15157 via RezFlix run 20261203T223518Z (commit d18df557, newest 55316684) with the identical 2 URLs — Simba new-title portion superseded; 0 trailer keys (both candidate keys already live); no manifest drift)",
+ "end_num": 15162,
+ "live_base_head": "528b2bc382571f24fbf797e7233843ffc84bfeb7 (5h run 20261204T095725Z; H3 max verified from live files)",
+ "generated": "2026-12-04 (RezFlix 5-hourly run 20261204T095725Z — merge of 5 new RZ titles #15158 WWE Unreal 2025 (44 links, 3 seasons) + #15159 Anger Management 2012 (225 links, 2 seasons) + #15160 Saps at Sea 1940 (1 link + teaser) + #15161 The Fixer Uppers 1935 (1 link + teaser) + #15162 My Crazy Feminist Girlfriend 2026 (3 links); 2 trailer keys + encode completion Ping Mo Ce into old part 3 #3359 (+3 links); no manifest drift)",
  "counts": {
-  "total_titles": 712,
-  "movies": 109,
-  "series": 603,
-  "total_links": 45641,
+  "total_titles": 717,
+  "movies": 112,
+  "series": 605,
+  "total_links": 45915,
   "by_year": {
    "2024": 4,
-   "2026": 81,
+   "2026": 82,
    "2023": 8,
-   "2025": 15,
+   "2025": 16,
    "2014": 3,
    "1955": 2,
    "1960": 3,
@@ -75,15 +75,17 @@
    "1957": 1,
    "2022": 4,
    "2016": 1,
-   "2012": 1,
+   "2012": 2,
    "1916": 1,
-   "1915": 1
+   "1915": 1,
+   "1940": 1,
+   "1935": 1
   },
   "by_quality": {
-   "720p": 22021,
-   "1080p": 4029,
+   "720p": 22139,
+   "1080p": 4069,
    "540p": 293,
-   "480p": 14824,
+   "480p": 14940,
    "CAM 1080p": 118,
    "CAM 720p": 36,
    "Cam 1080p": 1,
@@ -7937,6 +7939,61 @@
    "quality": "1080p,720p",
    "rezflix_id": 36306,
    "identity_note": "Check-script resolved: TMDB 1474226 / tt36822366, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-02-10; origin ES; popularity 4.93, votes 27. 2 SoftSub Simba links 720/1080. Sizes from the feed حجم line (720: 705 MB, 1080: 1.4 GB, quality line in order). No teaser. Encoder Simba from filename. Avail tmdb movie:1474226 was ext-only [1, 0, 1] -> [1, 1] (real download now). Persian name لباس شیطانی (feed description «نام پارسی»)."
+  },
+  {
+   "title": "WWE Unreal",
+   "tmdb": 289485,
+   "imdb": "tt36614693",
+   "year": 2025,
+   "num": 15158,
+   "links": 44,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36238,
+   "identity_note": "Check-script resolved: TMDB 289485 / tt36614693, years feed 2025 / TMDB 2025 / OMDb 2025; first_air 2025-07-29, last_air 2026-07-21; origin US; popularity 8.94, votes 39. 44 SoftSub links 480/720/1080, 3 seasons, 15 episodes (45 feed records; S02E01 480p listed twice, 1 exact-duplicate URL dropped; S02E01 has no 1080p). No teaser. No sizes (series precedent). Encoder RezFlix (SoftSub.SigmaFa filenames). Persian name دنیای پشت پرده دبلیو دبلیو ای (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Anger Management",
+   "tmdb": 42878,
+   "imdb": "tt1986770",
+   "year": 2012,
+   "num": 15159,
+   "links": 225,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36240,
+   "identity_note": "Check-script resolved: TMDB 42878 / tt1986770, years feed 2012 / TMDB 2012 / OMDb 2012; first_air 2012-06-28, last_air 2014-12-22; origin US; popularity 39.20, votes 303. 225 SoftSub links 480/720/1080, 2 seasons, 100 episodes (S01E01-E10 + S02E01-E90; 1080p only S01E01-E10 + S02E01-E15). No teaser. No sizes (series precedent). Encoder RezFlix (SoftSub.SigmaFa filenames). Persian name مدیریت خشم (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Saps at Sea",
+   "tmdb": 46260,
+   "imdb": "tt0033022",
+   "year": 1940,
+   "num": 15160,
+   "links": 1,
+   "quality": "720p",
+   "rezflix_id": 36309,
+   "identity_note": "Check-script resolved: TMDB 46260 / tt0033022, years feed 1940 / TMDB 1940 / OMDb 1940; release 1940-04-29; origin US; popularity 1.02, votes 94. 1 Dubbed ZarFilm link 720p (325 MB) + teaser movie:46260. Sizes from the feed حجم line. Encoder ZarFilm from filename. Persian name احمق‌ ها در دریا (feed description «نام پارسی»)."
+  },
+  {
+   "title": "The Fixer Uppers",
+   "tmdb": 48817,
+   "imdb": "tt0026362",
+   "year": 1935,
+   "num": 15161,
+   "links": 1,
+   "quality": "720p",
+   "rezflix_id": 36310,
+   "identity_note": "Check-script resolved: TMDB 48817 / tt0026362, years feed 1935 / TMDB 1935 / OMDb 1935; release 1935-02-09; origin US; popularity 0.54, votes 48. 1 SoftSub ZarFilm link 720p (192 MB) + teaser movie:48817. Sizes from the feed حجم line. Encoder ZarFilm from filename. Persian name ترمیم‌ کنندگان زناشویی (feed description «نام پارسی»)."
+  },
+  {
+   "title": "My Crazy Feminist Girlfriend",
+   "tmdb": 1591961,
+   "imdb": "tt39107065",
+   "year": 2026,
+   "num": 15162,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36312,
+   "identity_note": "Check-script resolved: TMDB 1591961 / tt39107065, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-12-03; origin JP; popularity 17.07, votes 2. 3 SoftSub RezFlix links 480/720/1080. Sizes POSITION-mapped (labels permuted vs filenames: 1080p file 641 MB, 480p file 793 MB, 720p file 1.4 GB). No teaser. Encoder RezFlix (SS filenames). Persian name دوست‌ دختر فمینیست دیوانه من (feed description «نام پارسی»)."
   }
  ],
  "trailer_keys_added": [
@@ -8054,7 +8111,9 @@
   "movie:165068",
   "movie:1137888",
   "movie:1294462",
-  "tv:288672"
+  "tv:288672",
+  "movie:46260",
+  "movie:48817"
  ],
  "queued_titles": [
   {
@@ -8233,6 +8292,15 @@
    "part": "rz",
    "rezflix_id": null,
    "added": "SoftSub 1080p x265 (10bit WEB-DL PSA Film2Media, dlserver9090 peer host) + SoftSub 720p (WEBRip x264 YTS mp4, dlserver1010 Simba feed); record was 720p x265-only (1 Film2Media link); links inserted quality-desc under the existing SoftSub header; play key tt34691287 existed; films[] links 1->3 and counts updated in this merge (drift-free)"
+  },
+  {
+   "title": "Ping Mo Ce: The Red Sword of Eternal Love",
+   "tmdb": 800935,
+   "imdb": "tt14884402",
+   "num": 3359,
+   "part": "old-3",
+   "rezflix_id": 36313,
+   "added": "SoftSub 480/720/1080 (RezFlix dlserver1010 WEB-DL SS, 515 MB / 795 MB / 1 GB); record was Dubbed-only (3 moviezland Dubbed links); new SoftSub header inserted; play key tt14884402 existed; no index changes (old-part convention: search row exists, avail tmdb [1,1], no DTI/dl/avail-imdb)"
   }
  ],
  "twice_daily_2026_11_24_pm": {
