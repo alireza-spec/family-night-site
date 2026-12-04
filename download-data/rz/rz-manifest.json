@@ -3,13 +3,13 @@
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
  "end_num": 15157,
- "live_base_head": "d83111c443066c279e243fc1bdea966c703459a9 (5h run 20261203T223518Z; H3 max verified from live files)",
- "generated": "2026-12-04 (RezFlix 5-hourly run 20261203T223518Z — merge of 3 new RZ titles #15155 Celebrity IOU 2020 (207 links, 10 seasons) + #15156 Highway to Heaven 1984 (333 links, 5 seasons) + #15157 Evil Dress 2026 (2 links); 0 trailer keys; no manifest drift)",
+ "live_base_head": "5531668453ba30e110169772c4c0deed89055c6a (Simba merge 20261204 rebased; H3 max #15157 verified from live files)",
+ "generated": "2026-12-04 (Simba merge 20261204 rebased — encode completion In a Holidaze #15145 (+2 links) ONLY; Evil Dress already live as #15157 via RezFlix run 20261203T223518Z (commit d18df557, newest 55316684) with the identical 2 URLs — Simba new-title portion superseded; 0 trailer keys (both candidate keys already live); no manifest drift)",
  "counts": {
   "total_titles": 712,
   "movies": 109,
   "series": 603,
-  "total_links": 45639,
+  "total_links": 45641,
   "by_year": {
    "2024": 4,
    "2026": 81,
@@ -80,7 +80,7 @@
    "1915": 1
   },
   "by_quality": {
-   "720p": 22020,
+   "720p": 22021,
    "1080p": 4029,
    "540p": 293,
    "480p": 14824,
@@ -101,7 +101,8 @@
    "HDCAM 1080p": 1,
    "WEB-DL 1080p 10bit x265": 11,
    "WEB-DL 720p 10bit x265": 13,
-   "WEB-DL 1080p x265": 1
+   "WEB-DL 1080p x265": 1,
+   "1080p x265": 1
   }
  },
  "films": [
@@ -7800,8 +7801,8 @@
    "imdb": "tt34691287",
    "year": 2026,
    "num": 15145,
-   "links": 1,
-   "quality": "720p x265",
+   "links": 3,
+   "quality": "1080p x265,720p,720p x265",
    "rezflix_id": 36291,
    "identity_note": "Check-script resolved: TMDB 1588626 / tt34691287, feed 2026, TMDB 2026, OMDb 2026. date 2026-12-02; origin ['US']; popularity 36.2944, votes 15; TMDB title 'In a Holidaze'. No Persian name and no sizes (feed description not fetched) — rows carry size_text '' / size_bytes None. 1 RezFlix links + 1 teaser."
   },
@@ -8223,6 +8224,15 @@
    "part": 1,
    "rezflix_id": 36305,
    "added": "SoftSub 720/1080 WEBRip x264 YTS (RezFlix dlserver1010, Simba); record was CAM-only (3 HDTS Dubbed) - CAM links + joined play rows REMOVED per NO-CAM-WHEN-SUBTITLED (subtitled version arrived); playit-only audio row kept; trailer key movie:939541 already live; avail imdb key added [1,1]"
+  },
+  {
+   "title": "In a Holidaze",
+   "tmdb": 1588626,
+   "imdb": "tt34691287",
+   "num": 15145,
+   "part": "rz",
+   "rezflix_id": null,
+   "added": "SoftSub 1080p x265 (10bit WEB-DL PSA Film2Media, dlserver9090 peer host) + SoftSub 720p (WEBRip x264 YTS mp4, dlserver1010 Simba feed); record was 720p x265-only (1 Film2Media link); links inserted quality-desc under the existing SoftSub header; play key tt34691287 existed; films[] links 1->3 and counts updated in this merge (drift-free)"
   }
  ],
  "twice_daily_2026_11_24_pm": {
