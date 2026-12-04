@@ -2,16 +2,16 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15162,
+ "end_num": 15341,
  "live_base_head": "528b2bc382571f24fbf797e7233843ffc84bfeb7 (5h run 20261204T095725Z; H3 max verified from live files)",
  "generated": "2026-12-04 (RezFlix 5-hourly run 20261204T095725Z — merge of 5 new RZ titles #15158 WWE Unreal 2025 (44 links, 3 seasons) + #15159 Anger Management 2012 (225 links, 2 seasons) + #15160 Saps at Sea 1940 (1 link + teaser) + #15161 The Fixer Uppers 1935 (1 link + teaser) + #15162 My Crazy Feminist Girlfriend 2026 (3 links); 2 trailer keys + encode completion Ping Mo Ce into old part 3 #3359 (+3 links); no manifest drift)",
  "counts": {
-  "total_titles": 717,
+  "total_titles": 724,
   "movies": 112,
-  "series": 605,
-  "total_links": 45915,
+  "series": 612,
+  "total_links": 46335,
   "by_year": {
-   "2024": 4,
+   "2024": 34,
    "2026": 82,
    "2023": 8,
    "2025": 16,
@@ -49,8 +49,8 @@
    "1991": 5,
    "1992": 5,
    "1993": 7,
-   "1994": 10,
-   "2020": 5,
+   "1994": 36,
+   "2020": 11,
    "2007": 52,
    "2017": 5,
    "1997": 7,
@@ -58,9 +58,9 @@
    "1995": 10,
    "1999": 12,
    "2000": 13,
-   "2019": 3,
+   "2019": 19,
    "2018": 3,
-   "2021": 1,
+   "2021": 37,
    "2011": 1,
    "2001": 16,
    "2002": 24,
@@ -69,7 +69,7 @@
    "2004": 25,
    "2005": 40,
    "2006": 55,
-   "2013": 2,
+   "2013": 308,
    "2009": 58,
    "2010": 1,
    "1957": 1,
@@ -7994,6 +7994,83 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36312,
    "identity_note": "Check-script resolved: TMDB 1591961 / tt39107065, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-12-03; origin JP; popularity 17.07, votes 2. 3 SoftSub RezFlix links 480/720/1080. Sizes POSITION-mapped (labels permuted vs filenames: 1080p file 641 MB, 480p file 793 MB, 720p file 1.4 GB). No teaser. Encoder RezFlix (SS filenames). Persian name دوست‌ دختر فمینیست دیوانه من (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Crime",
+   "tmdb": 106349,
+   "imdb": "tt12759778",
+   "year": 2021,
+   "num": 15340,
+   "links": 36,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": null,
+   "identity_note": "sources-check 1526 merge (Simba/ML leg)"
+  },
+  {
+   "title": "Matchday: Inside FC Barcelona",
+   "tmdb": 95356,
+   "imdb": "tt11122508",
+   "year": 2019,
+   "num": 15341,
+   "links": 16,
+   "quality": "480p,720p",
+   "rezflix_id": null,
+   "identity_note": "sources-check 1526 merge (Simba/ML leg)"
+  },
+  {
+   "title": "Motive",
+   "tmdb": 46316,
+   "imdb": "tt2443340",
+   "year": 2013,
+   "num": 15342,
+   "links": 156,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": null,
+   "identity_note": "sources-check 1526 merge (Simba/ML leg)"
+  },
+  {
+   "title": "Rogue",
+   "tmdb": 47600,
+   "imdb": "tt2397255",
+   "year": 2013,
+   "num": 15343,
+   "links": 150,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": null,
+   "identity_note": "sources-check 1526 merge (Simba/ML leg)"
+  },
+  {
+   "title": "Honour",
+   "tmdb": 110758,
+   "imdb": "tt10535076",
+   "year": 2020,
+   "num": 15344,
+   "links": 6,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": null,
+   "identity_note": "sources-check 1526 merge (Simba/ML leg)"
+  },
+  {
+   "title": "Cadfael",
+   "tmdb": 35942,
+   "imdb": "tt0108717",
+   "year": 1994,
+   "num": 15345,
+   "links": 26,
+   "quality": "480p,720p",
+   "rezflix_id": null,
+   "identity_note": "sources-check 1526 merge (Simba/ML leg)"
+  },
+  {
+   "title": "The New Years",
+   "tmdb": 238106,
+   "imdb": "tt29615330",
+   "year": 2024,
+   "num": 15346,
+   "links": 30,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": null,
+   "identity_note": "sources-check 1526 merge (Simba/ML leg)"
   }
  ],
  "trailer_keys_added": [
@@ -8301,6 +8378,51 @@
    "part": "old-3",
    "rezflix_id": 36313,
    "added": "SoftSub 480/720/1080 (RezFlix dlserver1010 WEB-DL SS, 515 MB / 795 MB / 1 GB); record was Dubbed-only (3 moviezland Dubbed links); new SoftSub header inserted; play key tt14884402 existed; no index changes (old-part convention: search row exists, avail tmdb [1,1], no DTI/dl/avail-imdb)"
+  },
+  {
+   "title": "Trinity",
+   "tmdb": 294607,
+   "imdb": "tt37433759",
+   "num": 15061,
+   "part": "rz",
+   "rezflix_id": null,
+   "added": "sources-check 1526: +18 rows (Simba 18 new rows; encoder from filename (ValaMovie/Film2Media when present, else Simba))"
+  },
+  {
+   "title": "Toos De van der Valk ontvoering",
+   "tmdb": 302837,
+   "imdb": "tt38681811",
+   "num": 15143,
+   "part": "rz",
+   "rezflix_id": null,
+   "added": "sources-check 1526: +9 rows (Simba 9 new rows; encoder from filename (ValaMovie/Film2Media when present, else Simba))"
+  },
+  {
+   "title": "Pride and Prejudice",
+   "tmdb": 288672,
+   "imdb": "tt36475261",
+   "num": 15151,
+   "part": "rz",
+   "rezflix_id": null,
+   "added": "sources-check 1526: +15 rows (Simba 15 new rows; encoder from filename (ValaMovie/Film2Media when present, else Simba))"
+  },
+  {
+   "title": "Pride and Prejudice",
+   "tmdb": 288672,
+   "imdb": "tt36475261",
+   "num": 15151,
+   "part": "rz",
+   "rezflix_id": null,
+   "added": "sources-check 1526: +12 rows (SRM S01E01-E06 x 1080p/720p 10bit x265 (12 files, HEAD 200). E02-E06 are episodes entirely missing from the record. E01 )"
+  },
+  {
+   "title": "The Hunchback Soul of Paris",
+   "tmdb": 1480665,
+   "imdb": "tt37267166",
+   "num": 14402,
+   "part": "rz",
+   "rezflix_id": null,
+   "added": "sources-check 1526: +2 rows (ML 720p/480p KEEP BOTH (+251.7/+271.9 MiB), 1080p DEDUPE (+9.8 MiB < 100); ZarFilm-size comparison still unverifiable fr)"
   }
  ],
  "twice_daily_2026_11_24_pm": {
@@ -8490,5 +8612,96 @@
    },
    "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
   }
- ]
+ ],
+ "sources_check_2026_12_04_1526": {
+  "live_base_head": "03062187ac36e76cb1ada6807f1315f5709983d3",
+  "new_titles": [
+   {
+    "title": "Crime",
+    "tmdb": 106349,
+    "imdb": "tt12759778",
+    "num": 15340,
+    "links": 36
+   },
+   {
+    "title": "Matchday: Inside FC Barcelona",
+    "tmdb": 95356,
+    "imdb": "tt11122508",
+    "num": 15341,
+    "links": 16
+   },
+   {
+    "title": "Motive",
+    "tmdb": 46316,
+    "imdb": "tt2443340",
+    "num": 15342,
+    "links": 156
+   },
+   {
+    "title": "Rogue",
+    "tmdb": 47600,
+    "imdb": "tt2397255",
+    "num": 15343,
+    "links": 150
+   },
+   {
+    "title": "Honour",
+    "tmdb": 110758,
+    "imdb": "tt10535076",
+    "num": 15344,
+    "links": 6
+   },
+   {
+    "title": "Cadfael",
+    "tmdb": 35942,
+    "imdb": "tt0108717",
+    "num": 15345,
+    "links": 26
+   },
+   {
+    "title": "The New Years",
+    "tmdb": 238106,
+    "imdb": "tt29615330",
+    "num": 15346,
+    "links": 30
+   }
+  ],
+  "completions": [
+   {
+    "title": "Trinity",
+    "tmdb": 294607,
+    "imdb": "tt37433759",
+    "num": 15061,
+    "links_added": 18
+   },
+   {
+    "title": "Toos De van der Valk ontvoering",
+    "tmdb": 302837,
+    "imdb": "tt38681811",
+    "num": 15143,
+    "links_added": 9
+   },
+   {
+    "title": "Pride and Prejudice",
+    "tmdb": 288672,
+    "imdb": "tt36475261",
+    "num": 15151,
+    "links_added": 15
+   },
+   {
+    "title": "Pride and Prejudice",
+    "tmdb": 288672,
+    "imdb": "tt36475261",
+    "num": 15151,
+    "links_added": 12
+   },
+   {
+    "title": "The Hunchback Soul of Paris",
+    "tmdb": 1480665,
+    "imdb": "tt37267166",
+    "num": 14402,
+    "links_added": 2
+   }
+  ]
+ }
 }

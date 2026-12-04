@@ -72835,6 +72835,51 @@
   },
   "year": 1931
  },
+ "tt0030824": {
+  "imdb": "tt0030824",
+  "num": 15225,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Swiss.Miss.1938.DvdRip.Colorized.Fa.Dubbed.Golchindl.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Swiss.Miss.1938.DvdRip.HQ.Fa.Dubbed.Golchindl.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Swiss Miss",
+  "tmdb_key": "movie:82394",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 1938
+ },
  "tt0033676": {
   "imdb": "tt0033676",
   "num": 15004,
@@ -73085,6 +73130,65 @@
   },
   "year": 1953
  },
+ "tt0048248": {
+  "imdb": "tt0048248",
+  "num": 15241,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/The.Kentuckian.1955.1080p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/The.Kentuckian.1955.720p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/The.Kentuckian.1955.480p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "The Kentuckian",
+  "tmdb_key": "movie:66035",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 1955
+ },
  "tt0048624": {
   "imdb": "tt0048624",
   "num": 15086,
@@ -73309,6 +73413,65 @@
    "url": "http://drive2.google.dl175m.info/tizer/A.Touch.of.Zen.1971.Trailer.mp4"
   },
   "year": 1971
+ },
+ "tt0065021": {
+  "imdb": "tt0065021",
+  "num": 15255,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "Simba",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/flying.1080.simba.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Simba",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/flying.720.simba.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Simba",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/flying.480.simba.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Flying Phantom Ship",
+  "tmdb_key": "movie:76722",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://drive3.google.dlserver8080.info/tizer/Flying.Phantom.Ship.1969.Trailer.mp4"
+  },
+  "year": 1969
  },
  "tt0068555": {
   "imdb": "tt0068555",
@@ -73580,6 +73743,68 @@
   },
   "year": 1986
  },
+ "tt0091637": {
+  "imdb": "tt0091637",
+  "num": 15209,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/No.Mercy.1986.720p.BrRip.AAC.YIFY.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "No Mercy",
+  "tmdb_key": "movie:26789",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 1986
+ },
+ "tt0098180": {
+  "imdb": "tt0098180",
+  "num": 15210,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/Red.Scorpion.1988.720p.BrRip.YIF.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Red Scorpion",
+  "tmdb_key": "movie:12663",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 1988
+ },
  "tt0099653": {
   "imdb": "tt0099653",
   "num": 10879,
@@ -73638,6 +73863,96 @@
    "url": null
   },
   "year": 1990
+ },
+ "tt0112459": {
+  "imdb": "tt0112459",
+  "num": 15198,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://peer.tct.146.dlserver1010.info/film/Baran.1995.720p.20.28MarzFun.ir.29.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Barsaat",
+  "tmdb_key": "movie:46375",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 1995
+ },
+ "tt0113292": {
+  "imdb": "tt0113292",
+  "num": 15242,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/Peace.Hotel.1995.1080p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/Peace.Hotel.1995.720p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/Peace.Hotel.1995.480p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Peace Hotel",
+  "tmdb_key": "movie:50840",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 1995
  },
  "tt0118692": {
   "imdb": "tt0118692",
@@ -73742,6 +74057,37 @@
    "url": null
   },
   "year": 1997
+ },
+ "tt0213611": {
+  "imdb": "tt0213611",
+  "num": 15192,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "NoSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/FILM/Ghodrat.Va.Iman.1977.DVDRip.LQ.SaberFun.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Dharam Veer",
+  "tmdb_key": "movie:213188",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 1977
  },
  "tt0213847": {
   "imdb": "tt0213847",
@@ -73950,6 +74296,82 @@
    "url": "http://peer.tct.124.giftmond.ir/tizer/Zu_Warriors_2001.mp4"
   },
   "year": 2001
+ },
+ "tt0307873": {
+  "imdb": "tt0307873",
+  "num": 15217,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/Raaz.2002.720p.WebDL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/Raaz.2002.480p.WebDL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Raaz",
+  "tmdb_key": "movie:20731",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2002
+ },
+ "tt0315398": {
+  "imdb": "tt0315398",
+  "num": 15246,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Christmas.Rush.2002.DVDRip.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Christmas Rush",
+  "tmdb_key": "movie:31066",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://s1.dlserver1010.info/tizerjadid/Christmas.Rush.2002.mp4"
+  },
+  "year": 2002
  },
  "tt0329111": {
   "imdb": "tt0329111",
@@ -74204,6 +74626,51 @@
   },
   "year": 2003
  },
+ "tt0398029": {
+  "imdb": "tt0398029",
+  "num": 15248,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/The.Last.Drop.2006.720p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/The.Last.Drop.2006.480p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "The Last Drop",
+  "tmdb_key": "movie:2911",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://s1.dlserver1010.info/tizerjadid/The.Last.Drop.2006.mp4"
+  },
+  "year": 2006
+ },
  "tt0411117": {
   "imdb": "tt0411117",
   "num": 10889,
@@ -74234,6 +74701,37 @@
    "url": null
   },
   "year": 2005
+ },
+ "tt0418460": {
+  "imdb": "tt0418460",
+  "num": 15228,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Aitraaz.2004.DVDRip.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Aitraaz",
+  "tmdb_key": "movie:22315",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "https://dl1.uploding.sbs/Movies4/2004/Aitraaz.2004/Aitraaz.2004.Trailer.mp4"
+  },
+  "year": 2004
  },
  "tt0420260": {
   "imdb": "tt0420260",
@@ -75377,6 +75875,79 @@
   },
   "year": 2010
  },
+ "tt0991167": {
+  "imdb": "tt0991167",
+  "num": 15247,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Ping_Pong_Playa_2007_1080p_RARBG.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Ping_Pong_Playa_2007_720p_RARBG.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Ping.Pong.Playa.2007.720p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Ping.Pong.Playa.2007.480p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Ping Pong Playa",
+  "tmdb_key": "movie:14204",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://s1.dlserver1010.info/tizerjadid/Ping%20Pong%20Playa%202007.mp4"
+  },
+  "year": 2008
+ },
  "tt0995854": {
   "imdb": "tt0995854",
   "num": 10881,
@@ -75421,6 +75992,51 @@
    "url": null
   },
   "year": 2021
+ },
+ "tt10009796": {
+  "imdb": "tt10009796",
+  "num": 15202,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/Kevin.Hart.Irresponsible.2019.720p.WEB-DL.AMRAP.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "PSA",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/Kevin.Hart.Irresponsible.2019.720p.x265.WEBRip.PSA.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Kevin Hart: Irresponsible",
+  "tmdb_key": "movie:592136",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2019
  },
  "tt10016724": {
   "imdb": "tt10016724",
@@ -75578,6 +76194,37 @@
    "url": "https://ymnyrfzzs84wqjrdxmmh85rn.abrtech.top/rD7g/Series/Orphan.Black.Echoes/S01/Orphan.Black..Echoes.Teaser.Trailer.mp4"
   },
   "year": 2023
+ },
+ "tt10075442": {
+  "imdb": "tt10075442",
+  "num": 15240,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/%40Nelimovies.Classic.Again.2020.480p.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Classic Again",
+  "tmdb_key": "movie:664511",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://peer.tct.124.dlserver1010.info/tizer/Classic-Again-2020.mp4"
+  },
+  "year": 2020
  },
  "tt10166622": {
   "imdb": "tt10166622",
@@ -75931,6 +76578,96 @@
    "url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Trailers/tt10166622.mp4"
   },
   "year": 2022
+ },
+ "tt10182822": {
+  "imdb": "tt10182822",
+  "num": 15221,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/Loro.2018.720p.BrRip.YIFY.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/Loro.2018.480p.BrRip.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Loro",
+  "tmdb_key": "movie:541660",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://peer.sn1.dlserver1010.info/tizer/Loro.2018.Trailer.mp4"
+  },
+  "year": 2018
+ },
+ "tt10207954": {
+  "imdb": "tt10207954",
+  "num": 15195,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Kalki_2019.720p_WEB-DL.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Kalki_2019.WEB-DL.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Kalki",
+  "tmdb_key": "movie:610096",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2019
  },
  "tt10278918": {
   "imdb": "tt10278918",
@@ -77000,6 +77737,51 @@
   },
   "year": 2021
  },
+ "tt10406410": {
+  "imdb": "tt10406410",
+  "num": 15234,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/Lies.We.Tell.2023.1080p.WEB-DL.YIFY.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/Lies.We.Tell.2023.720p.WEB-DL.YIFY.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Lies We Tell",
+  "tmdb_key": "movie:1154265",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://exchange.port.sn.dlserver1010.info/tizer/Lies.We.Tell.2023.mp4"
+  },
+  "year": 2023
+ },
  "tt10687980": {
   "imdb": "tt10687980",
   "num": 14990,
@@ -77145,6 +77927,51 @@
    "url": "http://drive2.google.dl175m.info/tizer/Adoration.2008.Trailer.mp4"
   },
   "year": 2009
+ },
+ "tt10763494": {
+  "imdb": "tt10763494",
+  "num": 15190,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/FILM/The.Cure.2020.1080p.WEB-DL.YTS.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/FILM/The.Cure.2020.720p.WEB-DL.YTS.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "The Cure",
+  "tmdb_key": "movie:710478",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2020
  },
  "tt1077091": {
   "imdb": "tt1077091",
@@ -77697,6 +78524,51 @@
    "url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Trailers/tt10857164.mp4"
   },
   "year": 2022
+ },
+ "tt10900496": {
+  "imdb": "tt10900496",
+  "num": 15166,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/92691-tt10900496-720p-Hardsub-[AriaMedia].mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/92691-tt10900496-480p-Hardsub-[AriaMedia].mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Mircin",
+  "tmdb_key": "movie:1151831",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2019
  },
  "tt1091229": {
   "imdb": "tt1091229",
@@ -79563,6 +80435,96 @@
   },
   "year": 2021
  },
+ "tt1153085": {
+  "imdb": "tt1153085",
+  "num": 15250,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/film/2508-tt1153085-720p-Hardsub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/film/2508-tt1153085-480p-Hardsub.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Semum",
+  "tmdb_key": "movie:47791",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2008
+ },
+ "tt11680920": {
+  "imdb": "tt11680920",
+  "num": 15165,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/Music.School.2023.720p.WEB.DL.softsub.moviepovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/Music.School.2023.480p.WEB.DL.softsub.moviepovie.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Music School",
+  "tmdb_key": "movie:984975",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://exchange.port.sn.dlserver1010.info/tizer/Music%20School%202023.Trailer.Bollywood1.mp4"
+  },
+  "year": 2023
+ },
  "tt11685912": {
   "imdb": "tt11685912",
   "num": 10716,
@@ -80286,6 +81248,51 @@
   },
   "year": 2021
  },
+ "tt11733790": {
+  "imdb": "tt11733790",
+  "num": 15206,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/John.Was.Trying.To.Contact.Aliens.2020.1080p.WEB-DL.Yify.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/John.Was.Trying.To.Contact.Aliens.2020.720p.WEB-DL.Yify.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "John Was Trying to Contact Aliens",
+  "tmdb_key": "movie:656353",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2020
+ },
  "tt1174735": {
   "imdb": "tt1174735",
   "num": 15097,
@@ -80998,6 +82005,37 @@
   },
   "year": 2010
  },
+ "tt11924476": {
+  "imdb": "tt11924476",
+  "num": 15203,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/A.Werewolf.In.England.2020.720p.WEB-DL.Yify.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "A Werewolf in England",
+  "tmdb_key": "movie:710217",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2020
+ },
  "tt11981568": {
   "imdb": "tt11981568",
   "num": 10838,
@@ -81687,6 +82725,65 @@
   ],
   "title": "Back to the Titanic",
   "tmdb_key": "movie:682666",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2020
+ },
+ "tt12132452": {
+  "imdb": "tt12132452",
+  "num": 15170,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Huo.Yuanjia.2019.1080p.WEB-DL.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Huo.Yuanjia.2019.720p.WEB-DL.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Huo.Yuanjia.2019.480p.WEB-DL.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Huo Yuanjia",
+  "tmdb_key": "movie:728726",
   "type": "movie",
   "video_mp4": {
    "is_trailer": false,
@@ -82794,6 +83891,37 @@
    "url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Trailers/tt12661338.mp4"
   },
   "year": 2022
+ },
+ "tt12745216": {
+  "imdb": "tt12745216",
+  "num": 15205,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/Anthony.2020.720p.WEB-DL.Yify.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Anthony",
+  "tmdb_key": "movie:728096",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2020
  },
  "tt1274586": {
   "imdb": "tt1274586",
@@ -95374,6 +96502,51 @@
   },
   "year": 2020
  },
+ "tt1340838": {
+  "imdb": "tt1340838",
+  "num": 15218,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/Raaz.The.Mystery.Continues.2009.720p.WebDL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/Raaz.The.Mystery.Continues.2009.480p.WebDL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Raaz: The Mystery Continues...",
+  "tmdb_key": "movie:15980",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2009
+ },
  "tt13622958": {
   "imdb": "tt13622958",
   "num": 10847,
@@ -96310,6 +97483,51 @@
   },
   "year": 2021
  },
+ "tt1369845": {
+  "imdb": "tt1369845",
+  "num": 15230,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/Wizards.of.Waverly.Place.The.Movie.2009.720p.WEB-DL.YIFY.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/Wizards.of.Waverly.Place.The.Movie.2009.480p.WEB-DL.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Wizards of Waverly Place: The Movie",
+  "tmdb_key": "movie:26736",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://peer.sn1.dlserver1010.info/tizer/Wizards.of.Waverly.Place.The.Movie.2009.Trailer.mp4"
+  },
+  "year": 2009
+ },
  "tt1379182": {
   "imdb": "tt1379182",
   "num": 10903,
@@ -96610,6 +97828,155 @@
   },
   "year": 2023
  },
+ "tt13841546": {
+  "imdb": "tt13841546",
+  "num": 15207,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/The.Emperors.Sword.2020.1080p.BluRay.x264.AAC5.1.YIFY.SoftSub.SaberFun.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/The.Emperors.Sword.2020.720p.BluRay.x264.AAC.YIFY.SoftSub.SaberFun.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "The Emperor's Sword",
+  "tmdb_key": "movie:686329",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2020
+ },
+ "tt13893464": {
+  "imdb": "tt13893464",
+  "num": 15212,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/New.Year.Blues.2021.1080p.BluRay.x264.AAC5.1.YIFY.SoftSub.SaberFun.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/New.Year.Blues.2021.720p.BluRay.x264.AAC.YIFY.SoftSub.SaberFun.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "New Year Blues",
+  "tmdb_key": "movie:622024",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2021
+ },
+ "tt13925470": {
+  "imdb": "tt13925470",
+  "num": 15171,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/18374-tt13925470-1080p-Hardsub-%5BAriaMedia%5D.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/18374-tt13925470-720p-Hardsub-%5BAriaMedia%5D.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/18374-tt13925470-480p-Hardsub-%5BAriaMedia%5D.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Yağmur Rengi",
+  "tmdb_key": "movie:839983",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2021
+ },
  "tt13929756": {
   "imdb": "tt13929756",
   "num": 10797,
@@ -96895,6 +98262,96 @@
    "url": "https://ymnyrfzzs84wqjrdxmmh85rn.abrtech.top/rD7g/Series/Echo/S01/Echo_Official_Trailer.mp4"
   },
   "year": 2023
+ },
+ "tt13968380": {
+  "imdb": "tt13968380",
+  "num": 15235,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/The.Elderly.2022.1080p.WEB-DL.YIFY.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/The.Elderly.2022.720p.WEB-DL.YIFY.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "The Elderly",
+  "tmdb_key": "movie:994128",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://exchange.port.sn.dlserver1010.info/tizer/The.Elderly.2022.Trailer.mp4"
+  },
+  "year": 2023
+ },
+ "tt1398941": {
+  "imdb": "tt1398941",
+  "num": 15182,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Superman.Batman.Public.Enemies.2009.720p.vidbox.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Superman.Batman.Public.Enemies.2009.480p.vidbox.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Superman/Batman: Public Enemies",
+  "tmdb_key": "movie:22855",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2009
  },
  "tt14042066": {
   "imdb": "tt14042066",
@@ -99107,6 +100564,65 @@
   },
   "year": 2023
  },
+ "tt14279982": {
+  "imdb": "tt14279982",
+  "num": 15223,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/HIT.2.2022.1080p.WEB-DL.HardSub.%5B1.61GB%5D.OrTa.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/HIT.2.2022.720p.WEB-DL.HardSub.%5B909MB%5D.OrTa.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/HIT.2.2022.480p.WEB-DL.HardSub.%5B522MB%5D.OrTa.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "HIT: The 2nd Case",
+  "tmdb_key": "movie:811945",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://peer.sn1.dlserver1010.info/tizer/HIT.2.mp4"
+  },
+  "year": 2022
+ },
  "tt14371926": {
   "imdb": "tt14371926",
   "num": 10739,
@@ -99792,6 +101308,76 @@
     "season": null,
     "size_bytes": null,
     "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/The.Night.Driver.2026.480p.WEB-DL.x264.SoftSub.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "WEB-DL 480p",
+    "quality_label": "web-dl 480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/The.Night.Driver.2026.720p.WEB-DL.YIFY.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "WEB-DL 720p",
+    "quality_label": "web-dl 720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/The.Night.Driver.2026.1080p.WEB-DL.6CH.YIFY.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "WEB-DL 1080p",
+    "quality_label": "web-dl 1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Movielandz",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "https://dl.moviezland.ir/movies/foreign/6-1405/The.Night.Driver.2026.WEB-DL.1080p.Sub.Farsi.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": 1889575465,
+    "size_text": "1.76 GB"
+   },
+   {
+    "encoder": "Movielandz",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "https://dl.moviezland.ir/movies/foreign/6-1405/The.Night.Driver.2026.WEB-DL.720p.Sub.Farsi.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": 1097811466,
+    "size_text": "1.02 GB"
    }
   ],
   "title": "The Night Driver",
@@ -100771,6 +102357,37 @@
    "url": "https://zz6rb5sa7t84cqpedeeqwjw5.abrtech.top/oG4i/Series/Mrs.Davis/S01/Mrs._Davis_Season_1_Trailer.mp4"
   },
   "year": 2023
+ },
+ "tt1480660": {
+  "imdb": "tt1480660",
+  "num": 15186,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://peer.tct.149.dlserver1010.info/morteza_movie/Halo.Legends.2010.480p.Farsi.Dubbed.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Halo Legends",
+  "tmdb_key": "movie:573531",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2010
  },
  "tt14833612": {
   "imdb": "tt14833612",
@@ -103228,6 +104845,110 @@
    "url": null
   },
   "year": 2021
+ },
+ "tt15053518": {
+  "imdb": "tt15053518",
+  "num": 15239,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Torn.Hearts.2022.1080p.WEB-DL.YIFY.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Torn.Hearts.2022.720p.WEB-DL.YIFY.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Torn.Hearts.2022.480p.WEB-DL.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Torn Hearts",
+  "tmdb_key": "movie:852830",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://s1.dlserver1010.info/tizerjadid/Torn.Hearts.2022.Trailer.mp4"
+  },
+  "year": 2022
+ },
+ "tt1517216": {
+  "imdb": "tt1517216",
+  "num": 15183,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Mai.Mai.Miracle.2009.720p.vidbox.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Mai.Mai.Miracle.2009.480p.vidbox.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Mai Mai Miracle",
+  "tmdb_key": "movie:64809",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2009
  },
  "tt1519931": {
   "imdb": "tt1519931",
@@ -109133,6 +110854,65 @@
   },
   "year": 2024
  },
+ "tt16156616": {
+  "imdb": "tt16156616",
+  "num": 15233,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/How.to.Date.Billy.Walsh.2024.1080p.WEB-DL.YIFY.SoftSub.AvaMovie..mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/How.to.Date.Billy.Walsh.2024.720p.WEB-DL.YIFY.SoftSub.AvaMovie..mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/How.to.Date.Billy.Walsh.2024.480p.WEB-DL.RMT.SoftSub.AvaMovie..mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "How to Date Billy Walsh",
+  "tmdb_key": "movie:1017633",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://exchange.port.sn.dlserver1010.info/tizer/How.to.Date.Billy.Walsh.2024.Trailer.mp4"
+  },
+  "year": 2024
+ },
  "tt16227044": {
   "imdb": "tt16227044",
   "num": 14970,
@@ -110859,6 +112639,65 @@
   },
   "year": 2022
  },
+ "tt1646876": {
+  "imdb": "tt1646876",
+  "num": 15227,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/16.Wishes.2010.1080p.BrRip.YIFY.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/16.Wishes.2010.720p.BrRip.YIFY.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/16.Wishes.2010.480p.BrRip.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "16 Wishes",
+  "tmdb_key": "movie:40205",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2010
+ },
  "tt16867040": {
   "imdb": "tt16867040",
   "num": 10707,
@@ -111158,6 +112997,51 @@
    "url": "https://ymnyrfzzs84wqjrdxmmh85rn.abrtech.top/rD7g/Series/Manhunt/S01/Manhunt_Official_Trailer.mp4"
   },
   "year": 2024
+ },
+ "tt1693872": {
+  "imdb": "tt1693872",
+  "num": 15215,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/filmjaded/Red.Faction.Origins.2011.BluRay.1080p.Ganool.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/filmjaded/Red.Faction.Origins.2011.BluRay.720p.%20Ganool.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Red Faction: Origins",
+  "tmdb_key": "movie:65945",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2011
  },
  "tt16969708": {
   "imdb": "tt16969708",
@@ -111562,6 +113446,37 @@
    "url": null
   },
   "year": 2010
+ },
+ "tt1725986": {
+  "imdb": "tt1725986",
+  "num": 15201,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/Some.Kind.Of.Beautiful.2014.BRrip.720p.Ganool.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Some Kind of Beautiful",
+  "tmdb_key": "movie:253344",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2014
  },
  "tt1727816": {
   "imdb": "tt1727816",
@@ -113937,6 +115852,51 @@
   },
   "year": 2024
  },
+ "tt18436986": {
+  "imdb": "tt18436986",
+  "num": 15245,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive2.google.dlserver8080.info/film/Qodrat.2022.1080p.WEB-DL.x264-YIFY.SoftSub.BMB.C8DB8DDD.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive2.google.dlserver8080.info/film/Qodrat.2022.720p.WEB-DL.x264-YIFY.SoftSub.BMB.CEFA3E88.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "The Unholy",
+  "tmdb_key": "movie:1026836",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://drive2.google.dlserver8080.info/tizer/1434659607842-pgv4ql-1672808526237.mp4"
+  },
+  "year": 2022
+ },
  "tt18552362": {
   "imdb": "tt18552362",
   "num": 10723,
@@ -114701,6 +116661,65 @@
    "url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Trailers/tt1883092.mp4"
   },
   "year": 2013
+ },
+ "tt19113292": {
+  "imdb": "tt19113292",
+  "num": 15226,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Missing.The.Lucie.Blackman.Case.2023.1080p.Farsi.Subbed.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Missing.The.Lucie.Blackman.Case.2023.720p.Farsi.Subbed.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Missing.The.Lucie.Blackman.Case.2023.480p.Farsi.Subbed.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Missing: The Lucie Blackman Case",
+  "tmdb_key": "movie:1082168",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "https://play.doostihaa.com/Teaser/Missing.The.Lucie.Blackman.Case.2023.Trailer.mp4"
+  },
+  "year": 2023
  },
  "tt19500224": {
   "imdb": "tt19500224",
@@ -115809,6 +117828,51 @@
   },
   "year": 2022
  },
+ "tt2016242": {
+  "imdb": "tt2016242",
+  "num": 15229,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "https://dl1.uploding.sbs/Movies5/2014/Mirage.2014/Mirage.2014.720p.WEB-DL.YIFY.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "https://dl1.uploding.sbs/Movies5/2014/Mirage.2014/Mirage.2014.480p.WEB-DL.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Mirage",
+  "tmdb_key": "movie:287503",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "https://dl1.uploding.sbs/Movies5/2014/Mirage.2014/MIRAGE.2014.Trailer.mp4"
+  },
+  "year": 2014
+ },
  "tt20259432": {
   "imdb": "tt20259432",
   "num": 10796,
@@ -116162,6 +118226,65 @@
   },
   "year": 2023
  },
+ "tt20501472": {
+  "imdb": "tt20501472",
+  "num": 15224,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Arved.2022.1080p.WEB-DL.YIFY.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Arved.2022.720p.WEB-DL.YIFY.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Arved.2022.480p.WEB-DL.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Arvéd",
+  "tmdb_key": "movie:859572",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2022
+ },
  "tt2061756": {
   "imdb": "tt2061756",
   "num": 15012,
@@ -116321,6 +118444,37 @@
    "url": "https://ymnyrfzzs84wqjrdxmmh85rn.abrtech.top/rD7g/Series/Dear.Child/S01/Dear_Child_Official_Trailer.mp4"
   },
   "year": 2023
+ },
+ "tt2086799": {
+  "imdb": "tt2086799",
+  "num": 15222,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/Amen.2011.720p.HDRip.ZrL.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Amen",
+  "tmdb_key": "movie:155096",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://peer.sn1.dlserver1010.info/tizer/Amen.2011.Trailer.mp4"
+  },
+  "year": 2011
  },
  "tt20881394": {
   "imdb": "tt20881394",
@@ -117800,6 +119954,51 @@
   },
   "year": 2024
  },
+ "tt21398196": {
+  "imdb": "tt21398196",
+  "num": 15164,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/Siya.2023.720p.WebDL.HardSub.Golchindl.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/Siya.2023.480p.WebDL.HardSub.Golchindl.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Siya",
+  "tmdb_key": "movie:1010385",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2022
+ },
  "tt21433150": {
   "imdb": "tt21433150",
   "num": 10714,
@@ -118433,6 +120632,65 @@
    "url": null
   },
   "year": 2023
+ },
+ "tt2190193": {
+  "imdb": "tt2190193",
+  "num": 15252,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Back.to.the.Sea.2012.1080p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Back.to.the.Sea.2012.720p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Back.to.the.Sea.2012.480p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Back to the Sea",
+  "tmdb_key": "movie:137200",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://drive3.google.dlserver8080.info/tizer/Back_to_the_Sea_2012.mp4"
+  },
+  "year": 2012
  },
  "tt2191671": {
   "imdb": "tt2191671",
@@ -119741,6 +121999,124 @@
    "url": "http://exchange.port.sn.giftmond.ir/tizer/Werner.Herzog.Radical.Dreamer.2022.Trailer.mp4"
   },
   "year": 2022
+ },
+ "tt2197823": {
+  "imdb": "tt2197823",
+  "num": 15237,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/Barbie.in.a.Mermaid.Tale.2.2011.1080p.WEB-DL.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/Barbie.in.a.Mermaid.Tale.2.2011.720p.WEB-DL.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/Barbie.in.a.Mermaid.Tale.2.2011.480p.WEB-DL.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Barbie in A Mermaid Tale 2",
+  "tmdb_key": "movie:91342",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://exchange.port.sn.dlserver1010.info/tizer/Barbie.in.a.Mermaid.Tale.2.2011.mp4"
+  },
+  "year": 2012
+ },
+ "tt21983200": {
+  "imdb": "tt21983200",
+  "num": 15236,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive.google.dlserver8080.info/film/New.Normal.2023.1080p.AMZN.WEB-DL.SS.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive.google.dlserver8080.info/film/New.Normal.2023.720p.AMZN.WEB-DL.SS.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive.google.dlserver8080.info/film/New.Normal.2023.480p.AMZN.WEB-DL.SS.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "New Normal",
+  "tmdb_key": "movie:987072",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://drive.google.dlserver8080.info/tizer/New.Normal.2023.Trailer.mp4"
+  },
+  "year": 2023
  },
  "tt22012992": {
   "imdb": "tt22012992",
@@ -121455,6 +123831,127 @@
   },
   "year": 2013
  },
+ "tt23469812": {
+  "imdb": "tt23469812",
+  "num": 15244,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive2.google.dlserver8080.info/film/Looking.Through.Water.2025.720p.SoftSub.MoviePovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Looking Through Water",
+  "tmdb_key": "movie:1044768",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://drive2.google.dlserver8080.info/tizer/LOOKING.THROUGH.WATER.Trailer.mp4"
+  },
+  "year": 2025
+ },
+ "tt2359121": {
+  "imdb": "tt2359121",
+  "num": 15249,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Miracle.Apples.2013.1080p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Miracle.Apples.2013.720p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Miracle.Apples.2013.480p.BluRay.Dubbed.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Miracle Apples",
+  "tmdb_key": "movie:241686",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://s1.dlserver1010.info/tizerjadid/Miracle.Apples.2013.mp4"
+  },
+  "year": 2013
+ },
+ "tt2364547": {
+  "imdb": "tt2364547",
+  "num": 15213,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/filmjaded/Fabulous%2030%202011%20BluRay%20720p%20.Ganool.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Fabulous 30",
+  "tmdb_key": "movie:86663",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2011
+ },
  "tt2409302": {
   "imdb": "tt2409302",
   "num": 14937,
@@ -121485,6 +123982,37 @@
    "url": "http://peer.tct.146.giftmond.ir/tizer/Why.Dont.You.Play.in.Hell.2013.Trailer.mp4"
   },
   "year": 2013
+ },
+ "tt2464690": {
+  "imdb": "tt2464690",
+  "num": 15208,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/The.Rack.Pack.2016.WEBRip.720p.SoftSub.SaberFun.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "The Rack Pack",
+  "tmdb_key": "movie:377516",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2016
  },
  "tt24744192": {
   "imdb": "tt24744192",
@@ -122173,6 +124701,51 @@
   },
   "year": 2024
  },
+ "tt26520932": {
+  "imdb": "tt26520932",
+  "num": 15220,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/Wild.Life.2023.720p.Farsi.Subbed.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/Wild.Life.2023.480p.Farsi.Subbed.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Wild Life",
+  "tmdb_key": "movie:1096369",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://peer.sn1.dlserver1010.info/tizer/Wild.Life.2023.Trailer.mp4"
+  },
+  "year": 2023
+ },
  "tt2655788": {
   "imdb": "tt2655788",
   "num": 15015,
@@ -122217,6 +124790,37 @@
    "url": "http://drive3.google.dl175m.info/tizer/11.6.2013.Trailer.mp4"
   },
   "year": 2013
+ },
+ "tt26655205": {
+  "imdb": "tt26655205",
+  "num": 15167,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Some.Rain.Must.Fall.2024.720p.WEB-DL.HardSub.mp4",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Some Rain Must Fall",
+  "tmdb_key": "movie:1081918",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://s1.dlserver1010.info/tizerjadid/Some.Rain.Must.Fall.2024.Trailer.mp4"
+  },
+  "year": 2024
  },
  "tt26787296": {
   "imdb": "tt26787296",
@@ -123144,6 +125748,51 @@
   },
   "year": 2024
  },
+ "tt27671269": {
+  "imdb": "tt27671269",
+  "num": 15231,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Miss.Shampoo.2023.720p.NF.WEB-DL.SS.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Miss.Shampoo.2023.480p.NF.WEB-DL.SS.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Miss Shampoo",
+  "tmdb_key": "movie:1016392",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://peer.sn1.dlserver1010.info/tizer/Miss.Shampoo.2023.trailer.mp4"
+  },
+  "year": 2023
+ },
  "tt27695005": {
   "imdb": "tt27695005",
   "num": 14955,
@@ -123332,6 +125981,51 @@
   },
   "year": 2023
  },
+ "tt27728519": {
+  "imdb": "tt27728519",
+  "num": 15232,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/INumber.Number.Jozi.Gold.2023.1080p.WEB-DL.x264.AAC5.1-YTS.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://exchange.port.sn.dlserver1010.info/film/INumber.Number.Jozi.Gold.2023.720p.WEB-DL.x264.AAC-YTS.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "iNumber Number: Jozi Gold",
+  "tmdb_key": "movie:1129956",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://exchange.port.sn.dlserver1010.info/tizer/INumber.Number.Jozi.Gold.2023.Official.Trailer.AvaMovie.mp4"
+  },
+  "year": 2023
+ },
  "tt27802226": {
   "imdb": "tt27802226",
   "num": 14404,
@@ -123376,6 +126070,51 @@
    "url": null
   },
   "year": 2026
+ },
+ "tt28356014": {
+  "imdb": "tt28356014",
+  "num": 15168,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/Jo.Tera.Hai.Woh.Mera.Hai.2024.1080p.WEB.DL.H264.SoftSub.9Movie.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/Jo.Tera.Hai.Woh.Mera.Hai.2024.720p.WEB.DL.H264.SoftSub.9Movie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Jo Tera Hai Woh Mera Hai",
+  "tmdb_key": "movie:1354920",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://peer.tct.124.dlserver1010.info/tizer/803114Jo%20Tera%20Hai%20Woh%20Mera%20Hai%20-%20Official%20Trailer%20%20Jio%20Cinema%20%2020th%20Sep%202024.mp4"
+  },
+  "year": 2024
  },
  "tt28359277": {
   "imdb": "tt28359277",
@@ -125993,6 +128732,37 @@
   },
   "year": 2024
  },
+ "tt2978462": {
+  "imdb": "tt2978462",
+  "num": 15200,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/film/Dolphin.Tale.2.2014.720p.BluRay.x264.SoftSub.YTS.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Dolphin Tale 2",
+  "tmdb_key": "movie:227735",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2014
+ },
  "tt29870331": {
   "imdb": "tt29870331",
   "num": 10912,
@@ -127195,6 +129965,65 @@
   },
   "year": 2026
  },
+ "tt30818546": {
+  "imdb": "tt30818546",
+  "num": 15243,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive2.google.dlserver8080.info/film/Hridayapoorvam.2025.Malayalam.1080p.WEBDL.HardSub.Baharatmovie.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive2.google.dlserver8080.info/film/Hridayapoorvam.2025.Malayalam.720p.WEBDL.HardSub.Baharatmovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive2.google.dlserver8080.info/film/Hridayapoorvam.2025.Malayalam.480p.WEBDL.HardSub.Baharatmovie.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Hridayapoorvam",
+  "tmdb_key": "movie:1314784",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://drive2.google.dlserver8080.info/tizer/Hridayapoorvam%20-%20Trailer%20-%20Mohanlal%20-%20Sathyan%20Anthikad%20-%20Antony%20Perumbavoor%20-%20Sept%2026%20-%20JioHotstar.mp4"
+  },
+  "year": 2025
+ },
  "tt3105350": {
   "imdb": "tt3105350",
   "num": 15109,
@@ -127402,6 +130231,65 @@
    "url": "http://peer.tct.124.dlserver1010.info/tizer/April.2024.Trailer.mp4"
   },
   "year": 2025
+ },
+ "tt31417054": {
+  "imdb": "tt31417054",
+  "num": 15172,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/Kjq.King.Jackie.Queen.2026.Telugu.1080p.WEBDL.HardSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/Kjq.King.Jackie.Queen.2026.Telugu.720p.WEBDL.HardSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/Kjq.King.Jackie.Queen.2026.Telugu.480p.WEBDL.HardSub.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "KJQ",
+  "tmdb_key": "movie:1437143",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://drive3.google.dlserver8080.info/tizer/KJQ%20-%20Trailer.mp4"
+  },
+  "year": 2026
  },
  "tt31456607": {
   "imdb": "tt31456607",
@@ -128205,6 +131093,65 @@
    "url": null
   },
   "year": 2026
+ },
+ "tt32213622": {
+  "imdb": "tt32213622",
+  "num": 15169,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/Sc%C3%A9narios.2024.1080p.WEB-DL.x264-BMB.SoftSub.BMB.0290F3C0.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/Sc%C3%A9narios.2024.720p.WEB-DL.x264-BMB.SoftSub.BMB.B8A0BDC1.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/Sc%C3%A9narios.2024.480p.WEB-DL.x264-BMB.SoftSub.BMB.9AFEC12D.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Scénarios",
+  "tmdb_key": "movie:1220338",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2024
  },
  "tt32268992": {
   "imdb": "tt32268992",
@@ -129052,6 +131999,37 @@
    "url": null
   },
   "year": 2026
+ },
+ "tt3313324": {
+  "imdb": "tt3313324",
+  "num": 15176,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "NoSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.149.dlserver1010.info/morteza_movie/Burning_Kiss_%282018%29_720p_WEB-DL.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Burning Kiss",
+  "tmdb_key": "movie:550970",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2018
  },
  "tt33184695": {
   "imdb": "tt33184695",
@@ -130859,6 +133837,37 @@
    "url": null
   },
   "year": 2018
+ },
+ "tt3402110": {
+  "imdb": "tt3402110",
+  "num": 15238,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Tajja_Sineui_son_2014_720p_BrRip_AAC_YIFY_ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Tazza: The Hidden Card",
+  "tmdb_key": "movie:290865",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://s1.dlserver1010.info/tizerjadid/Tajja_Sineui_son_2014.mp4"
+  },
+  "year": 2014
  },
  "tt34284946": {
   "imdb": "tt34284946",
@@ -134651,6 +137660,37 @@
   },
   "year": 2026
  },
+ "tt3483646": {
+  "imdb": "tt3483646",
+  "num": 15211,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/Bewakoofiyaan.2014.720p.BRRip.Ozlem.SoftSub.SaberFun.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Bewakoofiyaan",
+  "tmdb_key": "movie:254171",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2014
+ },
  "tt34906817": {
   "imdb": "tt34906817",
   "num": 10901,
@@ -134842,6 +137882,51 @@
   },
   "year": 2014
  },
+ "tt35220966": {
+  "imdb": "tt35220966",
+  "num": 15163,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Knock.Out.2020.720p.BluRay.HardSub.DigiMoviez.mp4",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Knock.Out.2020.480p.BluRay.HardSub.DigiMoviez.mp4",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Knockout",
+  "tmdb_key": "movie:1409665",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2020
+ },
  "tt35255434": {
   "imdb": "tt35255434",
   "num": 14971,
@@ -134959,6 +138044,51 @@
    "url": null
   },
   "year": 2014
+ },
+ "tt3533916": {
+  "imdb": "tt3533916",
+  "num": 15185,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/The.Veil.2016.720p.vidbox.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/The.Veil.2016.480p.vidbox.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "The Veil",
+  "tmdb_key": "movie:257087",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2016
  },
  "tt35466607": {
   "imdb": "tt35466607",
@@ -135120,6 +138250,51 @@
    "size_bytes": null,
    "size_text": "",
    "url": null
+  },
+  "year": 2026
+ },
+ "tt35670732": {
+  "imdb": "tt35670732",
+  "num": 15253,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "Simba",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/Penny.Lane.Is.Dead.2025.1080p.WEBRip.x264.AAC5.1-YTS.SoftSub.simba.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Simba",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/Penny.Lane.Is.Dead.2025.720p.WEBRip.x264.AAC-YTS.SoftSub.simba.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Penny Lane Is Dead",
+  "tmdb_key": "movie:1428766",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://drive3.google.dlserver8080.info/tizer/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%20%D9%81%DB%8C%D9%84%D9%85%20Penny%20Lane%20Is%20Dead%202026%20%D9%BE%D9%86%DB%8C%20%D9%84%DB%8C%D9%86%20%D9%85%D8%B1%D8%AF%D9%87%20%D8%A7%D8%B3%D8%AA%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B3%D8%A7%D9%86%D8%B3%D9%88%D8%B1.mp4"
   },
   "year": 2026
  },
@@ -138289,6 +141464,37 @@
   },
   "year": 2026
  },
+ "tt3767278": {
+  "imdb": "tt3767278",
+  "num": 15178,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "NoSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.149.dlserver1010.info/morteza_movie/Bayou.Caviar.2018.720p.WEB.DL.MkvCage.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Bayou Caviar",
+  "tmdb_key": "movie:529981",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2018
+ },
  "tt37675123": {
   "imdb": "tt37675123",
   "num": 10909,
@@ -139449,6 +142655,65 @@
    "url": null
   },
   "year": 2025
+ },
+ "tt38649153": {
+  "imdb": "tt38649153",
+  "num": 15254,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/%5B%40AnimeGateOfficial%5D%20Ansatsu%20Kyoushitsu%20Movie%20Minna%20no%20Jikan%20-%20%281%29.0.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/%5B%40AnimeGateOfficial%5D%20Ansatsu%20Kyoushitsu%20Movie%20Minna%20no%20Jikan%20-%20%281%29.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/%5B%40AnimeGateOfficial%5D%20Ansatsu%20Kyoushitsu%20Movie%20Minna%20no%20Jikan%20-%20%281%29.1.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Assassination Classroom the Movie: Our Time",
+  "tmdb_key": "movie:1542877",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
  },
  "tt38686316": {
   "imdb": "tt38686316",
@@ -140911,6 +144176,65 @@
   ],
   "title": "The Meltdown 2026",
   "tmdb_key": "movie:1210268",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
+ "tt39631179": {
+  "imdb": "tt39631179",
+  "num": 15251,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Accused.2026.Hindi.1080p.WEBDL.HardSub.Baharatmovie.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Accused.2026.Hindi.720p.WEBDL.HardSub.Baharatmovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/film/Accused.2026.Hindi.480p.WEBDL.HardSub.Baharatmovie.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Accused",
+  "tmdb_key": "movie:1389149",
   "type": "movie",
   "video_mp4": {
    "is_trailer": false,
@@ -144651,6 +147975,51 @@
   },
   "year": 2018
  },
+ "tt4701660": {
+  "imdb": "tt4701660",
+  "num": 15184,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/The.Mermaid.2016.720p.vidbox.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/The.Mermaid.2016.480p.vidbox.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "The Mermaid",
+  "tmdb_key": "movie:381890",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2016
+ },
  "tt47791876": {
   "imdb": "tt47791876",
   "num": 12661,
@@ -144737,6 +148106,65 @@
    "url": null
   },
   "year": 2026
+ },
+ "tt4789618": {
+  "imdb": "tt4789618",
+  "num": 15193,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/sansor/Still.Here.2020.1080p.BluRay.SUBFA.FilmToon_Asia.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/sansor/Still.Here.2020.720p.BluRay.SUBFA.FilmToon_Asia.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/sansor/Still.Here.2020.480p.BluRay.SUBFA.FilmToon_Asia.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Still Here",
+  "tmdb_key": "movie:528402",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2020
  },
  "tt48093559": {
   "imdb": "tt48093559",
@@ -144945,6 +148373,51 @@
    "url": null
   },
   "year": 2026
+ },
+ "tt4858674": {
+  "imdb": "tt4858674",
+  "num": 15189,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/FILM/GalaxyRG-Stargirl.2020.720p.DSNP.WEBRip.800MB.x264-GalaxyRG.EasyTV.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/FILM/Stargirl.2020.480p.WEB-DL.350MB.Pahe.EasyTV.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Stargirl",
+  "tmdb_key": "movie:382748",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2020
  },
  "tt49276663": {
   "imdb": "tt49276663",
@@ -145761,6 +149234,51 @@
    "url": "http://peer.tct.146.giftmond.ir/tizer/Another.Version.of.You.2018.Trailer.mp4"
   },
   "year": 2018
+ },
+ "tt5240372": {
+  "imdb": "tt5240372",
+  "num": 15199,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/film/So.I.Married.My.Anti-fan.2016.BluRay.720p.SoftSub..5BMovieBox.5D.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/film/So.I.Married.My.Anti-fan.2016.BluRay.480p.SoftSub..5BMovieBox.5D.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "I Married an Anti-Fan",
+  "tmdb_key": "movie:403582",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2016
  },
  "tt5434972": {
   "imdb": "tt5434972",
@@ -146910,6 +150428,82 @@
    "url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Trailers/tt5580146.mp4"
   },
   "year": 2018
+ },
+ "tt5586052": {
+  "imdb": "tt5586052",
+  "num": 15214,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/film/The.Invisibles.2017.720p.BluRay.x264.AAC-YTS.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "The Invisibles",
+  "tmdb_key": "movie:403308",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2017
+ },
+ "tt5598868": {
+  "imdb": "tt5598868",
+  "num": 15196,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Here.Are.the.Young.Men.2020.720p.WEB-DL.HardSub.mp4",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Here.Are.the.Young.Men.2020.480p.WEB-DL.HardSub.mp4",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Here Are the Young Men",
+  "tmdb_key": "movie:540248",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2021
  },
  "tt5611024": {
   "imdb": "tt5611024",
@@ -148657,6 +152251,37 @@
   },
   "year": 2018
  },
+ "tt6119504": {
+  "imdb": "tt6119504",
+  "num": 15180,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/REALITYHIGH.2017.720p.WEB-DL.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "#realityhigh",
+  "tmdb_key": "movie:455656",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2017
+ },
  "tt6184194": {
   "imdb": "tt6184194",
   "num": 14969,
@@ -148715,6 +152340,51 @@
    "url": "http://drive3.google.dl175m.info/tizer/Monky_2017.mp4"
   },
   "year": 2017
+ },
+ "tt6187620": {
+  "imdb": "tt6187620",
+  "num": 15197,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Painkillers.2018.720p.AMZN.WEB-DL.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Painkillers.2018.480p.WEB-DL.x264.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Painkillers",
+  "tmdb_key": "movie:524625",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2019
  },
  "tt6226232": {
   "imdb": "tt6226232",
@@ -149319,6 +152989,51 @@
   },
   "year": 2017
  },
+ "tt6385680": {
+  "imdb": "tt6385680",
+  "num": 15204,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/I.Am.Mortal.2022.1080p.WEB-DL.x264-GalaxyRG.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/I.Am.Mortal.2022.720p.WEB-DL.x264-GalaxyRG.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "I Am Mortal",
+  "tmdb_key": "movie:919269",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2021
+ },
  "tt6470478": {
   "imdb": "tt6470478",
   "num": 10733,
@@ -149616,6 +153331,99 @@
   },
   "year": 2017
  },
+ "tt6479534": {
+  "imdb": "tt6479534",
+  "num": 15179,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "NoSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.149.dlserver1010.info/morteza_movie/Miss.Baek.2018.720p.WEB-DL.Ganool_%281%29.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Miss Baek",
+  "tmdb_key": "movie:544814",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2018
+ },
+ "tt6509862": {
+  "imdb": "tt6509862",
+  "num": 15219,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/Mr.Long.2017.720p.BluRay.x264.YIFY.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Mr. Long",
+  "tmdb_key": "movie:436350",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2017
+ },
+ "tt6556576": {
+  "imdb": "tt6556576",
+  "num": 15177,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "NoSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.149.dlserver1010.info/morteza_movie/Monster_Party.2018.720p.WEB.DL.MkvCage.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Monster Party",
+  "tmdb_key": "movie:458969",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2018
+ },
  "tt6613958": {
   "imdb": "tt6613958",
   "num": 14904,
@@ -149908,6 +153716,37 @@
   ],
   "title": "Battle",
   "tmdb_key": "movie:513574",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2018
+ },
+ "tt6917210": {
+  "imdb": "tt6917210",
+  "num": 15175,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "NoSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.149.dlserver1010.info/morteza_movie/Buffalo.Boys.2018.720p.WEB-DL.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Buffalo Boys",
+  "tmdb_key": "movie:493488",
   "type": "movie",
   "video_mp4": {
    "is_trailer": false,
@@ -151010,6 +154849,51 @@
   },
   "year": 2017
  },
+ "tt7204348": {
+  "imdb": "tt7204348",
+  "num": 15216,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/The.Angel.2018.1080p.BluRay.x264.YIFY.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.146.dlserver1010.info/new%20film/The.Angel.2018.720p.BluRay.x264.YIFY.SoftSub.AvaMovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "El Angel",
+  "tmdb_key": "movie:507505",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2018
+ },
  "tt7262882": {
   "imdb": "tt7262882",
   "num": 14897,
@@ -151082,6 +154966,37 @@
    "url": null
   },
   "year": 2018
+ },
+ "tt7287680": {
+  "imdb": "tt7287680",
+  "num": 15173,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "NoSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.149.dlserver1010.info/movie/The.Immortal.Wars.Resurgence.2019.480p.WEB-DL.x264.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "The Immortal Wars: Resurgence",
+  "tmdb_key": "movie:565840",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2019
  },
  "tt7375404": {
   "imdb": "tt7375404",
@@ -152396,6 +156311,37 @@
    "url": null
   },
   "year": 2019
+ },
+ "tt7549618": {
+  "imdb": "tt7549618",
+  "num": 15174,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "NoSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tct.149.dlserver1010.info/morteza_movie/Bernie.The.Dolphin.2018.720p.WEB-DL.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Bernie the Dolphin",
+  "tmdb_key": "movie:565839",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2018
  },
  "tt7660970": {
   "imdb": "tt7660970",
@@ -154269,6 +158215,65 @@
   },
   "year": 2018
  },
+ "tt8060328": {
+  "imdb": "tt8060328",
+  "num": 15187,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/FILM/Invasion.2019.1080p.BluRa.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/FILM/Invasion.2019.720p.BluRa.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/FILM/Invasion.2019.480p.BluRa.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Invasion",
+  "tmdb_key": "movie:514207",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2020
+ },
  "tt8179024": {
   "imdb": "tt8179024",
   "num": 10916,
@@ -154540,6 +158545,65 @@
    "url": "https://ymnyrfzzs84wqjrdxmmh85rn.abrtech.top/rD7g/Series/A.Gentleman.in.Moscow/S01/A_Gentleman_in_Moscow__Official_Trailer.mp4"
   },
   "year": 2024
+ },
+ "tt8237172": {
+  "imdb": "tt8237172",
+  "num": 15188,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/FILM/Gundala.2019.BluRay.1080p.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/FILM/Gundala.2019.BluRay.720p.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.229.dlserver1010.info/FILM/Gundala.2019.BluRay.480p.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Gundala",
+  "tmdb_key": "movie:516700",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2019
  },
  "tt8268302": {
   "imdb": "tt8268302",
@@ -160739,6 +164803,110 @@
    "url": null
   },
   "year": 2018
+ },
+ "tt8638420": {
+  "imdb": "tt8638420",
+  "num": 15181,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Strokes.of.Genius.2018.1080p.Farsi.Dubbed.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Strokes.of.Genius.2018.720p.Farsi.Dubbed.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/Strokes.of.Genius.2018.480p.Farsi.Dubbed.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Strokes of Genius",
+  "tmdb_key": "movie:533743",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2018
+ },
+ "tt8660422": {
+  "imdb": "tt8660422",
+  "num": 15194,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/118_2019.720p_WEB-DL.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://uplink.tci2.dlserver1010.info/film/118_2019.WEB-DL.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "118",
+  "tmdb_key": "movie:585564",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2019
  },
  "tt8722888": {
   "imdb": "tt8722888",
@@ -169358,6 +173526,51 @@
    "url": null
   },
   "year": 2026
+ },
+ "tt9624766": {
+  "imdb": "tt9624766",
+  "num": 15191,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/sansor/Jiu_Jitsu_2020_1080p_UPTV.co_Sub_1609159958.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.sn1.dlserver1010.info/sansor/Jiu_Jitsu_2020_720p_UPTV.co_Sub_1609159950.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Jiu Jitsu",
+  "tmdb_key": "movie:590706",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2020
  },
  "tt9660182": {
   "imdb": "tt9660182",
