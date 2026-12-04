@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15347,
+ "end_num": 15348,
  "live_base_head": "6c8829991d6e5491acc0673a9bdeb50694183f48 (5h run 20261204T145903Z-rebase; H3 max verified from live files)",
  "generated": "2026-12-04 (RezFlix 5-hourly run 20261204T145903Z-rebase — merge of 1 new RZ title #15347 The Gallerist 2026 (3 links); 1 trailer key; drift repairs: 5)",
  "counts": {
-  "total_titles": 725,
-  "movies": 113,
+  "total_titles": 726,
+  "movies": 114,
   "series": 612,
-  "total_links": 46394,
+  "total_links": 46397,
   "by_year": {
    "2024": 5,
    "2026": 83,
@@ -60,7 +60,7 @@
    "2000": 13,
    "2019": 4,
    "2018": 3,
-   "2021": 2,
+   "2021": 5,
    "2011": 1,
    "2001": 16,
    "2002": 24,
@@ -82,10 +82,10 @@
    "1935": 1
   },
   "by_quality": {
-   "720p": 22302,
-   "1080p": 4210,
+   "720p": 22303,
+   "1080p": 4211,
    "540p": 293,
-   "480p": 15103,
+   "480p": 15104,
    "CAM 1080p": 118,
    "CAM 720p": 36,
    "Cam 1080p": 1,
@@ -8082,6 +8082,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36314,
    "identity_note": "Check-script resolved: TMDB 1379537 / tt34382912, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-12-04; origin US; popularity 10.27, votes 5. 3 SoftSub links 480/720/1080 (439 MB / 823 MB / 1.6 GB). Sizes from the feed حجم line (labels match filenames). No teaser? NO — 1 teaser movie:1379537. Encoder Film2Media from filename. Persian name گالریست (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Ping Mo Ce: The Red Sword of Eternal Love",
+   "tmdb": 800935,
+   "imdb": "tt14884402",
+   "year": 2021,
+   "num": 15348,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": null,
+   "identity_note": "sources-check 1726 merge (Simba leg)"
   }
  ],
  "trailer_keys_added": [
@@ -8788,6 +8799,44 @@
     "imdb": "tt37267166",
     "num": 14402,
     "links_added": 2
+   }
+  ]
+ },
+ "sources_check_2026_12_04_1726": {
+  "live_base_head": "b0dc0155affe4895ea71b86c2a655305c50b2808",
+  "new_titles": [
+   {
+    "title": "Ping Mo Ce: The Red Sword of Eternal Love",
+    "tmdb": 800935,
+    "imdb": "tt14884402",
+    "num": 15348,
+    "links": 3
+   }
+  ],
+  "completions": [
+   {
+    "title": "Saps at Sea",
+    "tmdb": 46260,
+    "imdb": "tt0033022",
+    "num": 15160,
+    "links_added": 0,
+    "teaser_only": true
+   },
+   {
+    "title": "The Fixer Uppers",
+    "tmdb": 48817,
+    "imdb": "tt0026362",
+    "num": 15161,
+    "links_added": 0,
+    "teaser_only": true
+   },
+   {
+    "title": "The Gallerist",
+    "tmdb": 1379537,
+    "imdb": "tt34382912",
+    "num": 15347,
+    "links_added": 0,
+    "teaser_only": true
    }
   ]
  }
