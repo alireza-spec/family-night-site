@@ -619625,6 +619625,65 @@
   },
   "year": 2024
  },
+ "tt31123428": {
+  "imdb": "tt31123428",
+  "num": 15350,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Jack.and.Lou.A.Gangster.Love.Story.2025.1080p.WEB-DL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "1.98 GB"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Jack.and.Lou.A.Gangster.Love.Story.2025.720p.WEB-DL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": 790626304,
+    "size_text": "754 MB"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Jack.and.Lou.A.Gangster.Love.Story.2025.480p.WEB-DL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": 372244480,
+    "size_text": "355 MB"
+   }
+  ],
+  "title": "Jack & Lou a Gangster Love Story",
+  "tmdb_key": "movie:1257137",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2025
+ },
  "tt31701070": {
   "imdb": "tt31701070",
   "num": 14109,
@@ -643046,6 +643105,51 @@
   ],
   "title": "The Influencer Project",
   "tmdb_key": "movie:1654086",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
+ "tt42940046": {
+  "imdb": "tt42940046",
+  "num": 15349,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/On.The.Last.Day.Of.Christmas.2026.1080p.WEBRip.x264.AAC5.1-YTS.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "2.07 GB"
+   },
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/On.The.Last.Day.Of.Christmas.2026.720p.WEBRip.x264.AAC-YTS.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "1 GB"
+   }
+  ],
+  "title": "On the Last Day of Christmas",
+  "tmdb_key": "movie:1828828",
   "type": "movie",
   "video_mp4": {
    "is_trailer": false,
