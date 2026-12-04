@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15341,
- "live_base_head": "528b2bc382571f24fbf797e7233843ffc84bfeb7 (5h run 20261204T095725Z; H3 max verified from live files)",
- "generated": "2026-12-04 (RezFlix 5-hourly run 20261204T095725Z — merge of 5 new RZ titles #15158 WWE Unreal 2025 (44 links, 3 seasons) + #15159 Anger Management 2012 (225 links, 2 seasons) + #15160 Saps at Sea 1940 (1 link + teaser) + #15161 The Fixer Uppers 1935 (1 link + teaser) + #15162 My Crazy Feminist Girlfriend 2026 (3 links); 2 trailer keys + encode completion Ping Mo Ce into old part 3 #3359 (+3 links); no manifest drift)",
+ "end_num": 15347,
+ "live_base_head": "6c8829991d6e5491acc0673a9bdeb50694183f48 (5h run 20261204T145903Z-rebase; H3 max verified from live files)",
+ "generated": "2026-12-04 (RezFlix 5-hourly run 20261204T145903Z-rebase — merge of 1 new RZ title #15347 The Gallerist 2026 (3 links); 1 trailer key; drift repairs: 5)",
  "counts": {
-  "total_titles": 724,
-  "movies": 112,
+  "total_titles": 725,
+  "movies": 113,
   "series": 612,
-  "total_links": 46335,
+  "total_links": 46394,
   "by_year": {
-   "2024": 34,
-   "2026": 82,
+   "2024": 5,
+   "2026": 83,
    "2023": 8,
    "2025": 16,
    "2014": 3,
@@ -49,8 +49,8 @@
    "1991": 5,
    "1992": 5,
    "1993": 7,
-   "1994": 36,
-   "2020": 11,
+   "1994": 11,
+   "2020": 6,
    "2007": 52,
    "2017": 5,
    "1997": 7,
@@ -58,9 +58,9 @@
    "1995": 10,
    "1999": 12,
    "2000": 13,
-   "2019": 19,
+   "2019": 4,
    "2018": 3,
-   "2021": 37,
+   "2021": 2,
    "2011": 1,
    "2001": 16,
    "2002": 24,
@@ -69,7 +69,7 @@
    "2004": 25,
    "2005": 40,
    "2006": 55,
-   "2013": 308,
+   "2013": 4,
    "2009": 58,
    "2010": 1,
    "1957": 1,
@@ -82,10 +82,10 @@
    "1935": 1
   },
   "by_quality": {
-   "720p": 22139,
-   "1080p": 4069,
+   "720p": 22302,
+   "1080p": 4210,
    "540p": 293,
-   "480p": 14940,
+   "480p": 15103,
    "CAM 1080p": 118,
    "CAM 720p": 36,
    "Cam 1080p": 1,
@@ -101,8 +101,8 @@
    "360p": 8,
    "HDCAM 720p": 1,
    "HDCAM 1080p": 1,
-   "WEB-DL 1080p 10bit x265": 11,
-   "WEB-DL 720p 10bit x265": 13,
+   "WEB-DL 1080p 10bit x265": 17,
+   "WEB-DL 720p 10bit x265": 19,
    "WEB-DL 1080p x265": 1,
    "1080p x265": 1
   }
@@ -7132,7 +7132,7 @@
    "imdb": "tt37267166",
    "year": 2026,
    "num": 14402,
-   "links": 6,
+   "links": 8,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36211,
    "identity_note": "Check-script resolved identity: TMDB 1480665 / tt37267166, years feed 2026 / TMDB 2026 / OMDb 2026; OMDb title 'The Hunchback, Soul of Paris', France, director Jean-Francois Richet; TMDB release 2026-11-27. Persian name گوژپشت نوتردام روح پاریس (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («554 + 935 مگابایت + 1.8 گیگابایت», quality line «480------720-----1080», in order): 1080p 1.8 GB, 480p 554 MB, 720p 935 MB. Encoder ZarFilm from filename."
@@ -7715,7 +7715,7 @@
    "imdb": "tt37433759",
    "year": 2026,
    "num": 15061,
-   "links": 3,
+   "links": 21,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36276,
    "identity_note": "Check-script resolved: TMDB 294607 / tt37433759, years feed 2026 / TMDB 2026 / OMDb 2026; first_air_date 2026-12-01; origin GB, US; popularity 9.33, votes 2. Sizes from the feed حجم line (480 142 MB, 720 389 MB, 1080 648 MB, quality line in order). Teaser -> trailer key tv:294607. Season 1 has 7 episodes (TMDB); feed carries S01E01 only. Persian name ترینیتی (feed description «نام پارسی»).. Encoder ValaMovie from filename."
@@ -7781,7 +7781,7 @@
    "imdb": "tt38681811",
    "year": 2026,
    "num": 15143,
-   "links": 9,
+   "links": 18,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36298,
    "identity_note": "Check-script resolved: TMDB 302837 / tt38681811, feed 2026, TMDB 2026, OMDb SILENT — user-approved merge on TMDB+IMDb agreement (Toos precedent of Susuz Yaz 2026-12-02; user order 2026-12-03 14:32). first_air_date 2026-11-26; origin NL; status Ended; TMDB 6 episodes (feed carries S01E01-E03); popularity 16.9988, votes 6; genres Drama/Crime; network Netflix. Persian name توس آدم ربایی خانواده فان در فالک (feed description «نام پارسی»). Sizes: feed حجم lines are per-quality RANGES across episodes, not per-file — rows carry size_text '' / size_bytes None. 9 SoftSub Film2Media links + 1 RezFlix teaser (http mp4 — NOT added as trailer key: TMDB videos empty, task rule is trailer key only for a healthy TMDB https trailer)."
@@ -7869,8 +7869,8 @@
    "imdb": "tt36475261",
    "year": 2026,
    "num": 15151,
-   "links": 3,
-   "quality": "1080p,480p,720p",
+   "links": 30,
+   "quality": "1080p,480p,720p,WEB-DL 1080p 10bit x265,WEB-DL 720p 10bit x265",
    "rezflix_id": 36303,
    "identity_note": "Check-script resolved: TMDB 288672 / tt36475261, feed 2026, TMDB 2026, OMDb 2026. date 2026-12-03; origin ['GB']; popularity 10.6448, votes 1; TMDB title 'Pride and Prejudice'. No Persian name and no sizes (feed description not fetched) — rows carry size_text '' / size_bytes None. 3 RezFlix links + 1 teaser."
   },
@@ -8071,6 +8071,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": null,
    "identity_note": "sources-check 1526 merge (Simba/ML leg)"
+  },
+  {
+   "title": "The Gallerist",
+   "tmdb": 1379537,
+   "imdb": "tt34382912",
+   "year": 2026,
+   "num": 15347,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36314,
+   "identity_note": "Check-script resolved: TMDB 1379537 / tt34382912, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-12-04; origin US; popularity 10.27, votes 5. 3 SoftSub links 480/720/1080 (439 MB / 823 MB / 1.6 GB). Sizes from the feed حجم line (labels match filenames). No teaser? NO — 1 teaser movie:1379537. Encoder Film2Media from filename. Persian name گالریست (feed description «نام پارسی»)."
   }
  ],
  "trailer_keys_added": [
@@ -8190,7 +8201,8 @@
   "movie:1294462",
   "tv:288672",
   "movie:46260",
-  "movie:48817"
+  "movie:48817",
+  "movie:1379537"
  ],
  "queued_titles": [
   {
@@ -8611,6 +8623,81 @@
     "720p": 1
    },
    "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_year",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {},
+   "note": "sources-check 1526 incremented by_year per link (+420) not per title (+7); recomputed from films[] (724 titles)"
+  },
+  {
+   "num": 14402,
+   "title": "The Hunchback Soul of Paris",
+   "imdb": "tt37267166",
+   "links_before": 6,
+   "links_after": 8,
+   "added_quality": {
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15061,
+   "title": "Trinity",
+   "imdb": "tt37433759",
+   "links_before": 3,
+   "links_after": 21,
+   "added_quality": {
+    "1080p": 6,
+    "480p": 6,
+    "720p": 6
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15143,
+   "title": "Toos De van der Valk ontvoering",
+   "imdb": "tt38681811",
+   "links_before": 9,
+   "links_after": 18,
+   "added_quality": {
+    "1080p": 3,
+    "480p": 3,
+    "720p": 3
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15151,
+   "title": "Pride and Prejudice",
+   "imdb": "tt36475261",
+   "links_before": 3,
+   "links_after": 30,
+   "added_quality": {
+    "1080p": 5,
+    "480p": 5,
+    "720p": 5,
+    "WEB-DL 1080p 10bit x265": 6,
+    "WEB-DL 720p 10bit x265": 6
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 126,
+    "480p": 147,
+    "720p": 147
+   },
+   "note": "sources-check 1526 added links to part+play without updating by_quality; catch-up from URL-diff vs previous base part (non-drifted films only)"
   }
  ],
  "sources_check_2026_12_04_1526": {
