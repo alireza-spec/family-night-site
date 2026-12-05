@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15403,
- "live_base_head": "82570f6b83f9492e95fd0081db7665062e5fc568 (HardSub sweep 2026-12-05 batch 2: P2 completions, 628 links)",
- "generated": "2026-12-05 (HardSub sweep batch 2 — P2 completions, 628 HardSub links incl. 4 rz rows; no new titles, no trending)",
+ "end_num": 15406,
+ "live_base_head": "86eb3416fef7a5c6fa8522b52dd453f30158f834 (5h run 20261205T215826Z; H3 max verified from live files)",
+ "generated": "2026-12-05 (RezFlix 5-hourly run 20261205T215826Z — merge of 2 new RZ titles #15405 The Kidnapping of a President 2026 (3 links) + #15406 Delicacies Destiny 2022 (32 links); 1 trailer key; no manifest drift)",
  "counts": {
-  "total_titles": 755,
-  "movies": 140,
-  "series": 615,
-  "total_links": 46541,
+  "total_titles": 757,
+  "movies": 141,
+  "series": 616,
+  "total_links": 46576,
   "by_year": {
    "2024": 5,
-   "2026": 89,
+   "2026": 90,
    "2023": 8,
    "2025": 17,
    "2014": 3,
@@ -73,7 +73,7 @@
    "2009": 58,
    "2010": 1,
    "1957": 1,
-   "2022": 9,
+   "2022": 10,
    "2016": 1,
    "2012": 2,
    "1916": 1,
@@ -82,9 +82,9 @@
    "1935": 1
   },
   "by_quality": {
-   "480p": 15128,
-   "720p": 22334,
-   "1080p": 4240,
+   "480p": 15145,
+   "720p": 22351,
+   "1080p": 4241,
    "نامشخص": 2586,
    "576p": 181,
    "CAM 720p": 36,
@@ -8413,6 +8413,28 @@
    "quality": "480p,720p",
    "rezflix_id": 21350,
    "identity_note": "Download-only merge (user order 2026-12-05 22:22): 2 SoftSub Simba 480/720 BluRay.SS.mkv on DEAD s1.dlserver1010.info (sizes 550 MB / 1.22 GB, feed حجم line); label SoftSub per user correction 22:25 (filenames agree; Simba «چسبیده» line is boilerplate). No play rows by design — download only. TMDB 11178 / tt0293715, release 2001-07-27, KR, vote 7.538 (710). Persian name دختر پرروی من."
+  },
+  {
+   "title": "The Kidnapping of a President",
+   "tmdb": 1412214,
+   "imdb": "tt39373791",
+   "year": 2026,
+   "num": 15405,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36331,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1412214 / tt39373791, release 2026-09-04, FI origin (Finland; also CZ/EE/NL production), vote_count 2, popularity 1.24. 3 SoftSub Film2Media WEB-DL mkv 480/720/1080 (sizes 377 MB / 1 GB / 1.7 GB from the feed حجم line, quality order); 1 teaser. Persian name ربودن یک رئیس‌ جمهور. The 2026-12-05 22:22 download-only user order targets My Sassy Girl #15403, not this title (see live base c7239fe0) — this title merges playable per design. Persian name ربودن یک رئیس‌ جمهور (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Delicacies Destiny",
+   "tmdb": 197107,
+   "imdb": "tt20724990",
+   "year": 2022,
+   "num": 15406,
+   "links": 32,
+   "quality": "480p,720p",
+   "rezflix_id": 36297,
+   "identity_note": "Identity verified (check script): feed 2022 / TMDB 2022 / OMDb 2022 all agree. TMDB 197107 / tt20724990, first_air 2022-04-07, CN origin (China, bilibili), vote_count 31, popularity 4.87, Ended, 1 season / 16 episodes. 32 NoSub SigmaFa mkv EP01-EP16 in 480p + 720p (feed حجم per-episode 182 MB 480p / 384 MB 720p — series rows carry no sizes by precedent); no teaser. Persian names تقدیر لذیذ / غذاهای خوشمزه سرنوشت. Download-only order 2026-12-05 22:22 targets My Sassy Girl #15403 only (verified on live base 86eb3416: #15403 is the sole play-less RZ film) — this title merges playable per design. Persian name تقدیر لذیذ (feed description «نام پارسی»)."
   }
  ],
  "trailer_keys_added": [
@@ -8540,7 +8562,8 @@
   "tv:287296",
   "movie:581390",
   "movie:862855",
-  "tv:302987"
+  "tv:302987",
+  "movie:1412214"
  ],
  "queued_titles": [
   {
