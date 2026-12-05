@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15352,
- "live_base_head": "c4e0781958d2a856848166771c0fa4456bc5271f (5h run 20261204T203523Z; H3 max verified from live files)",
- "generated": "2026-12-04 (RezFlix 5-hourly run 20261204T203523Z — merge of 2 new RZ series #15351 The Fixers 2026 + #15352 Honey 2026 (3 links each); 2 trailer keys; no manifest drift)",
+ "end_num": 15355,
+ "live_base_head": "d0bce899e917bf54df126d4103478cd877722d0e (sources-check merge 1326; H3 max #15354 verified from live files)",
+ "generated": "2026-12-05 (sources-check merge 1326 — 1 new RZ title #15355 The Designer 2026 (3 links + teaser) + encode completions The Fixers #15351 (+6, S01E02/E03 + teaser) and Honey #15352 (+9, S01E02-E04 + teaser) + Clayface #98 part-1 (+2 SRM); by_quality drift from 1126 repaired (+1 WEB-DL 1080p/720p 10bit x265))",
  "counts": {
-  "total_titles": 730,
-  "movies": 116,
+  "total_titles": 731,
+  "movies": 117,
   "series": 614,
-  "total_links": 46410,
+  "total_links": 46428,
   "by_year": {
    "2024": 5,
-   "2026": 86,
+   "2026": 87,
    "2023": 8,
    "2025": 17,
    "2014": 3,
@@ -82,15 +82,15 @@
    "1935": 1
   },
   "by_quality": {
-   "1080p": 4210,
+   "1080p": 4216,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15104,
+   "480p": 15110,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22304,
+   "720p": 22310,
    "720p x265": 1068,
    "CAM 1080p": 118,
    "CAM 720p": 36,
@@ -99,11 +99,11 @@
    "HDCAM 1080p": 1,
    "HDCAM 720p": 1,
    "WEB-DL 1080p": 89,
-   "WEB-DL 1080p 10bit x265": 17,
+   "WEB-DL 1080p 10bit x265": 18,
    "WEB-DL 1080p x265": 1,
    "WEB-DL 480p": 31,
    "WEB-DL 720p": 90,
-   "WEB-DL 720p 10bit x265": 19,
+   "WEB-DL 720p 10bit x265": 20,
    "نامشخص": 2586
   }
  },
@@ -8122,10 +8122,10 @@
    "imdb": "tt39495239",
    "year": 2026,
    "num": 15351,
-   "links": 3,
+   "links": 9,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36316,
-   "identity_note": "Check-script resolved: TMDB 312663 / tt39495239, years feed 2026 / TMDB 2026 / OMDb 2026; first_air 2026-09-17; origin TW; popularity 4.11, votes 10. S01E01 3 SoftSub links 480/720/1080 (feed حجم 185/505/842 MB per episode — series precedent: no sizes on episode rows). 1 teaser tv:312663. Encoder Film2Media from filename. Chinese series, Netflix. Persian name حل‌ و فصل‌ کنندگان (feed description «نام پارسی»)."
+   "identity_note": "Check-script resolved: TMDB 312663 / tt39495239, years feed 2026 / TMDB 2026 / OMDb 2026; first_air 2026-09-17; origin TW; popularity 4.11, votes 10. S01E01 3 SoftSub links 480/720/1080 (feed حجم 185/505/842 MB per episode — series precedent: no sizes on episode rows). 1 teaser tv:312663. Encoder Film2Media from filename. Chinese series, Netflix. Persian name حل‌ و فصل‌ کنندگان (feed description «نام پارسی»). + S01E02+E03 (6 links, 480/720/1080 each, Simba 1326; series precedent: no sizes on episode rows; teaser tv:312663 added as video_mp4)."
   },
   {
    "title": "Honey",
@@ -8133,10 +8133,21 @@
    "imdb": "tt36329495",
    "year": 2026,
    "num": 15352,
-   "links": 3,
+   "links": 12,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36317,
-   "identity_note": "Check-script resolved: TMDB 287296 / tt36329495, years feed 2026 / TMDB 2026 / OMDb 2026; first_air 2026-11-14; origin GB; popularity 7.43, votes 7. S01E01 3 SoftSub links 480/720/1080 (feed حجم 205/568/904 MB per episode — series precedent: no sizes on episode rows). 1 teaser tv:287296. Encoder Film2Media from filename. BBC mini-series. Persian name عسل (feed description «نام پارسی»)."
+   "identity_note": "Check-script resolved: TMDB 287296 / tt36329495, years feed 2026 / TMDB 2026 / OMDb 2026; first_air 2026-11-14; origin GB; popularity 7.43, votes 7. S01E01 3 SoftSub links 480/720/1080 (feed حجم 205/568/904 MB per episode — series precedent: no sizes on episode rows). 1 teaser tv:287296. Encoder Film2Media from filename. BBC mini-series. Persian name عسل (feed description «نام پارسی»). + S01E02-E04 (9 links, 480/720/1080 each, Simba 1326; series precedent: no sizes on episode rows; teaser tv:287296 added as video_mp4)."
+  },
+  {
+   "title": "The Designer",
+   "tmdb": 1337187,
+   "imdb": "tt27808561",
+   "year": 2026,
+   "num": 15355,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36315,
+   "identity_note": "Check-script resolved (Simba 1326): TMDB 1337187 / tt27808561 verified (detail + external_ids); feed year 2026; release 2026-12-04; origin US; popularity 8.88, votes 1. 3 SoftSub links 480/720/1080 (feed حجم 466 MB / 974 MB / 2 GB — sizes from feed, size_bytes None: HEAD to s1.dlserver1010.info failed from the VM, empty reply). 1 teaser movie:1337187. Encoder YTS (720/1080) + ValaMovie (480p HardSub) from filename. Horror/Thriller; host s1.dlserver1010.info. Persian name طراحی (feed description «نام پارسی»)."
   }
  ],
  "trailer_keys_added": [
