@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15402,
- "live_base_head": "e0024f36eaa2efbe28dd28e005d87b6ec598eb06 (5h run 20261205T175742Z; H3 max verified from live files)",
- "generated": "2026-12-05 (RezFlix 5-hourly run 20261205T175742Z — merge of 1 new RZ series #15402 Gift 2026 (2 links); 1 trailer key; no manifest drift)",
+ "end_num": 15403,
+ "live_base_head": "cd0c61ffddde3283148f6c2a7cbc388beb704a99 (My Sassy Girl download-only merge; H3 max verified from live files)",
+ "generated": "2026-12-05 (My Sassy Girl download-only merge — NEW rz movie #15403 My Sassy Girl 2001 (2 SoftSub links, download-only, no play rows); 0 trailer keys; no manifest drift)",
  "counts": {
-  "total_titles": 754,
-  "movies": 139,
+  "total_titles": 755,
+  "movies": 140,
   "series": 615,
-  "total_links": 46535,
+  "total_links": 46537,
   "by_year": {
    "2024": 5,
    "2026": 89,
@@ -62,7 +62,7 @@
    "2018": 4,
    "2021": 8,
    "2011": 1,
-   "2001": 16,
+   "2001": 17,
    "2002": 24,
    "2008": 55,
    "2003": 25,
@@ -82,8 +82,8 @@
    "1935": 1
   },
   "by_quality": {
-   "480p": 15126,
-   "720p": 22332,
+   "480p": 15127,
+   "720p": 22333,
    "1080p": 4238,
    "نامشخص": 2586,
    "576p": 181,
@@ -8402,6 +8402,17 @@
    "quality": "480p,720p",
    "rezflix_id": 36328,
    "identity_note": "AGENT-CORRECTED identity: check script picked TMDB 314647 / tt42498501 — the WRONG work (Japanese GIFT, 2026-04-12, astrophysicist + wheelchair rugby, OMDb Country Japan). Correct work is the KOREAN series TMDB 302987 / tt47963072: ko, KR, first_air_date 2026-12-05, tvN, 12 eps, overview identical to the feed synopsis (baseball coach, Kim Woo Bin, directors Kim Kyu Tae / Ham Seung Hun). IMDb tt47963072 from Wikipedia's 'Gift at IMDb' external link, VERIFIED via OMDb (Title Gift, Year 2026-, Country South Korea, Language Korean, Genre Drama/Fantasy/Sport, Plot verbatim = TMDB overview, Actors Kim Woo-bin/Seo Eun-su/Seo Hyun-woo, Type series). TMDB external_ids for 302987 returns imdb_id null (TMDB lag for a title premiered today) — code is sourced + OMDb-confirmed, not fabricated. First aired TODAY 2026-12-05; origin KR; popularity 5.41, votes 0. 2 NoSub links S01E01 480/720 (BaroMovie); 1 teaser. Persian name موهبت. Persian name موهبت (feed description «نام پارسی»)."
+  },
+  {
+   "title": "My Sassy Girl",
+   "tmdb": 11178,
+   "imdb": "tt0293715",
+   "year": 2001,
+   "num": 15403,
+   "links": 2,
+   "quality": "480p,720p",
+   "rezflix_id": 21350,
+   "identity_note": "Download-only merge (user order 2026-12-05 22:22): 2 SoftSub Simba 480/720 BluRay.SS.mkv on DEAD s1.dlserver1010.info (sizes 550 MB / 1.22 GB, feed حجم line); label SoftSub per user correction 22:25 (filenames agree; Simba «چسبیده» line is boilerplate). No play rows by design — download only. TMDB 11178 / tt0293715, release 2001-07-27, KR, vote 7.538 (710). Persian name دختر پرروی من."
   }
  ],
  "trailer_keys_added": [
@@ -9051,6 +9062,18 @@
     "WEB-DL 720p": 4
    },
    "note": "by_quality distribution drifted vs live play rows (plain qualities overstated, WEB-DL qualities understated); recomputed from the live play rows"
+  },
+  {
+   "num": 15403,
+   "title": "My Sassy Girl",
+   "imdb": "tt0293715",
+   "links_before": null,
+   "links_after": 2,
+   "added_quality": {
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "DOWNLOAD-ONLY (user order 2026-12-05 22:22): this title has 2 download links and NO play rows by design. by_quality includes 480p/720p for it; do NOT recompute by_quality from play rows alone or these 2 qualities will be dropped and the manifest sum will break. The self-check C3/C6/C9-play/C11 failures for this title are the same carve-out, not defects."
   }
  ],
  "sources_check_2026_12_04_1526": {
