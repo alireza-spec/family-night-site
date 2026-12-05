@@ -74720,6 +74720,20 @@
     "season": null,
     "size_bytes": null,
     "size_text": ""
+   },
+   {
+    "play_url": "http://peer.tct.124.dlserver1010.info/new%20film/Aitraaz.2004.720p.WEBRip.x264.AAC-YTS.SoftSub.9Movie.mkv",
+    "playit_url": null,
+    "encoder": "darknama",
+    "quality": "720p",
+    "quality_label": "720p",
+    "group": "SoftSub",
+    "play_type": "none",
+    "episode": null,
+    "season": null,
+    "size_bytes": null,
+    "size_text": "",
+    "join_tier": 1
    }
   ],
   "title": "Aitraaz",
@@ -175770,6 +175784,63 @@
     "play_type": "dubbled",
     "episode": null,
     "season": null,
+    "size_bytes": null,
+    "size_text": "",
+    "join_tier": 1
+   }
+  ],
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  }
+ },
+ "tt41939482": {
+  "num": 15407,
+  "part": 16,
+  "title": "The Sacred Jewel",
+  "imdb": "tt41939482",
+  "type": "series",
+  "play": [
+   {
+    "play_url": "http://peer.tct.124.dlserver1010.info/tv3/The%20Sacred%20Jewel/fasl1480/Sacred.Jewel.S01E01.AMZN.480p-BaroMovie.mkv",
+    "playit_url": null,
+    "encoder": "darknama",
+    "quality": "480p",
+    "quality_label": "480p",
+    "group": "SoftSub",
+    "play_type": "none",
+    "episode": 1,
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "",
+    "join_tier": 1
+   },
+   {
+    "play_url": "http://peer.tct.124.dlserver1010.info/tv3/The%20Sacred%20Jewel/fasl1720/Sacred.Jewel.S01E01.AMZN.720p-BaroMovie.mkv",
+    "playit_url": null,
+    "encoder": "darknama",
+    "quality": "720p",
+    "quality_label": "720p",
+    "group": "SoftSub",
+    "play_type": "none",
+    "episode": 1,
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "",
+    "join_tier": 1
+   },
+   {
+    "play_url": "http://peer.tct.124.dlserver1010.info/tv3/The%20Sacred%20Jewel/fasl11080/Sacred.Jewel.S01E01.AMZN.1080p-BaroMovie.mkv",
+    "playit_url": null,
+    "encoder": "darknama",
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "group": "SoftSub",
+    "play_type": "none",
+    "episode": 1,
+    "season": 1,
     "size_bytes": null,
     "size_text": "",
     "join_tier": 1
