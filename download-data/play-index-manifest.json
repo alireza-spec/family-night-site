@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 295560,
+ "joined": 295792,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1122,
  "mp4_total": 10703,
@@ -15,31 +15,31 @@
    "part": 0
   },
   {
-   "bytes": 9684089,
+   "bytes": 9695538,
    "entries": 2195,
    "file": "play-index-part-1.json",
    "part": 1
   },
   {
-   "bytes": 9190238,
+   "bytes": 9191684,
    "entries": 2320,
    "file": "play-index-part-2.json",
    "part": 2
   },
   {
-   "bytes": 8373912,
+   "bytes": 8374849,
    "entries": 2993,
    "file": "play-index-part-3.json",
    "part": 3
   },
   {
-   "bytes": 9520621,
+   "bytes": 9531579,
    "entries": 1594,
    "file": "play-index-part-4.json",
    "part": 4
   },
   {
-   "bytes": 9567662,
+   "bytes": 9594790,
    "entries": 128,
    "file": "play-index-part-5.json",
    "part": 5
@@ -57,14 +57,14 @@
    "part": 7
   },
   {
-   "bytes": 9029781,
-   "entries": 133,
+   "bytes": 9130531,
+   "entries": 135,
    "file": "play-index-part-8.json",
    "part": 8
   },
   {
-   "bytes": 9024635,
-   "entries": 167,
+   "bytes": 9029693,
+   "entries": 168,
    "file": "play-index-part-9.json",
    "part": 9
   },
@@ -99,14 +99,14 @@
    "part": 14
   },
   {
-   "bytes": 8687751,
+   "bytes": 8690718,
    "entries": 226,
    "file": "play-index-part-15.json",
    "part": 15
   },
   {
-   "bytes": 6329898,
-   "entries": 680,
+   "bytes": 6356628,
+   "entries": 704,
    "file": "play-index-part-16.json",
    "part": 16
   },
@@ -135,7 +135,7 @@
    "part": "srm"
   },
   {
-   "bytes": 1578248,
+   "bytes": 1579622,
    "entries": 86,
    "file": "sm/play-index-sm.json",
    "part": "sm"
@@ -159,7 +159,7 @@
    "part": "fh"
   },
   {
-   "bytes": 19185422,
+   "bytes": 19207069,
    "entries": 734,
    "file": "rz/play-index-rz.json",
    "part": "rz"
@@ -172,6 +172,6 @@
   }
  ],
  "total_entries": 15196,
- "total_play_entries": 301568,
+ "total_play_entries": 301800,
  "unjoined": 3824
 }

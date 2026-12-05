@@ -3,13 +3,13 @@
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
  "end_num": 15358,
- "live_base_head": "82ff8f76af0367b2233279c1a3420005d3f2c4e8 (5h run 20261205T135903Z; H3 max verified from live files)",
- "generated": "2026-12-05 (RezFlix 5-hourly run 20261205T135903Z — merge of 1 new RZ movie #15358 Diary of a Wimpy Kid Christmas The Getaway 2026 (2 links); 0 trailer keys; no manifest drift)",
+ "live_base_head": "7ca419bf27bda7e9adea7fb0d7319609e02a5941",
+ "generated": "2026-12-05T16:51:07Z",
  "counts": {
   "total_titles": 734,
   "movies": 120,
   "series": 614,
-  "total_links": 46436,
+  "total_links": 46484,
   "by_year": {
    "2024": 5,
    "2026": 88,
@@ -82,7 +82,7 @@
    "1935": 1
   },
   "by_quality": {
-   "1080p": 4219,
+   "1080p": 4220,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
@@ -98,12 +98,13 @@
    "Cam 1080p": 1,
    "HDCAM 1080p": 1,
    "HDCAM 720p": 1,
-   "WEB-DL 1080p": 89,
+   "WEB-DL 1080p": 104,
    "WEB-DL 1080p 10bit x265": 18,
-   "WEB-DL 1080p x265": 1,
-   "WEB-DL 480p": 31,
-   "WEB-DL 720p": 90,
+   "WEB-DL 1080p x265": 2,
+   "WEB-DL 480p": 46,
+   "WEB-DL 720p": 105,
    "WEB-DL 720p 10bit x265": 20,
+   "WEB-DL 720p x265": 1,
    "نامشخص": 2586
   }
  },
@@ -7132,7 +7133,7 @@
    "imdb": "tt37267166",
    "year": 2026,
    "num": 14402,
-   "links": 8,
+   "links": 9,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36211,
    "identity_note": "Check-script resolved identity: TMDB 1480665 / tt37267166, years feed 2026 / TMDB 2026 / OMDb 2026; OMDb title 'The Hunchback, Soul of Paris', France, director Jean-Francois Richet; TMDB release 2026-11-27. Persian name گوژپشت نوتردام روح پاریس (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («554 + 935 مگابایت + 1.8 گیگابایت», quality line «480------720-----1080», in order): 1080p 1.8 GB, 480p 554 MB, 720p 935 MB. Encoder ZarFilm from filename."
@@ -7165,7 +7166,7 @@
    "imdb": "tt35512499",
    "year": 2026,
    "num": 14427,
-   "links": 5,
+   "links": 10,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36216,
    "identity_note": "Check-script resolved identity: TMDB 1316427 / tt35512499, years feed 2026 / TMDB 2026 / OMDb 2026 (all three agree); TMDB title '7 Dogs', release 2026-05-27; origin EG/SA. Persian name هفت سگ (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («1.10 گیگابایت + 2.27 گیگابایت», quality line «720-----1080», in order): 1080p 2.27 GB, 720p 1.10 GB. Encoder YTS from filename."
@@ -7880,7 +7881,7 @@
    "imdb": "tt42220724",
    "year": 2026,
    "num": 15152,
-   "links": 42,
+   "links": 84,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36235,
    "identity_note": "Check-script resolved: TMDB 321221 / tt42220724, years feed 2026 / TMDB 2026 / OMDb 2026; first_air 2026-10-26; origin US; popularity 7.32, votes 18. 42 SoftSub links 480/720/1080, S01E01-E14. No teaser. No sizes (series precedent). Encoder RezFlix (SoftSub.SigmaFa filenames). Persian name حداقل دستمزد (feed description «نام پارسی»)."
