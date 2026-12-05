@@ -3,13 +3,13 @@
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
  "end_num": 15403,
- "live_base_head": "cd0c61ffddde3283148f6c2a7cbc388beb704a99 (My Sassy Girl download-only merge; H3 max verified from live files)",
- "generated": "2026-12-05 (My Sassy Girl download-only merge — NEW rz movie #15403 My Sassy Girl 2001 (2 SoftSub links, download-only, no play rows); 0 trailer keys; no manifest drift)",
+ "live_base_head": "82570f6b83f9492e95fd0081db7665062e5fc568 (HardSub sweep 2026-12-05 batch 2: P2 completions, 628 links)",
+ "generated": "2026-12-05 (HardSub sweep batch 2 — P2 completions, 628 HardSub links incl. 4 rz rows; no new titles, no trending)",
  "counts": {
   "total_titles": 755,
   "movies": 140,
   "series": 615,
-  "total_links": 46537,
+  "total_links": 46541,
   "by_year": {
    "2024": 5,
    "2026": 89,
@@ -82,9 +82,9 @@
    "1935": 1
   },
   "by_quality": {
-   "480p": 15127,
-   "720p": 22333,
-   "1080p": 4238,
+   "480p": 15128,
+   "720p": 22334,
+   "1080p": 4240,
    "نامشخص": 2586,
    "576p": 181,
    "CAM 720p": 36,
@@ -159,7 +159,7 @@
    "imdb": "tt32558705",
    "year": 2026,
    "num": 12564,
-   "links": 3,
+   "links": 5,
    "quality": "CAM 1080p,CAM 720p,Cam 1080p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
@@ -181,7 +181,7 @@
    "imdb": "tt35410859",
    "year": 2026,
    "num": 12566,
-   "links": 7,
+   "links": 9,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
