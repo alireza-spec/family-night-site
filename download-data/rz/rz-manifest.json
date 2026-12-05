@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15401,
- "live_base_head": "784f9f6423ce45570c2da303b6d3acd636b4c7be (HardSub sweep 2026-12-05 batch 1: P1 + 19 new rz titles)",
- "generated": "2026-12-05 (HardSub sweep batch 1 — 19 new RZ titles (49 HardSub links, ML, 2018-2022) + P1 completions elsewhere; no trending (max popularity 3.53 < 5))",
+ "end_num": 15402,
+ "live_base_head": "e0024f36eaa2efbe28dd28e005d87b6ec598eb06 (5h run 20261205T175742Z; H3 max verified from live files)",
+ "generated": "2026-12-05 (RezFlix 5-hourly run 20261205T175742Z — merge of 1 new RZ series #15402 Gift 2026 (2 links); 1 trailer key; no manifest drift)",
  "counts": {
-  "total_titles": 753,
+  "total_titles": 754,
   "movies": 139,
-  "series": 614,
-  "total_links": 46533,
+  "series": 615,
+  "total_links": 46535,
   "by_year": {
    "2024": 5,
-   "2026": 88,
+   "2026": 89,
    "2023": 8,
    "2025": 17,
    "2014": 3,
@@ -82,8 +82,8 @@
    "1935": 1
   },
   "by_quality": {
-   "480p": 15125,
-   "720p": 22331,
+   "480p": 15126,
+   "720p": 22332,
    "1080p": 4238,
    "نامشخص": 2586,
    "576p": 181,
@@ -8391,6 +8391,17 @@
    "quality": "720p",
    "rezflix_id": null,
    "identity_note": "HardSub sweep 2026-12-05 (ML+BF leg): TMDB 818883 / tt11576330 verified (TMDB+IMDb+OMDb agree); release 2022-04-28; origin CO; popularity 0.5885, votes 10. 1 HardSub links 720p (Movielandz, section «نسخه زیرنویس فارسی چسبیده», probe 206 + 1024 B). No sizes in the candidate set (size_bytes None). No teaser. Persian name: —."
+  },
+  {
+   "title": "Gift",
+   "tmdb": 302987,
+   "imdb": "tt47963072",
+   "year": 2026,
+   "num": 15402,
+   "links": 2,
+   "quality": "480p,720p",
+   "rezflix_id": 36328,
+   "identity_note": "AGENT-CORRECTED identity: check script picked TMDB 314647 / tt42498501 — the WRONG work (Japanese GIFT, 2026-04-12, astrophysicist + wheelchair rugby, OMDb Country Japan). Correct work is the KOREAN series TMDB 302987 / tt47963072: ko, KR, first_air_date 2026-12-05, tvN, 12 eps, overview identical to the feed synopsis (baseball coach, Kim Woo Bin, directors Kim Kyu Tae / Ham Seung Hun). IMDb tt47963072 from Wikipedia's 'Gift at IMDb' external link, VERIFIED via OMDb (Title Gift, Year 2026-, Country South Korea, Language Korean, Genre Drama/Fantasy/Sport, Plot verbatim = TMDB overview, Actors Kim Woo-bin/Seo Eun-su/Seo Hyun-woo, Type series). TMDB external_ids for 302987 returns imdb_id null (TMDB lag for a title premiered today) — code is sourced + OMDb-confirmed, not fabricated. First aired TODAY 2026-12-05; origin KR; popularity 5.41, votes 0. 2 NoSub links S01E01 480/720 (BaroMovie); 1 teaser. Persian name موهبت. Persian name موهبت (feed description «نام پارسی»)."
   }
  ],
  "trailer_keys_added": [
@@ -8517,7 +8528,8 @@
   "tv:312663",
   "tv:287296",
   "movie:581390",
-  "movie:862855"
+  "movie:862855",
+  "tv:302987"
  ],
  "queued_titles": [
   {
