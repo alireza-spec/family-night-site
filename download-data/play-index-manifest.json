@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 295792,
+ "joined": 295887,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1122,
  "mp4_total": 10703,
@@ -15,25 +15,25 @@
    "part": 0
   },
   {
-   "bytes": 9695538,
+   "bytes": 9696712,
    "entries": 2195,
    "file": "play-index-part-1.json",
    "part": 1
   },
   {
-   "bytes": 9191684,
+   "bytes": 9192455,
    "entries": 2320,
    "file": "play-index-part-2.json",
    "part": 2
   },
   {
-   "bytes": 8374849,
+   "bytes": 8380882,
    "entries": 2993,
    "file": "play-index-part-3.json",
    "part": 3
   },
   {
-   "bytes": 9531579,
+   "bytes": 9540138,
    "entries": 1594,
    "file": "play-index-part-4.json",
    "part": 4
@@ -123,7 +123,7 @@
    "part": "mbm"
   },
   {
-   "bytes": 13267331,
+   "bytes": 13268076,
    "entries": 1728,
    "file": "dn/play-index-dn.json",
    "part": "dn"
@@ -159,8 +159,8 @@
    "part": "fh"
   },
   {
-   "bytes": 19207069,
-   "entries": 734,
+   "bytes": 19231082,
+   "entries": 753,
    "file": "rz/play-index-rz.json",
    "part": "rz"
   },
@@ -172,6 +172,6 @@
   }
  ],
  "total_entries": 15196,
- "total_play_entries": 301800,
+ "total_play_entries": 301895,
  "unjoined": 3824
 }
