@@ -35238,7 +35238,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": 3130269898,
-    "size_text": "2.9 GiB"
+    "size_text": "2.9 GiB",
+    "sub_status": "queued"
    },
    {
     "encoder": "unknown",
@@ -35252,7 +35253,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": 1546564744,
-    "size_text": "1.4 GiB"
+    "size_text": "1.4 GiB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "unknown",
@@ -35266,7 +35268,9 @@
     "quality_label": "480p",
     "season": null,
     "size_bytes": 759475142,
-    "size_text": "724.3 MiB"
+    "size_text": "724.3 MiB",
+    "sub_status": "wired",
+    "sub_url": "/download-data/subs/Street.Fighter.2026.480p.Sub.Farsi.srt"
    }
   ],
   "title": "Street Fighter",
@@ -42833,7 +42837,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": 2231759763,
-    "size_text": "2.1 GiB"
+    "size_text": "2.1 GiB",
+    "sub_status": "queued"
    },
    {
     "encoder": "unknown",
@@ -42847,7 +42852,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": 1465458425,
-    "size_text": "1.4 GiB"
+    "size_text": "1.4 GiB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "unknown",
@@ -42861,7 +42867,8 @@
     "quality_label": "480p",
     "season": null,
     "size_bytes": 703527438,
-    "size_text": "670.9 MiB"
+    "size_text": "670.9 MiB",
+    "sub_status": "unverified"
    }
   ],
   "title": "The Incomer",
@@ -64913,7 +64920,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "darknama",
@@ -64927,7 +64935,8 @@
     "quality_label": "480p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "Risa and the Wind Phone",
@@ -65062,7 +65071,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "darknama",
@@ -65076,7 +65086,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "darknama",
@@ -65090,7 +65101,8 @@
     "quality_label": "480p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "You Don’t Belong Here",
@@ -80933,7 +80945,8 @@
     "quality_label": "web-dl 1080p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "YIFY",
@@ -80947,7 +80960,8 @@
     "quality_label": "web-dl 720p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -80961,7 +80975,8 @@
     "quality_label": "web-dl 480p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "23000Lives",
@@ -84915,7 +84930,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "darknama",
@@ -84929,7 +84945,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "The Breakfast Club",
@@ -100277,7 +100294,8 @@
     "season": null,
     "size_bytes": null,
     "size_text": "",
-    "sub_url": "/download-data/subs/Clayface.2026.720p.10bit.HC.HDRip.x265.PSA.Farsi.Sub.Film2Media.srt"
+    "sub_url": "/download-data/subs/Clayface.2026.720p.10bit.HC.HDRip.x265.PSA.Farsi.Sub.Film2Media.srt",
+    "sub_status": "unverified"
    },
    {
     "encoder": "YIFY",
@@ -100292,7 +100310,8 @@
     "season": null,
     "size_bytes": null,
     "size_text": "",
-    "sub_url": "/download-data/subs/Clayface.2026.720p.HC.HDRip.YIFY.Farsi.Sub.Film2Media.srt"
+    "sub_url": "/download-data/subs/Clayface.2026.720p.HC.HDRip.YIFY.Farsi.Sub.Film2Media.srt",
+    "sub_status": "unverified"
    },
    {
     "encoder": "PSA",
@@ -100307,7 +100326,8 @@
     "season": null,
     "size_bytes": null,
     "size_text": "",
-    "sub_url": "/download-data/subs/Clayface.2026.720p.10bit.HC.HDRip.x265.PSA.Farsi.Sub.Film2Media.srt"
+    "sub_url": "/download-data/subs/Clayface.2026.720p.10bit.HC.HDRip.x265.PSA.Farsi.Sub.Film2Media.srt",
+    "sub_status": "unverified"
    },
    {
     "encoder": "PSA",
@@ -100322,7 +100342,8 @@
     "season": null,
     "size_bytes": null,
     "size_text": "",
-    "sub_url": "/download-data/subs/Clayface.2026.720p.10bit.HC.HDRip.x265.PSA.Farsi.Sub.Film2Media.srt"
+    "sub_url": "/download-data/subs/Clayface.2026.720p.10bit.HC.HDRip.x265.PSA.Farsi.Sub.Film2Media.srt",
+    "sub_status": "unverified"
    },
    {
     "encoder": "YIFY",
@@ -100336,7 +100357,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": 1040187392,
-    "size_text": "992 MB"
+    "size_text": "992 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Sermovie",
@@ -100364,7 +100386,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": 2147483648,
-    "size_text": "2 GB"
+    "size_text": "2 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Sermovie",
@@ -100392,7 +100415,8 @@
     "quality_label": "720p x265",
     "season": null,
     "size_bytes": 686817280,
-    "size_text": "655 MB"
+    "size_text": "655 MB",
+    "sub_status": "unverified"
    },
    {
     "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Clayface.2026/RSUB/Clayface.2026.1080p.WEB-DL.x265.6CH.Pahe.Farsi.Sub.Film2Media.mkv?v=683660223551",

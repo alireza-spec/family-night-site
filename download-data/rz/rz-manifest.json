@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15406,
- "live_base_head": "86eb3416fef7a5c6fa8522b52dd453f30158f834 (5h run 20261205T215826Z; H3 max verified from live files)",
- "generated": "2026-12-05 (RezFlix 5-hourly run 20261205T215826Z — merge of 2 new RZ titles #15405 The Kidnapping of a President 2026 (3 links) + #15406 Delicacies Destiny 2022 (32 links); 1 trailer key; no manifest drift)",
+ "end_num": 15408,
+ "live_base_head": "8f094885f7d513ebeb51eb429f39186592a67094 (Huo Wang merge 2026-12-06; H3 max verified from live files)",
+ "generated": "2026-12-06 (Huo Wang merge — 1 new RZ title #15408 Huo Wang 2026 (9 SoftSub links S01E01-E03 x 480/720/1080, Simba id 36329, TMDB tv 261305, NO IMDb — TMDB-only per user order); no manifest drift)",
  "counts": {
-  "total_titles": 757,
+  "total_titles": 758,
   "movies": 141,
-  "series": 616,
-  "total_links": 46576,
+  "series": 617,
+  "total_links": 46585,
   "by_year": {
    "2024": 5,
-   "2026": 90,
+   "2026": 91,
    "2023": 8,
    "2025": 17,
    "2014": 3,
@@ -82,9 +82,9 @@
    "1935": 1
   },
   "by_quality": {
-   "480p": 15145,
-   "720p": 22351,
-   "1080p": 4241,
+   "480p": 15148,
+   "720p": 22354,
+   "1080p": 4244,
    "نامشخص": 2586,
    "576p": 181,
    "CAM 720p": 36,
@@ -8435,6 +8435,17 @@
    "quality": "480p,720p",
    "rezflix_id": 36297,
    "identity_note": "Identity verified (check script): feed 2022 / TMDB 2022 / OMDb 2022 all agree. TMDB 197107 / tt20724990, first_air 2022-04-07, CN origin (China, bilibili), vote_count 31, popularity 4.87, Ended, 1 season / 16 episodes. 32 NoSub SigmaFa mkv EP01-EP16 in 480p + 720p (feed حجم per-episode 182 MB 480p / 384 MB 720p — series rows carry no sizes by precedent); no teaser. Persian names تقدیر لذیذ / غذاهای خوشمزه سرنوشت. Download-only order 2026-12-05 22:22 targets My Sassy Girl #15403 only (verified on live base 86eb3416: #15403 is the sole play-less RZ film) — this title merges playable per design. Persian name تقدیر لذیذ (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Huo Wang",
+   "tmdb": 261305,
+   "imdb": null,
+   "year": 2026,
+   "num": 15408,
+   "links": 9,
+   "quality": "480p,720p,1080p",
+   "rezflix_id": 36329,
+   "identity_note": "Identity verified (Simba leg 0326): TMDB tv 261305 'Dao of the Bizarre Immortal', original_name Huo Wang (U+706B U+65FA), first air 2026-12-05, CN, Tencent Video, 18 eps planned, 1 season, genres Animation/Drama/Sci-Fi & Fantasy/Action & Adventure, vote 8.667 (3 votes), popularity 1.26. Overview hero Li Huowang matches Simba exactly. NO IMDb id exists (TMDB external_ids imdb_id null) — merged TMDB-only per user order 2026-12-06 (the identity decision), never fabricated. 9 SoftSub mkv S01E01-E03 x 480/720/1080 ([@AnimeGateOfficial], s1.dlserver1010.info); Simba shows no sizes and the host did not answer VM Range probes (000) — sizes not captured (series rows carry no sizes by precedent). Persian name Huo Wang (Simba)."
   }
  ],
  "trailer_keys_added": [
