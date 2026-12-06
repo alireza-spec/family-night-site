@@ -380,5 +380,43 @@
   "srt": "Street.Fighter.2026.480p.Sub.Farsi.srt",
   "sub_url": "/download-data/subs/Street.Fighter.2026.480p.Sub.Farsi.srt",
   "verified_at": "2026-12-06T01:48:28Z"
+ },
+ "https://dl.moviezland.ir/movies/foreign/6-1405/The.Incomer.2026.480p.Sub.Farsi.mkv": {
+  "bytes": 148319,
+  "cues": 1308,
+  "md5": "f29f49d7f208238d7ec66115456384d3",
+  "probe": {
+   "duration": 5814.091,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": null,
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    },
+    {
+     "codec": "ttf",
+     "index": 3,
+     "lang": null,
+     "type": "attachment"
+    }
+   ]
+  },
+  "source": "muxed",
+  "srt": "The.Incomer.2026.480p.Sub.Farsi.srt",
+  "sub_url": "/download-data/subs/The.Incomer.2026.480p.Sub.Farsi.srt",
+  "verified_at": "2026-12-06T13:55:29Z"
  }
 }

@@ -228718,5 +228718,50 @@
    "url": null
   },
   "year": 2023
+ },
+ "tt1139797": {
+  "imdb": "tt1139797",
+  "num": 7106,
+  "part": 3,
+  "play": [
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Let.the.Right.One.In.2008.1080p.BluRay.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "1.8 GB"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Let.the.Right.One.In.2008.720p.BluRay.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": 1009778688,
+    "size_text": "963 MB"
+   }
+  ],
+  "title": "Let the Right One In",
+  "tmdb_key": "movie:13310",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2008
  }
 }
