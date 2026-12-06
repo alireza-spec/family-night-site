@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15413,
- "live_base_head": "073aceffb17bba1b8e20546c4759f9aef6c4e914 (5h run 20261206T125714Z; H3 max verified from live files)",
- "generated": "2026-12-06 (RezFlix 5-hourly run 20261206T125714Z — merge of 3 new RZ movies #15411 Salut d'Amour 2015, #15412 Library Wars: The Last Mission 2015, #15413 Omega 2026 (9 links); 2 trailer keys; drift repairs: 2)",
+ "end_num": 15414,
+ "live_base_head": "738da2e9ffc3def535e18294bcf17678d66dc2ac (5h run 20261206T150943Z; H3 max verified from live files)",
+ "generated": "2026-12-06 (RezFlix 5-hourly run 20261206T150943Z — merge of 1 new RZ movie #15414 The Eternal Song 2025 (1 link); 0 trailer keys; no manifest drift)",
  "counts": {
-  "total_titles": 761,
-  "movies": 144,
+  "total_titles": 762,
+  "movies": 145,
   "series": 617,
-  "total_links": 46596,
+  "total_links": 46597,
   "by_year": {
    "2024": 5,
    "2026": 92,
    "2023": 8,
-   "2025": 17,
+   "2025": 18,
    "2014": 3,
    "1955": 2,
    "1960": 3,
@@ -84,7 +84,7 @@
   "by_quality": {
    "480p": 15153,
    "720p": 22357,
-   "1080p": 4247,
+   "1080p": 4248,
    "نامشخص": 2586,
    "576p": 181,
    "CAM 720p": 36,
@@ -8479,6 +8479,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36337,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1796104 / tt40657922, release 2026-10-29, US origin, vote_count 4, popularity 14.14. 3 SoftSub Film2Media WEB-DL mkv 480/720/1080 (sizes 456 MB / 850 MB / 1.7 GB from the feed حجم line, quality order); 1 teaser. Persian name امگا. Persian name امگا (feed description «نام پارسی»)."
+  },
+  {
+   "title": "The Eternal Song",
+   "tmdb": 1474937,
+   "imdb": "tt36258876",
+   "year": 2025,
+   "num": 15414,
+   "links": 1,
+   "quality": "1080p",
+   "rezflix_id": 36338,
+   "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025 / OMDb 2025 all agree. TMDB 1474937 / tt36258876, release 2025-03-31, US origin, vote_count 2, popularity 0.32. 1 SoftSub Simba WEBRip mkv 1080p (size 1.47 GB from the feed حجم line); no teaser. Persian name سرود جاودان (feed نام پارسی)."
   }
  ],
  "trailer_keys_added": [
