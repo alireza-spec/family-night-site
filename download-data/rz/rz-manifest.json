@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15408,
- "live_base_head": "8f094885f7d513ebeb51eb429f39186592a67094 (Huo Wang merge 2026-12-06; H3 max verified from live files)",
- "generated": "2026-12-06 (Huo Wang merge — 1 new RZ title #15408 Huo Wang 2026 (9 SoftSub links S01E01-E03 x 480/720/1080, Simba id 36329, TMDB tv 261305, NO IMDb — TMDB-only per user order); no manifest drift)",
+ "end_num": 15413,
+ "live_base_head": "073aceffb17bba1b8e20546c4759f9aef6c4e914 (5h run 20261206T125714Z; H3 max verified from live files)",
+ "generated": "2026-12-06 (RezFlix 5-hourly run 20261206T125714Z — merge of 3 new RZ movies #15411 Salut d'Amour 2015, #15412 Library Wars: The Last Mission 2015, #15413 Omega 2026 (9 links); 2 trailer keys; drift repairs: 2)",
  "counts": {
-  "total_titles": 758,
-  "movies": 141,
+  "total_titles": 761,
+  "movies": 144,
   "series": 617,
-  "total_links": 46585,
+  "total_links": 46596,
   "by_year": {
    "2024": 5,
-   "2026": 91,
+   "2026": 92,
    "2023": 8,
    "2025": 17,
    "2014": 3,
@@ -33,7 +33,7 @@
    "1977": 6,
    "1978": 4,
    "1979": 3,
-   "2015": 6,
+   "2015": 8,
    "1980": 2,
    "1981": 6,
    "1982": 7,
@@ -82,9 +82,9 @@
    "1935": 1
   },
   "by_quality": {
-   "480p": 15148,
-   "720p": 22354,
-   "1080p": 4244,
+   "480p": 15153,
+   "720p": 22357,
+   "1080p": 4247,
    "نامشخص": 2586,
    "576p": 181,
    "CAM 720p": 36,
@@ -1754,8 +1754,8 @@
    "imdb": "tt37498793",
    "year": 2026,
    "num": 12993,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 3,
+   "quality": "1080p,480p,720p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
   },
@@ -7012,8 +7012,8 @@
    "imdb": "tt20259240",
    "year": 2026,
    "num": 14293,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 3,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36189,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt20259240). Persian name دختری در ابرها (feed description, verified vs synopsis). Sizes 777 MB / 1.56 GB (qual line 720------1080 == vol order, 1:1; GB text-only). Encoder YTS from filename (-YTS). Trailer movie:1151265 is the Persian-titled teaser (trailer slot only)."
   },
@@ -8446,6 +8446,39 @@
    "quality": "480p,720p,1080p",
    "rezflix_id": 36329,
    "identity_note": "Identity verified (Simba leg 0326): TMDB tv 261305 'Dao of the Bizarre Immortal', original_name Huo Wang (U+706B U+65FA), first air 2026-12-05, CN, Tencent Video, 18 eps planned, 1 season, genres Animation/Drama/Sci-Fi & Fantasy/Action & Adventure, vote 8.667 (3 votes), popularity 1.26. Overview hero Li Huowang matches Simba exactly. NO IMDb id exists (TMDB external_ids imdb_id null) — merged TMDB-only per user order 2026-12-06 (the identity decision), never fabricated. 9 SoftSub mkv S01E01-E03 x 480/720/1080 ([@AnimeGateOfficial], s1.dlserver1010.info); Simba shows no sizes and the host did not answer VM Range probes (000) — sizes not captured (series rows carry no sizes by precedent). Persian name Huo Wang (Simba)."
+  },
+  {
+   "title": "Salut d'Amour",
+   "tmdb": 329253,
+   "imdb": "tt4695462",
+   "year": 2015,
+   "num": 15411,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36335,
+   "identity_note": "Identity verified (check script): feed 2015 / TMDB 2015 / OMDb 2015 all agree. TMDB 329253 / tt4695462, release 2015-04-09, KR origin, vote_count 23, popularity 1.51. 3 SoftSub RezFlix Bluray mkv 480/720/1080 (sizes 712 MB / 1.3 GB / 2.3 GB from the feed حجم line, quality order); no teaser. Persian name فروشگاه جانگسو (feed نام پارسی). Persian name فروشگاه جانگسو (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Library Wars: The Last Mission",
+   "tmdb": 363354,
+   "imdb": "tt4254046",
+   "year": 2015,
+   "num": 15412,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36336,
+   "identity_note": "Identity verified (check script): feed 2015 / TMDB 2015 / OMDb 2015 all agree. TMDB 363354 / tt4254046, release 2015-10-05, JP origin, vote_count 23, popularity 1.42. 3 SoftSub RezFlix BluRay mkv 480/720/1080 (sizes 751 MB / 1.3 GB / 2.4 GB from the feed حجم line, quality order); 1 teaser. Persian name جنگ های کتابخانه ای آخرین ماموریت. Persian name جنگ های کتابخانه ای آخرین ماموریت (feed description «نام پارسی»)."
+  },
+  {
+   "title": "Omega",
+   "tmdb": 1796104,
+   "imdb": "tt40657922",
+   "year": 2026,
+   "num": 15413,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36337,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1796104 / tt40657922, release 2026-10-29, US origin, vote_count 4, popularity 14.14. 3 SoftSub Film2Media WEB-DL mkv 480/720/1080 (sizes 456 MB / 850 MB / 1.7 GB from the feed حجم line, quality order); 1 teaser. Persian name امگا. Persian name امگا (feed description «نام پارسی»)."
   }
  ],
  "trailer_keys_added": [
@@ -8574,7 +8607,9 @@
   "movie:581390",
   "movie:862855",
   "tv:302987",
-  "movie:1412214"
+  "movie:1412214",
+  "movie:363354",
+  "movie:1796104"
  ],
  "queued_titles": [
   {
@@ -9108,6 +9143,28 @@
     "720p": 1
    },
    "note": "DOWNLOAD-ONLY (user order 2026-12-05 22:22): this title has 2 download links and NO play rows by design. by_quality includes 480p/720p for it; do NOT recompute by_quality from play rows alone or these 2 qualities will be dropped and the manifest sum will break. The self-check C3/C6/C9-play/C11 failures for this title are the same carve-out, not defects."
+  },
+  {
+   "num": 12993,
+   "title": "Children of Heaven",
+   "imdb": "tt37498793",
+   "links_before": 2,
+   "links_after": 3,
+   "added_quality": {
+    "480p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 14293,
+   "title": "Cloud Girl",
+   "imdb": "tt20259240",
+   "links_before": 2,
+   "links_after": 3,
+   "added_quality": {
+    "480p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
   }
  ],
  "sources_check_2026_12_04_1526": {
