@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15414,
- "live_base_head": "738da2e9ffc3def535e18294bcf17678d66dc2ac (5h run 20261206T150943Z; H3 max verified from live files)",
- "generated": "2026-12-06 (RezFlix 5-hourly run 20261206T150943Z — merge of 1 new RZ movie #15414 The Eternal Song 2025 (1 link); 0 trailer keys; no manifest drift)",
+ "end_num": 15415,
+ "live_base_head": "118fe93c748d840c6e2ffc7757fc6473ecefe4c2 (5h run 20261206T175722Z; H3 max verified from live files)",
+ "generated": "2026-12-06 (RezFlix 5-hourly run 20261206T175722Z — merge of 1 new RZ movie #15415 Dasher 2026 (2 links); 1 trailer key; no manifest drift)",
  "counts": {
-  "total_titles": 762,
-  "movies": 145,
+  "total_titles": 763,
+  "movies": 146,
   "series": 617,
-  "total_links": 46597,
+  "total_links": 46599,
   "by_year": {
    "2024": 5,
-   "2026": 92,
+   "2026": 93,
    "2023": 8,
    "2025": 18,
    "2014": 3,
@@ -83,8 +83,8 @@
   },
   "by_quality": {
    "480p": 15153,
-   "720p": 22357,
-   "1080p": 4248,
+   "720p": 22358,
+   "1080p": 4249,
    "نامشخص": 2586,
    "576p": 181,
    "CAM 720p": 36,
@@ -8490,6 +8490,17 @@
    "quality": "1080p",
    "rezflix_id": 36338,
    "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025 / OMDb 2025 all agree. TMDB 1474937 / tt36258876, release 2025-03-31, US origin, vote_count 2, popularity 0.32. 1 SoftSub Simba WEBRip mkv 1080p (size 1.47 GB from the feed حجم line); no teaser. Persian name سرود جاودان (feed نام پارسی)."
+  },
+  {
+   "title": "Dasher",
+   "tmdb": 1817736,
+   "imdb": "tt37232950",
+   "year": 2026,
+   "num": 15415,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36339,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1817736 / tt37232950, release 2026-11-27, US origin, vote_count 6, popularity 14.01. 2 SoftSub mkv 720p 590 MB + 1080p 1.3 GB (sizes from the feed حجم line); 1 teaser -> trailer key movie:1817736. Persian name دشر (feed نام پارسی)."
   }
  ],
  "trailer_keys_added": [
@@ -8620,7 +8631,8 @@
   "tv:302987",
   "movie:1412214",
   "movie:363354",
-  "movie:1796104"
+  "movie:1796104",
+  "movie:1817736"
  ],
  "queued_titles": [
   {
