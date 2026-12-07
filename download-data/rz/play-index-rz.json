@@ -590040,6 +590040,51 @@
   },
   "year": 2026
  },
+ "tt18335416": {
+  "imdb": "tt18335416",
+  "num": 15429,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Hope.Of.Escape.2024.1080p.WEBRip.x264.AAC-YTS.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "1.5 GB"
+   },
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Hope.Of.Escape.2024.720p.WEBRip.x264.AAC-YTS.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": 879755264,
+    "size_text": "839 MB"
+   }
+  ],
+  "title": "Hope of Escape",
+  "tmdb_key": "movie:1148765",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2024
+ },
  "tt1899047": {
   "imdb": "tt1899047",
   "num": 13475,
@@ -640602,6 +640647,107 @@
   },
   "year": 2026
  },
+ "tt38781281": {
+  "imdb": "tt38781281",
+  "num": 15427,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E01",
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/tv3/El%20laberinto%20de%20las%20mariposas/fasl1480/El.laberinto.de.las.mariposas.S01E01.480p.WEB-DL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E01",
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/tv3/El%20laberinto%20de%20las%20mariposas/fasl1720/El.laberinto.de.las.mariposas.S01E01.720p.WEB-DL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E01",
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/tv3/El%20laberinto%20de%20las%20mariposas/fasl11080/El.laberinto.de.las.mariposas.S01E01.1080p.WEB-DL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E02",
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/tv3/El%20laberinto%20de%20las%20mariposas/fasl1480/El.laberinto.de.las.mariposas.S01E02.480p.WEB-DL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E02",
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/tv3/El%20laberinto%20de%20las%20mariposas/fasl1720/El.laberinto.de.las.mariposas.S01E02.720p.WEB-DL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E02",
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/tv3/El%20laberinto%20de%20las%20mariposas/fasl11080/El.laberinto.de.las.mariposas.S01E02.1080p.WEB-DL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "El laberinto de las mariposas",
+  "tmdb_key": "tv:305487",
+  "type": "series",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
  "tt38947209": {
   "imdb": "tt38947209",
   "num": 13512,
@@ -641310,6 +641456,51 @@
   "title": "Space Gen Chandrayaan",
   "tmdb_key": "tv:311632",
   "type": "series",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
+ "tt39370903": {
+  "imdb": "tt39370903",
+  "num": 15428,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Secrets.2026.1080p.WEBRip.x264.AAC5.1-YTS.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "2.4 GB"
+   },
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://s1.dlserver1010.info/filmjadid/Secrets.2026.720p.WEBRip.x264.AAC-YTS.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "1.16 GB"
+   }
+  ],
+  "title": "Secrets",
+  "tmdb_key": "movie:1616675",
+  "type": "movie",
   "video_mp4": {
    "is_trailer": false,
    "size_bytes": null,

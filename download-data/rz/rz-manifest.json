@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15426,
- "live_base_head": "50555a64e0b59ade05f19877847b63b6541d9dee (5h run 20261207T155758Z; H3 max verified from live files)",
- "generated": "2026-12-07 (RezFlix 5-hourly run 20261207T155758Z — merge of 1 new RZ series #15426 Live in This Moment 2026 (14 links) + Klara and the Sun encode completion into H3 #106 part 1 (+1 link 1080p YIFY); 0 trailer keys; no manifest drift)",
+ "end_num": 15429,
+ "live_base_head": "dee0088011e7d7489577baa45f02d32c7a86e549 (5h run 20261207T165715Z; H3 max verified from live files)",
+ "generated": "2026-12-07 (RezFlix 5-hourly run 20261207T165715Z — merge of 3 new RZ titles #15427-15429 El laberinto de las mariposas 2026 (series, 6 links), Secrets 2026 (2 links), Hope of Escape 2024 (2 links); 2 trailer keys; no manifest drift)",
  "counts": {
-  "total_titles": 772,
-  "movies": 154,
-  "series": 618,
-  "total_links": 46665,
+  "total_titles": 775,
+  "movies": 156,
+  "series": 619,
+  "total_links": 46675,
   "by_year": {
-   "2024": 5,
-   "2026": 99,
+   "2024": 6,
+   "2026": 101,
    "2023": 8,
    "2025": 18,
    "2014": 3,
@@ -82,9 +82,9 @@
    "1935": 2
   },
   "by_quality": {
-   "480p": 15172,
-   "720p": 22385,
-   "1080p": 4269,
+   "480p": 15174,
+   "720p": 22389,
+   "1080p": 4273,
    "نامشخص": 2586,
    "576p": 181,
    "CAM 720p": 36,
@@ -8600,6 +8600,39 @@
    "quality": "480p,720p",
    "rezflix_id": 36320,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB tv 304083 / tt38277657, first aired 2026-12-03, CN origin, vote_count 1, popularity 10.41. 14 NoSub mkv links S01E01-E07 x 480p/720p (220/350 MB per episode, sizes from the feed حجم lines); 0 teasers. Persian name در لحظه زندگی کن (feed نام پارسی سریال). Section NoSub per the filename-primary rule (no subtitle marker in any filename); the 1Softsub URL folder + 'فصل اول 720 زیرنویس' season title are noted for the subtitle queue, not filename evidence."
+  },
+  {
+   "title": "El laberinto de las mariposas",
+   "tmdb": 305487,
+   "imdb": "tt38781281",
+   "year": 2026,
+   "num": 15427,
+   "links": 6,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36358,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB tv 305487 / tt38781281, first aired 2026-11-13, ES origin, vote_count 6, popularity 6.5258. 6 SoftSub mkv links S01E01-E02 x 480p/720p/1080p (sizes are ranges across episodes per the feed حجم lines, so size_bytes null); 0 teasers. Persian name هزارتوی پروانه ها (feed نام پارسی سریال). Section SoftSub per the filename-primary rule (filenames carry '.SoftSub.')."
+  },
+  {
+   "title": "Secrets",
+   "tmdb": 1616675,
+   "imdb": "tt39370903",
+   "year": 2026,
+   "num": 15428,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36359,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1616675 / tt39370903, released 2026-11-29, ID origin, vote_count 11, popularity 25.6338. 2 SoftSub YTS links 720p 1.16 GB / 1080p 2.4 GB + 1 teaser (trailer key movie:1616675). Persian name رازها."
+  },
+  {
+   "title": "Hope of Escape",
+   "tmdb": 1148765,
+   "imdb": "tt18335416",
+   "year": 2024,
+   "num": 15429,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36360,
+   "identity_note": "Identity verified (check script): feed 2024 / TMDB 2024 / OMDb 2024 all agree. TMDB 1148765 / tt18335416, released 2024-02-29, US origin, vote_count 0, popularity 0.8023. 2 SoftSub YTS links 720p 839 MB / 1080p 1.5 GB + 1 teaser (trailer key movie:1148765). Persian name امید به فرار."
   }
  ],
  "trailer_keys_added": [
@@ -8735,7 +8768,9 @@
   "movie:1389153",
   "movie:272692",
   "movie:345888",
-  "movie:1531050"
+  "movie:1531050",
+  "movie:1616675",
+  "movie:1148765"
  ],
  "queued_titles": [
   {
