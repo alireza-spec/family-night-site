@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15421,
- "live_base_head": "f521a5f96b852c918d90483a7d0a8c3f8ee27b5e (5h run 20261207T125701Z; H3 max verified from live files)",
- "generated": "2026-12-07 (RezFlix 5-hourly run 20261207T125701Z — merge of 3 new RZ movies #15419-15421 Disney in Concert at Neuschwanstein 2026, The Piper 2015, Cruel Love 2026 (7 links) + encode completion #4919 The Possession of Michael King 2014 (2 links, old part 3); 2 trailer keys; no manifest drift)",
+ "end_num": 15425,
+ "live_base_head": "5cc50c916bb60c3678d8e2ee4336a38c1269a418 (5h run 20261207T140458Z; H3 max verified from live files)",
+ "generated": "2026-12-07 (RezFlix 5-hourly run 20261207T140458Z — merge of 4 new RZ movies #15422-15425 Bad Influence 1990, Saving Cherry 2026, Triumph of the Will 1935, Black Gold 2026 (9 links); 1 trailer key; no manifest drift)",
  "counts": {
-  "total_titles": 767,
-  "movies": 150,
+  "total_titles": 771,
+  "movies": 154,
   "series": 617,
-  "total_links": 46642,
+  "total_links": 46651,
   "by_year": {
    "2024": 5,
-   "2026": 96,
+   "2026": 98,
    "2023": 8,
    "2025": 18,
    "2014": 3,
@@ -44,7 +44,7 @@
    "1987": 4,
    "1988": 4,
    "1989": 4,
-   "1990": 7,
+   "1990": 8,
    "1998": 21,
    "1991": 5,
    "1992": 5,
@@ -79,12 +79,12 @@
    "1916": 1,
    "1915": 1,
    "1940": 1,
-   "1935": 1
+   "1935": 2
   },
   "by_quality": {
-   "480p": 15164,
-   "720p": 22374,
-   "1080p": 4265,
+   "480p": 15165,
+   "720p": 22378,
+   "1080p": 4269,
    "نامشخص": 2586,
    "576p": 181,
    "CAM 720p": 36,
@@ -8545,6 +8545,50 @@
    "quality": "1080p,720p",
    "rezflix_id": 36350,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1744393 / tt28806833, release 2026-07-09, IT origin, vote_count 5, popularity 1.19. 2 SoftSub mp4 720p 926 MB + 1080p 1.7 GB (sizes from the feed حجم line); 0 teasers. Persian name عشق بی‌رحم (feed نام پارسی)."
+  },
+  {
+   "title": "Bad Influence",
+   "tmdb": 24249,
+   "imdb": "tt0099091",
+   "year": 1990,
+   "num": 15422,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36343,
+   "identity_note": "Identity verified (check script): feed 1990 / TMDB 1990 / OMDb 1990 all agree. TMDB 24249 / tt0099091, release 1990-03-09, US origin, vote_count 213, popularity 2.76. 2 SoftSub mkv 720p 754 MB + 1080p 1.54 GB (sizes from the feed حجم line); 0 teasers. Persian name نفوذ بد (feed نام پارسی)."
+  },
+  {
+   "title": "Saving Cherry",
+   "tmdb": 1730388,
+   "imdb": "tt43714255",
+   "year": 2026,
+   "num": 15423,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36344,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1730388 / tt43714255, release 2026-09-02, PH origin, vote_count 2, popularity 4.15. 3 SoftSub mp4 480p 707 MB + 720p 944 MB + 1080p 1.8 GB (sizes from the feed حجم line); 0 teasers. Persian name نجات چری (feed نام پارسی)."
+  },
+  {
+   "title": "Triumph of the Will",
+   "tmdb": 39266,
+   "imdb": "tt0025913",
+   "year": 1935,
+   "num": 15424,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36345,
+   "identity_note": "Identity verified (check script): feed 1935 / TMDB 1935 / OMDb 1935 all agree. TMDB 39266 / tt0025913, release 1935-03-28, DE origin, vote_count 321, popularity 1.83. 2 SoftSub mkv 720p 1 GB + 1080p 1.84 GB (sizes from the feed حجم line); 0 teasers. Persian name پیروزی اراده (feed نام پارسی)."
+  },
+  {
+   "title": "Black Gold",
+   "tmdb": 1531050,
+   "imdb": "tt38589436",
+   "year": 2026,
+   "num": 15425,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36346,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1531050 / tt38589436, release 2026-11-13, IN origin, vote_count 0, popularity 2.32. 2 SoftSub mkv 720p 1.07 GB + 1080p 2.2 GB (sizes from the feed حجم line); 1 teaser -> trailer key movie:1531050. Persian name طلای سیاه (feed نام پارسی)."
   }
  ],
  "trailer_keys_added": [
@@ -8679,7 +8723,8 @@
   "movie:1817736",
   "movie:1389153",
   "movie:272692",
-  "movie:345888"
+  "movie:345888",
+  "movie:1531050"
  ],
  "queued_titles": [
   {
