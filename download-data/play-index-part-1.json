@@ -1604,21 +1604,6 @@
   "part": 1,
   "play": [
    {
-    "encoder": "1080p",
-    "episode": null,
-    "group": "Dubbed",
-    "join_ambiguous": 2,
-    "join_tier": 1,
-    "play_type": "dubbled",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Wildwood.2026/CAMDUB/Wildwood.2026.1080p.HDTS.Farsi.Dubbed.Film2Media.mkv?v=181155215651",
-    "playit_url": "https://www.myf2ms.top/89427/wildwood-2026/?playit=baa4fcd01f55fcd31223f62af97a3d4d&play_type=dubbled&quality=HDTS - پرده سینما&type=movies&id=89427",
-    "quality": "HDTS - پرده سینما",
-    "quality_label": "hdts - پرده سینما",
-    "season": null,
-    "size_bytes": 2687928702,
-    "size_text": "2.50 GB"
-   },
-   {
     "encoder": "unknown",
     "episode": null,
     "group": null,
@@ -1631,20 +1616,6 @@
     "season": null,
     "size_bytes": null,
     "size_text": ""
-   },
-   {
-    "encoder": "Film2Media",
-    "episode": null,
-    "group": "Dubbed",
-    "join_tier": 1,
-    "play_type": "dubbled",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Wildwood.2026/CAMDUB/Wildwood.2026.720p.HDTS.Farsi.Dubbed.Film2Media.mkv?v=883201437025",
-    "playit_url": null,
-    "quality": "HDTS",
-    "quality_label": "hdts",
-    "season": null,
-    "size_bytes": 1775961860,
-    "size_text": "1.65 GB"
    },
    {
     "encoder": "cinepth",
@@ -4569,21 +4540,6 @@
   "part": 1,
   "play": [
    {
-    "encoder": "1080p",
-    "episode": null,
-    "group": "Dubbed",
-    "join_ambiguous": 2,
-    "join_tier": 1,
-    "play_type": "dubbled",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Klara.and.the.Sun.2026/CAMDUB/Klara.And.The.Sun.2026.1080p.HDTS.Farsi.Dubbed.Film2Media.mkv?v=378073370404",
-    "playit_url": "https://www.myf2ms.top/89419/klara-and-the-sun-2026/?playit=c4b29014f2585e29331fd5a5e4e97c2d&play_type=dubbled&quality=HDTS - پرده سینما&type=movies&id=89419",
-    "quality": "HDTS - پرده سینما",
-    "quality_label": "hdts - پرده سینما",
-    "season": null,
-    "size_bytes": 2360968584,
-    "size_text": "2.20 GB"
-   },
-   {
     "encoder": "unknown",
     "episode": null,
     "group": null,
@@ -4598,18 +4554,46 @@
     "size_text": ""
    },
    {
-    "encoder": "Film2Media",
+    "encoder": "PSA",
     "episode": null,
-    "group": "Dubbed",
+    "group": "SoftSub",
     "join_tier": 1,
-    "play_type": "dubbled",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Klara.and.the.Sun.2026/CAMDUB/Klara.And.The.Sun.2026.720p.HDTS.Farsi.Dubbed.Film2Media.mkv?v=368410322702",
+    "play_type": "hardsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Klara.and.the.Sun.2026/RSUB/Klara.and.the.Sun.2026.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv?v=262557985411",
     "playit_url": null,
-    "quality": "HDTS",
-    "quality_label": "hdts",
+    "quality": "WEB-DL 1080p 10bit x265",
+    "quality_label": "web-dl 1080p 10bit x265",
     "season": null,
-    "size_bytes": 1488771475,
-    "size_text": "1.39 GB"
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Klara.and.the.Sun.2026/RSUB/Klara.and.the.Sun.2026.720p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv?v=360389412881",
+    "playit_url": null,
+    "quality": "WEB-DL 720p",
+    "quality_label": "web-dl 720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "PSA",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Klara.and.the.Sun.2026/RSUB/Klara.and.the.Sun.2026.720p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv?v=250745781800",
+    "playit_url": null,
+    "quality": "WEB-DL 720p 10bit x265",
+    "quality_label": "web-dl 720p 10bit x265",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
    }
   ],
   "title": "Klara and the Sun",
