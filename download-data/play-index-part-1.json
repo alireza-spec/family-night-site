@@ -1598,82 +1598,6 @@
   },
   "year": 1985
  },
- "n:102": {
-  "imdb": null,
-  "num": 102,
-  "part": 1,
-  "play": [
-   {
-    "encoder": "unknown",
-    "episode": null,
-    "group": null,
-    "join_tier": 0,
-    "play_type": "dubbled",
-    "play_url": null,
-    "playit_url": "https://www.myf2ms.top/89427/wildwood-2026/?playit=fe3f88cfdc125e802fd547e39fe25ac1&play_type=dubbled&quality=صوت دوبله فارسی&type=movies&id=89427",
-    "quality": "صوت دوبله فارسی",
-    "quality_label": "صوت دوبله فارسی",
-    "season": null,
-    "size_bytes": null,
-    "size_text": ""
-   },
-   {
-    "encoder": "cinepth",
-    "episode": null,
-    "group": "SoftSub",
-    "join_tier": 1,
-    "play_type": "hardsub",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Wildwood.2026/RSUB/Wildwood.2026.1080p.WEB-DL.6CH.cinepth.Farsi.Sub.Film2Media.mkv?v=393751487536",
-    "playit_url": "https://www.myf2ms.top/89427/wildwood-2026/?playit=b4b08929b2cd51748adab4454849fb1d&play_type=hardsub&quality=WEB-DL 1080p Full HD&type=movies&id=89427",
-    "quality": "WEB-DL 1080p Full HD",
-    "quality_label": "web-dl 1080p full hd",
-    "season": null,
-    "size_bytes": 8295710452,
-    "size_text": "7.73 GB",
-    "sub_status": "queued"
-   },
-   {
-    "encoder": "PSA",
-    "episode": null,
-    "group": "SoftSub",
-    "join_tier": 1,
-    "play_type": "hardsub",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Wildwood.2026/RSUB/Wildwood.2026.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv?v=486935635141",
-    "playit_url": "https://www.myf2ms.top/89427/wildwood-2026/?playit=59e8831d2c84f7899b6ddbf039726ae2&play_type=hardsub&quality=WEB-DL 1080p 10bit x265&type=movies&id=89427",
-    "quality": "WEB-DL 1080p 10bit x265",
-    "quality_label": "web-dl 1080p 10bit x265",
-    "season": null,
-    "size_bytes": 2434060346,
-    "size_text": "2.27 GB",
-    "sub_status": "queued"
-   },
-   {
-    "encoder": "PSA",
-    "episode": null,
-    "group": "SoftSub",
-    "join_tier": 1,
-    "play_type": "hardsub",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Wildwood.2026/RSUB/Wildwood.2026.720p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv?v=498564113163",
-    "playit_url": "https://www.myf2ms.top/89427/wildwood-2026/?playit=d05a94439126ea7232996c377f17b8c9&play_type=hardsub&quality=WEB-DL 720p 10bit x265&type=movies&id=89427",
-    "quality": "WEB-DL 720p 10bit x265",
-    "quality_label": "web-dl 720p 10bit x265",
-    "season": null,
-    "size_bytes": 1253302732,
-    "size_text": "1.17 GB",
-    "sub_status": "queued"
-   }
-  ],
-  "title": "Wildwood",
-  "tmdb_key": "movie:791523",
-  "type": "movie",
-  "video_mp4": {
-   "is_trailer": false,
-   "size_bytes": null,
-   "size_text": "",
-   "url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Wildwood.2026/CAMDUB/Wildwood.2026_t.mp4"
-  },
-  "year": 2026
- },
  "n:1020": {
   "imdb": null,
   "num": 1020,
@@ -242076,6 +242000,65 @@
   "part": 1,
   "play": [
    {
+    "encoder": "unknown",
+    "episode": null,
+    "group": null,
+    "join_tier": 0,
+    "play_type": "dubbled",
+    "play_url": null,
+    "playit_url": "https://www.myf2ms.top/89427/wildwood-2026/?playit=fe3f88cfdc125e802fd547e39fe25ac1&play_type=dubbled&quality=صوت دوبله فارسی&type=movies&id=89427",
+    "quality": "صوت دوبله فارسی",
+    "quality_label": "صوت دوبله فارسی",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "cinepth",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "softsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Wildwood.2026/RSUB/Wildwood.2026.1080p.WEB-DL.6CH.cinepth.Farsi.Sub.Film2Media.mkv?v=393751487536",
+    "playit_url": "https://www.myf2ms.top/89427/wildwood-2026/?playit=b4b08929b2cd51748adab4454849fb1d&play_type=hardsub&quality=WEB-DL 1080p Full HD&type=movies&id=89427",
+    "quality": "WEB-DL 1080p Full HD",
+    "quality_label": "web-dl 1080p full hd",
+    "season": null,
+    "size_bytes": 8295710452,
+    "size_text": "7.73 GB",
+    "sub_status": "queued"
+   },
+   {
+    "encoder": "PSA",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "softsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Wildwood.2026/RSUB/Wildwood.2026.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv?v=486935635141",
+    "playit_url": "https://www.myf2ms.top/89427/wildwood-2026/?playit=59e8831d2c84f7899b6ddbf039726ae2&play_type=hardsub&quality=WEB-DL 1080p 10bit x265&type=movies&id=89427",
+    "quality": "WEB-DL 1080p 10bit x265",
+    "quality_label": "web-dl 1080p 10bit x265",
+    "season": null,
+    "size_bytes": 2434060346,
+    "size_text": "2.27 GB",
+    "sub_status": "queued"
+   },
+   {
+    "encoder": "PSA",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "softsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Wildwood.2026/RSUB/Wildwood.2026.720p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv?v=498564113163",
+    "playit_url": "https://www.myf2ms.top/89427/wildwood-2026/?playit=d05a94439126ea7232996c377f17b8c9&play_type=hardsub&quality=WEB-DL 720p 10bit x265&type=movies&id=89427",
+    "quality": "WEB-DL 720p 10bit x265",
+    "quality_label": "web-dl 720p 10bit x265",
+    "season": null,
+    "size_bytes": 1253302732,
+    "size_text": "1.17 GB",
+    "sub_status": "queued"
+   },
+   {
     "encoder": "PSA",
     "episode": null,
     "group": "SoftSub",
@@ -242125,7 +242108,7 @@
    "is_trailer": false,
    "size_bytes": null,
    "size_text": "",
-   "url": null
+   "url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Wildwood.2026/CAMDUB/Wildwood.2026_t.mp4"
   },
   "year": 2026
  }
