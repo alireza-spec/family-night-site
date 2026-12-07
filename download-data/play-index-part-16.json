@@ -180677,5 +180677,109 @@
    "url": null
   },
   "year": 2026
+ },
+ "tt38775487": {
+  "imdb": "tt38775487",
+  "num": 15437,
+  "part": 16,
+  "play": [
+   {
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "play_type": "hardsub",
+    "group": "SoftSub",
+    "season": null,
+    "episode": null,
+    "playit_url": null,
+    "play_url": "http://s1.dlserver1010.info/filmjadid/V.Sub-1080.simba.mp4",
+    "size_bytes": null,
+    "size_text": "2.7 GB",
+    "encoder": "Simba",
+    "join_tier": 1
+   },
+   {
+    "quality": "720p",
+    "quality_label": "720p",
+    "play_type": "hardsub",
+    "group": "SoftSub",
+    "season": null,
+    "episode": null,
+    "playit_url": null,
+    "play_url": "http://s1.dlserver1010.info/filmjadid/V.Sub-720.simba.mp4",
+    "size_bytes": null,
+    "size_text": "1.3 GB",
+    "encoder": "Simba",
+    "join_tier": 1
+   },
+   {
+    "quality": "480p",
+    "quality_label": "480p",
+    "play_type": "hardsub",
+    "group": "SoftSub",
+    "season": null,
+    "episode": null,
+    "playit_url": null,
+    "play_url": "http://s1.dlserver1010.info/filmjadid/V.Sub-480.simba.mp4",
+    "size_bytes": null,
+    "size_text": "859 MB",
+    "encoder": "Simba",
+    "join_tier": 1
+   }
+  ],
+  "title": "V",
+  "tmdb_key": "movie:1567937",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
+ "tt2282016": {
+  "imdb": "tt2282016",
+  "num": 15438,
+  "part": 16,
+  "play": [
+   {
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "play_type": "hardsub",
+    "group": "SoftSub",
+    "season": null,
+    "episode": null,
+    "playit_url": null,
+    "play_url": "http://s1.dlserver1010.info/filmjadid/The.Possession.of.Michael.King.2014.1080p.mkv",
+    "size_bytes": null,
+    "size_text": "1.2 GB",
+    "encoder": "unknown",
+    "join_tier": 1
+   },
+   {
+    "quality": "720p",
+    "quality_label": "720p",
+    "play_type": "hardsub",
+    "group": "SoftSub",
+    "season": null,
+    "episode": null,
+    "playit_url": null,
+    "play_url": "http://s1.dlserver1010.info/filmjadid/The.Possession.of.Michael.King.2014.720p.mkv",
+    "size_bytes": null,
+    "size_text": "599 MB",
+    "encoder": "unknown",
+    "join_tier": 1
+   }
+  ],
+  "title": "The Possession of Michael King",
+  "tmdb_key": "movie:272692",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2014
  }
 }
