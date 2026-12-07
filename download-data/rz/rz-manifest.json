@@ -9,7 +9,7 @@
   "total_titles": 764,
   "movies": 147,
   "series": 617,
-  "total_links": 46616,
+  "total_links": 46635,
   "by_year": {
    "2024": 5,
    "2026": 94,
@@ -82,9 +82,9 @@
    "1935": 1
   },
   "by_quality": {
-   "480p": 15158,
-   "720p": 22364,
-   "1080p": 4255,
+   "480p": 15163,
+   "720p": 22371,
+   "1080p": 4262,
    "نامشخص": 2586,
    "576p": 181,
    "CAM 720p": 36,
@@ -181,7 +181,7 @@
    "imdb": "tt35410859",
    "year": 2026,
    "num": 12566,
-   "links": 9,
+   "links": 11,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
@@ -6605,8 +6605,8 @@
    "imdb": "tt50164002",
    "year": 2026,
    "num": 13511,
-   "links": 14,
-   "quality": "540p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
+   "links": 20,
+   "quality": "540p, 720p, WEB-DL 1080p, WEB-DL 480p, WEB-DL 720p, 1080p, 480p",
    "rezflix_id": 36139,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt50164002). Persian name جایگزین (feed)."
   },
@@ -6726,7 +6726,7 @@
    "imdb": "tt45368240",
    "year": 2026,
    "num": 13747,
-   "links": 10,
+   "links": 17,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36150,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt45368240). Persian name می‌توانید همه چیز را ببینید (feed, verified vs synopsis; 2nd نام پارسی line)."
@@ -7133,7 +7133,7 @@
    "imdb": "tt37267166",
    "year": 2026,
    "num": 14402,
-   "links": 9,
+   "links": 12,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36211,
    "identity_note": "Check-script resolved identity: TMDB 1480665 / tt37267166, years feed 2026 / TMDB 2026 / OMDb 2026; OMDb title 'The Hunchback, Soul of Paris', France, director Jean-Francois Richet; TMDB release 2026-11-27. Persian name گوژپشت نوتردام روح پاریس (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («554 + 935 مگابایت + 1.8 گیگابایت», quality line «480------720-----1080», in order): 1080p 1.8 GB, 480p 554 MB, 720p 935 MB. Encoder ZarFilm from filename."
@@ -7243,7 +7243,7 @@
    "imdb": "tt36590599",
    "year": 2025,
    "num": 14871,
-   "links": 5,
+   "links": 6,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 720p",
    "rezflix_id": 36251,
    "identity_note": "Check-script resolved: TMDB 1403519 / tt36590599, years feed 2025 / TMDB 2026 / OMDb 2025 (feed+OMDb agree on 2025); TMDB release 2026-09-25; origin US. Persian name دیده‌ بان (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («449 + 817 مگابایت + 1.64 گیگابایت», quality line «480-------720-----1080», in order): 1080p 1.64 GB, 480p 449 MB, 720p 817 MB. Encoder YTS from filename."
