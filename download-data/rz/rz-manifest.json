@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15425,
- "live_base_head": "5cc50c916bb60c3678d8e2ee4336a38c1269a418 (5h run 20261207T140458Z; H3 max verified from live files)",
- "generated": "2026-12-07 (RezFlix 5-hourly run 20261207T140458Z — merge of 4 new RZ movies #15422-15425 Bad Influence 1990, Saving Cherry 2026, Triumph of the Will 1935, Black Gold 2026 (9 links); 1 trailer key; no manifest drift)",
+ "end_num": 15426,
+ "live_base_head": "50555a64e0b59ade05f19877847b63b6541d9dee (5h run 20261207T155758Z; H3 max verified from live files)",
+ "generated": "2026-12-07 (RezFlix 5-hourly run 20261207T155758Z — merge of 1 new RZ series #15426 Live in This Moment 2026 (14 links) + Klara and the Sun encode completion into H3 #106 part 1 (+1 link 1080p YIFY); 0 trailer keys; no manifest drift)",
  "counts": {
-  "total_titles": 771,
+  "total_titles": 772,
   "movies": 154,
-  "series": 617,
-  "total_links": 46651,
+  "series": 618,
+  "total_links": 46665,
   "by_year": {
    "2024": 5,
-   "2026": 98,
+   "2026": 99,
    "2023": 8,
    "2025": 18,
    "2014": 3,
@@ -82,8 +82,8 @@
    "1935": 2
   },
   "by_quality": {
-   "480p": 15165,
-   "720p": 22378,
+   "480p": 15172,
+   "720p": 22385,
    "1080p": 4269,
    "نامشخص": 2586,
    "576p": 181,
@@ -8589,6 +8589,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36346,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1531050 / tt38589436, release 2026-11-13, IN origin, vote_count 0, popularity 2.32. 2 SoftSub mkv 720p 1.07 GB + 1080p 2.2 GB (sizes from the feed حجم line); 1 teaser -> trailer key movie:1531050. Persian name طلای سیاه (feed نام پارسی)."
+  },
+  {
+   "title": "Live in This Moment",
+   "tmdb": 304083,
+   "imdb": "tt38277657",
+   "year": 2026,
+   "num": 15426,
+   "links": 14,
+   "quality": "480p,720p",
+   "rezflix_id": 36320,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB tv 304083 / tt38277657, first aired 2026-12-03, CN origin, vote_count 1, popularity 10.41. 14 NoSub mkv links S01E01-E07 x 480p/720p (220/350 MB per episode, sizes from the feed حجم lines); 0 teasers. Persian name در لحظه زندگی کن (feed نام پارسی سریال). Section NoSub per the filename-primary rule (no subtitle marker in any filename); the 1Softsub URL folder + 'فصل اول 720 زیرنویس' season title are noted for the subtitle queue, not filename evidence."
   }
  ],
  "trailer_keys_added": [
