@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15429,
- "live_base_head": "dee0088011e7d7489577baa45f02d32c7a86e549 (5h run 20261207T165715Z; H3 max verified from live files)",
- "generated": "2026-12-07 (RezFlix 5-hourly run 20261207T165715Z — merge of 3 new RZ titles #15427-15429 El laberinto de las mariposas 2026 (series, 6 links), Secrets 2026 (2 links), Hope of Escape 2024 (2 links); 2 trailer keys; no manifest drift)",
+ "end_num": 15439,
+ "live_base_head": "ca7a564f23695e310792597a77c7ab949a0f3f91 (5h run 20261207T205656Z; H3 max verified from live files)",
+ "generated": "2026-12-08 (RezFlix 5-hourly run 20261207T205656Z — merge of 1 new RZ title #15439 Emily of New Moon 2007 (series, 52 links); 0 trailer keys; drift repairs: 1)",
  "counts": {
-  "total_titles": 775,
+  "total_titles": 776,
   "movies": 156,
-  "series": 619,
-  "total_links": 46675,
+  "series": 620,
+  "total_links": 46733,
   "by_year": {
    "2024": 6,
    "2026": 101,
@@ -51,7 +51,7 @@
    "1993": 7,
    "1994": 11,
    "2020": 12,
-   "2007": 52,
+   "2007": 53,
    "2017": 5,
    "1997": 7,
    "1996": 15,
@@ -82,8 +82,8 @@
    "1935": 2
   },
   "by_quality": {
-   "480p": 15174,
-   "720p": 22389,
+   "480p": 15200,
+   "720p": 22415,
    "1080p": 4273,
    "نامشخص": 2586,
    "576p": 181,
@@ -93,11 +93,11 @@
    "540p": 294,
    "544p": 140,
    "CAM 1080p": 118,
-   "WEB-DL 1080p": 104,
-   "WEB-DL 720p": 105,
+   "WEB-DL 1080p": 106,
+   "WEB-DL 720p": 107,
    "360p": 8,
    "240p": 104,
-   "WEB-DL 480p": 46,
+   "WEB-DL 480p": 48,
    "WEB-DL 720p 10bit x265": 20,
    "WEB-DL 1080p 10bit x265": 18,
    "HDCAM 1080p": 1,
@@ -6605,8 +6605,8 @@
    "imdb": "tt50164002",
    "year": 2026,
    "num": 13511,
-   "links": 20,
-   "quality": "540p, 720p, WEB-DL 1080p, WEB-DL 480p, WEB-DL 720p, 1080p, 480p",
+   "links": 26,
+   "quality": " 1080p, 480p, 720p, WEB-DL 1080p, WEB-DL 480p, WEB-DL 720p,540p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36139,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt50164002). Persian name جایگزین (feed)."
   },
@@ -8633,6 +8633,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36360,
    "identity_note": "Identity verified (check script): feed 2024 / TMDB 2024 / OMDb 2024 all agree. TMDB 1148765 / tt18335416, released 2024-02-29, US origin, vote_count 0, popularity 0.8023. 2 SoftSub YTS links 720p 839 MB / 1080p 1.5 GB + 1 teaser (trailer key movie:1148765). Persian name امید به فرار."
+  },
+  {
+   "title": "Emily of New Moon",
+   "tmdb": 22553,
+   "imdb": "tt4084590",
+   "year": 2007,
+   "num": 15439,
+   "links": 52,
+   "quality": "480p,720p",
+   "rezflix_id": 36332,
+   "identity_note": "Identity verified (check script): feed 2007 / TMDB 2007 / OMDb 2007 all agree. TMDB tv 22553 / tt4084590 = the 2007 Japanese anime (original_name 'Kaze no Shojo Emily'), 1 season / 26 episodes, JP origin, vote_count 8, popularity 5.4531, first aired 2007-04-07. 52 NoSub mkv links S01E01-E26 x 480p (100 MB/ep) / 720p (165 MB/ep); 0 teasers. Persian name امیلی از ماه نو. Quality from the source season titles (فصل اول 720/480 زیرنویس), corroborated by the URL path folder; filenames carry no quality marker. Section NoSub per the filename-primary rule — filenames carry no subtitle/dub marker (the season titles' 'زیرنویس' + description footer are generic app labels, flagged for the subtitle queue; s1.dlserver1010.info does not answer ffprobe from the VM)."
   }
  ],
  "trailer_keys_added": [
@@ -9351,6 +9362,19 @@
    "links_after": 3,
    "added_quality": {
     "480p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 13511,
+   "title": "The Substitute",
+   "imdb": "tt50164002",
+   "links_before": 20,
+   "links_after": 26,
+   "added_quality": {
+    "WEB-DL 1080p": 2,
+    "WEB-DL 480p": 2,
+    "WEB-DL 720p": 2
    },
    "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
   }
