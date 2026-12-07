@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15418,
- "live_base_head": "51e9ce99aa99aef1e7f8805883812b727e968ab3 (sources-check run 0126; H3 max verified from live files)",
- "generated": "2026-12-07 (sources-check run 0126 — merge of 1 new RZ movie #15418 Jeevan Bheema Yojana (3 links) + 1 trailer key; completions: Omega +3, Wimpy Kid +2, Fixers +9)",
+ "end_num": 15421,
+ "live_base_head": "f521a5f96b852c918d90483a7d0a8c3f8ee27b5e (5h run 20261207T125701Z; H3 max verified from live files)",
+ "generated": "2026-12-07 (RezFlix 5-hourly run 20261207T125701Z — merge of 3 new RZ movies #15419-15421 Disney in Concert at Neuschwanstein 2026, The Piper 2015, Cruel Love 2026 (7 links) + encode completion #4919 The Possession of Michael King 2014 (2 links, old part 3); 2 trailer keys; no manifest drift)",
  "counts": {
-  "total_titles": 764,
-  "movies": 147,
+  "total_titles": 767,
+  "movies": 150,
   "series": 617,
-  "total_links": 46635,
+  "total_links": 46642,
   "by_year": {
    "2024": 5,
-   "2026": 94,
+   "2026": 96,
    "2023": 8,
    "2025": 18,
    "2014": 3,
@@ -33,7 +33,7 @@
    "1977": 6,
    "1978": 4,
    "1979": 3,
-   "2015": 8,
+   "2015": 9,
    "1980": 2,
    "1981": 6,
    "1982": 7,
@@ -82,9 +82,9 @@
    "1935": 1
   },
   "by_quality": {
-   "480p": 15163,
-   "720p": 22371,
-   "1080p": 4262,
+   "480p": 15164,
+   "720p": 22374,
+   "1080p": 4265,
    "نامشخص": 2586,
    "576p": 181,
    "CAM 720p": 36,
@@ -8512,6 +8512,39 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36334,
    "identity_note": "DN title Jeevan Bheema Yojana; released as Jeevan Ya Bheema Con (TMDB 1389153 / tt19132352, 2026-09-04, IN, Hindi, Crime/Comedy, 119 min, vote 5.5/2 votes, pop 2.48). Wikipedia: renamed 3 days before release; dir Abhishek Dogra. Persian name جیوان یا بهیما کدوم (DN). 3 HardSub WEBDL mkv 480/720/1080 (sizes 712 MB / 1.36 GB / 2.25 GB from the DN حجم line); teaser -> trailer key movie:1389153."
+  },
+  {
+   "title": "Disney in Concert at Neuschwanstein",
+   "tmdb": 1837045,
+   "imdb": "tt52395279",
+   "year": 2026,
+   "num": 15419,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36347,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1837045 / tt52395279, release 2026-11-13, DE origin, vote_count 1, popularity 1.08. 2 SoftSub mp4 720p 903 MB + 1080p 1.8 GB (sizes from the feed حجم line); 0 teasers. Persian name کنسرت دیزنی در قلعه نویشوانشتاین (feed نام پارسی)."
+  },
+  {
+   "title": "The Piper",
+   "tmdb": 345888,
+   "imdb": "tt4718500",
+   "year": 2015,
+   "num": 15420,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36349,
+   "identity_note": "Identity verified (check script): feed 2015 / TMDB 2015 / OMDb 2015 all agree. TMDB 345888 / tt4718500, release 2015-07-09, KR origin, vote_count 81, popularity 1.64. 3 SoftSub mkv 480p 707 MB + 720p 1 GB + 1080p 1.2 GB (sizes from the feed حجم line); 1 teaser -> trailer key movie:345888. Persian name نی‌نواز (feed نام پارسی)."
+  },
+  {
+   "title": "Cruel Love",
+   "tmdb": 1744393,
+   "imdb": "tt28806833",
+   "year": 2026,
+   "num": 15421,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36350,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1744393 / tt28806833, release 2026-07-09, IT origin, vote_count 5, popularity 1.19. 2 SoftSub mp4 720p 926 MB + 1080p 1.7 GB (sizes from the feed حجم line); 0 teasers. Persian name عشق بی‌رحم (feed نام پارسی)."
   }
  ],
  "trailer_keys_added": [
@@ -8644,7 +8677,9 @@
   "movie:363354",
   "movie:1796104",
   "movie:1817736",
-  "movie:1389153"
+  "movie:1389153",
+  "movie:272692",
+  "movie:345888"
  ],
  "queued_titles": [
   {
