@@ -2486,13 +2486,13 @@
  "code": "MBM",
  "counts": {
   "by_resolution": {
-   "1080p": 482,
-   "480p": 412,
-   "720p": 580
+   "1080p": 541,
+   "480p": 465,
+   "720p": 639
   },
   "by_version": {
-   "Dubbed": 3,
-   "HardSub": 1471
+   "Dubbed": 81,
+   "HardSub": 1564
   },
   "by_year": {
    "1959": 1,
@@ -2515,14 +2515,14 @@
    "2025": 4,
    "2026": 22
   },
-  "have_new_links_added": 3909,
+  "have_new_links_added": 4080,
   "have_new_titles": 101,
   "have_old_play_rows_added": 1557,
   "have_old_titles": 42,
-  "new_links": 1410,
+  "new_links": 1581,
   "new_titles": 78,
   "total_bytes_new": 742660978325,
-  "total_links_added": 6876,
+  "total_links_added": 7047,
   "total_titles": 220
  },
  "generated": "2026-11-22",
@@ -6433,5 +6433,6 @@
   ],
   "live_base_head": "8a13ce1db7b41196f07ebdc42c649a33aaa4bf05",
   "note": "ZV chunk of the 2026-11-24 PM run."
- }
+ },
+ "sources_check_2026_12_07_0126": "Sword & Silence / King Mun-mu #11208 +3 F2M E08 HardSub links; Sheriff Country #11218 +168 F2M links (90 SoftSub + 78 Dubbed); both were duplicates staged in part 16 by the 00:26 update.py run and transplanted to their live mbm records."
 }
