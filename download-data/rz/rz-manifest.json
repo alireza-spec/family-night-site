@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15439,
- "live_base_head": "ca7a564f23695e310792597a77c7ab949a0f3f91 (5h run 20261207T205656Z; H3 max verified from live files)",
- "generated": "2026-12-08 (RezFlix 5-hourly run 20261207T205656Z — merge of 1 new RZ title #15439 Emily of New Moon 2007 (series, 52 links); 0 trailer keys; drift repairs: 1)",
+ "end_num": 15442,
+ "live_base_head": "70a4ca921f99fd5be9e2809dba7bb5c09ed00801 (5h run 20261207T105723Z; H3 max verified from live files)",
+ "generated": "2026-12-08 (RezFlix 5-hourly run 20261208T105723Z - merge of 1 new RZ movie #15442 How to Rob a Bank 2026 (3 links); 1 trailer key; drift repairs: 1)",
  "counts": {
-  "total_titles": 776,
-  "movies": 156,
+  "total_titles": 777,
+  "movies": 157,
   "series": 620,
-  "total_links": 46766,
+  "total_links": 46769,
   "by_year": {
    "2024": 6,
-   "2026": 101,
+   "2026": 102,
    "2023": 8,
    "2025": 18,
    "2014": 3,
@@ -82,30 +82,30 @@
    "1935": 2
   },
   "by_quality": {
-   "480p": 15200,
-   "720p": 22415,
-   "1080p": 4273,
-   "نامشخص": 2586,
-   "576p": 181,
-   "CAM 720p": 36,
-   "CAM ?": 4,
-   "720p x265": 1068,
+   "1080p": 4274,
+   "1080p x265": 1,
+   "240p": 104,
+   "360p": 8,
+   "480p": 15201,
    "540p": 294,
    "544p": 140,
+   "576p": 181,
+   "720p": 22416,
+   "720p x265": 1068,
    "CAM 1080p": 118,
-   "WEB-DL 1080p": 106,
-   "WEB-DL 720p": 107,
-   "360p": 8,
-   "240p": 104,
-   "WEB-DL 480p": 48,
-   "WEB-DL 720p 10bit x265": 20,
-   "WEB-DL 1080p 10bit x265": 18,
+   "CAM 720p": 36,
+   "CAM ?": 4,
+   "Cam 1080p": 1,
    "HDCAM 1080p": 1,
    "HDCAM 720p": 1,
-   "Cam 1080p": 1,
-   "1080p x265": 1,
+   "WEB-DL 1080p": 119,
+   "WEB-DL 1080p 10bit x265": 18,
    "WEB-DL 1080p x265": 2,
-   "WEB-DL 720p x265": 1
+   "WEB-DL 480p": 55,
+   "WEB-DL 720p": 120,
+   "WEB-DL 720p 10bit x265": 20,
+   "WEB-DL 720p x265": 1,
+   "نامشخص": 2586
   }
  },
  "films": [
@@ -8644,6 +8644,17 @@
    "quality": "480p,720p",
    "rezflix_id": 36332,
    "identity_note": "Identity verified (check script): feed 2007 / TMDB 2007 / OMDb 2007 all agree. TMDB tv 22553 / tt4084590 = the 2007 Japanese anime (original_name 'Kaze no Shojo Emily'), 1 season / 26 episodes, JP origin, vote_count 8, popularity 5.4531, first aired 2007-04-07. 52 NoSub mkv links S01E01-E26 x 480p (100 MB/ep) / 720p (165 MB/ep); 0 teasers. Persian name امیلی از ماه نو. Quality from the source season titles (فصل اول 720/480 زیرنویس), corroborated by the URL path folder; filenames carry no quality marker. Section NoSub per the filename-primary rule — filenames carry no subtitle/dub marker (the season titles' 'زیرنویس' + description footer are generic app labels, flagged for the subtitle queue; s1.dlserver1010.info does not answer ffprobe from the VM)."
+  },
+  {
+   "title": "How to Rob a Bank",
+   "tmdb": 1437511,
+   "imdb": "tt35866986",
+   "year": 2026,
+   "num": 15442,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36370,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1437511 / tt35866986, release 2026-11-10, US origin, vote_count 83, popularity 23.31. 3 SoftSub mkv 480p 646 MB + 720p 1 GB + 1080p 2.2 GB (sizes from the feed volume line); 1 teaser -> trailer key movie:1437511. Persian name چگونه از بانک سرقت کنید (feed Persian name)."
   }
  ],
  "trailer_keys_added": [
@@ -8781,7 +8792,8 @@
   "movie:345888",
   "movie:1531050",
   "movie:1616675",
-  "movie:1148765"
+  "movie:1148765",
+  "movie:1437511"
  ],
  "queued_titles": [
   {
@@ -9377,6 +9389,19 @@
     "WEB-DL 720p": 2
    },
    "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "WEB-DL 1080p": 13,
+    "WEB-DL 480p": 7,
+    "WEB-DL 720p": 13
+   },
+   "note": "by_quality distribution drifted vs live play rows (plain qualities overstated, WEB-DL qualities understated); recomputed from the live play rows"
   }
  ],
  "sources_check_2026_12_04_1526": {
