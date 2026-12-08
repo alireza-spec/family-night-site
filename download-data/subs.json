@@ -31,6 +31,44 @@
   "sub_url": "/download-data/subs/Call.My.Agent.The.Movie.2026.720p.WEB-DL.YIFY.Farsi.Sub.Film2Media.srt",
   "verified_at": "2026-12-06T01:48:28Z"
  },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Clayface.2026/LeakHSUB/Clayface.2026.720p.HC.HDRip.YIFY.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 122536,
+  "cues": 1372,
+  "display_name": "Clayface.2026.720p.HC.HDRip.YIFY.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "218944c1fe73bd0bac0803149e8fbde6",
+  "probe": {
+   "duration": 6507.541,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": null,
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Clayface.2026.720p.HC.HDRip.YIFY.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/Clayface.2026.720p.HC.HDRip.YIFY.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-08T13:55:22Z"
+ },
  "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/DreamQuil.2026/SUB/DreamQuil.2026.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv": {
   "aggregator_src": null,
   "bytes": 94399,
@@ -143,6 +181,94 @@
   "sub_url": "/download-data/subs/DreamQuil.2026.720p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.srt",
   "tier": 1,
   "verified_at": "2026-12-07T03:36:20Z"
+ },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/The.Social.Reckoning.2026/DUB/The.Social.Reckoning.2026.480p.WEB-DL.Farsi.Dubbed.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 1922,
+  "cues": 20,
+  "display_name": "The.Social.Reckoning.2026.480p.WEB-DL.Farsi.Dubbed.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "f23eb4cea547571ada30a4160104c361",
+  "probe": {
+   "duration": 6756.379,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "per",
+     "type": "audio"
+    },
+    {
+     "codec": "aac",
+     "index": 2,
+     "lang": null,
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 3,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "The.Social.Reckoning.2026.480p.WEB-DL.Farsi.Dubbed.Film2Media.srt",
+  "sub_url": "/download-data/subs/The.Social.Reckoning.2026.480p.WEB-DL.Farsi.Dubbed.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-08T13:55:23Z"
+ },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/The.Social.Reckoning.2026/DUB/The.Social.Reckoning.2026.720p.10bit.WEB-DL.x265.Farsi.Dubbed.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 1922,
+  "cues": 20,
+  "display_name": "The.Social.Reckoning.2026.720p.10bit.WEB-DL.x265.Farsi.Dubbed.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "f23eb4cea547571ada30a4160104c361",
+  "probe": {
+   "duration": 6756.392,
+   "streams": [
+    {
+     "codec": "hevc",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "per",
+     "type": "audio"
+    },
+    {
+     "codec": "aac",
+     "index": 2,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 3,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "The.Social.Reckoning.2026.720p.10bit.WEB-DL.x265.Farsi.Dubbed.Film2Media.srt",
+  "sub_url": "/download-data/subs/The.Social.Reckoning.2026.720p.10bit.WEB-DL.x265.Farsi.Dubbed.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-08T13:55:23Z"
  },
  "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Final.Table/Final.Table.S01E12.480p.WEB-DL.Farsi.Sub.Film2Media.mkv": {
   "bytes": 66672,
@@ -725,6 +851,44 @@
   "srt": "Percy.Jackson.and.the.Olympians.S03E04.480p.WEB-DL.Farsi.Dubbed.Film2Media.srt",
   "sub_url": "/download-data/subs/Percy.Jackson.and.the.Olympians.S03E04.480p.WEB-DL.Farsi.Dubbed.Film2Media.srt",
   "verified_at": "2026-11-30T01:29:05Z"
+ },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/The.Melody.of.Love/The.Melody.of.Love.S01E02.1080p.WEB-DL.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 61520,
+  "cues": 758,
+  "display_name": "The.Melody.of.Love.S01E02.1080p.WEB-DL.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "8eb51e660a8b08c5362148aafe49d47c",
+  "probe": {
+   "duration": 2724.288,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": null,
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "The.Melody.of.Love.S01E02.1080p.WEB-DL.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/The.Melody.of.Love.S01E02.1080p.WEB-DL.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-08T13:55:23Z"
  },
  "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/The.Melody.of.Love/The.Melody.of.Love.S01E03.480p.WEB-DL.Farsi.Sub.Film2Media.mkv": {
   "bytes": 52534,

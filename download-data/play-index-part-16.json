@@ -140622,7 +140622,7 @@
     "episode": 2,
     "group": "SoftSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "softsub",
     "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/The.Melody.of.Love/The.Melody.of.Love.S01E02.1080p.WEB-DL.Farsi.Sub.Film2Media.mkv?v=814496118895",
     "playit_url": null,
     "quality": "WEB-DL 1080p",
@@ -140630,7 +140630,8 @@
     "season": 1,
     "size_bytes": null,
     "size_text": "",
-    "sub_status": "queued"
+    "sub_status": "wired",
+    "sub_url": "/download-data/subs/The.Melody.of.Love.S01E02.1080p.WEB-DL.Farsi.Sub.Film2Media.srt"
    },
    {
     "encoder": "Film2Media",
@@ -143849,7 +143850,8 @@
     "season": null,
     "size_bytes": null,
     "size_text": "",
-    "sub_status": "queued"
+    "sub_status": "wired",
+    "sub_url": "/download-data/subs/The.Social.Reckoning.2026.720p.10bit.WEB-DL.x265.Farsi.Dubbed.Film2Media.srt"
    },
    {
     "encoder": "Film2Media",
@@ -143864,7 +143866,8 @@
     "season": null,
     "size_bytes": null,
     "size_text": "",
-    "sub_status": "queued"
+    "sub_status": "wired",
+    "sub_url": "/download-data/subs/The.Social.Reckoning.2026.480p.WEB-DL.Farsi.Dubbed.Film2Media.srt"
    }
   ],
   "title": "The Social Reckoning",
@@ -150192,7 +150195,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -150206,7 +150210,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -150220,7 +150225,8 @@
     "quality_label": "1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
