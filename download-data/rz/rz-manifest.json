@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15442,
- "live_base_head": "6dbec018813ab568dd84dde4234079d9fba63577 (sources-check 1426 run; H3 max verified from live files)",
- "generated": "2026-12-08 (RezFlix 5-hourly run 20261208T105723Z - merge of 1 new RZ movie #15442 How to Rob a Bank 2026 (3 links); 1 trailer key; drift repairs: 1); sources-check 1426: +5 F2M Hardsub links to #15442 How to Rob a Bank (3->8 links)",
+ "end_num": 15444,
+ "live_base_head": "656a155748420bc252a60dcc91c425466a23709b (5h run 20261208T120927Z; H3 max verified from live files)",
+ "generated": "2026-12-08 (RezFlix 5-hourly run 20261208T120927Z - merge of 2 new RZ movies #15443 Clowntergeist 2017 (3 links) + #15444 Autumn Fairy Tale 2019 (3 links); 1 trailer key; no manifest drift)",
  "counts": {
-  "total_titles": 777,
-  "movies": 157,
+  "total_titles": 779,
+  "movies": 159,
   "series": 620,
-  "total_links": 46774,
+  "total_links": 46780,
   "by_year": {
    "2024": 6,
    "2026": 102,
@@ -52,13 +52,13 @@
    "1994": 11,
    "2020": 12,
    "2007": 53,
-   "2017": 5,
+   "2017": 6,
    "1997": 7,
    "1996": 15,
    "1995": 10,
    "1999": 12,
    "2000": 13,
-   "2019": 8,
+   "2019": 9,
    "2018": 4,
    "2021": 8,
    "2011": 1,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4274,
+   "1080p": 4276,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15201,
+   "480p": 15203,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22416,
+   "720p": 22418,
    "720p x265": 1068,
    "CAM 1080p": 118,
    "CAM 720p": 36,
@@ -8655,6 +8655,28 @@
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 1080p 10bit x265,WEB-DL 480p,WEB-DL 720p,WEB-DL 720p 10bit x265",
    "rezflix_id": 36370,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1437511 / tt35866986, release 2026-11-10, US origin, vote_count 83, popularity 23.31. 3 SoftSub mkv 480p 646 MB + 720p 1 GB + 1080p 2.2 GB (sizes from the feed volume line); 1 teaser -> trailer key movie:1437511. Persian name چگونه از بانک سرقت کنید (feed Persian name)."
+  },
+  {
+   "title": "Clowntergeist",
+   "tmdb": 436775,
+   "imdb": "tt3808102",
+   "year": 2017,
+   "num": 15443,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36363,
+   "identity_note": "Identity verified (check script): feed 2017 / TMDB 2017 / OMDb 2017 all agree. TMDB 436775 / tt3808102, release 2017-09-12, US origin, vote_count 50, popularity 0.85. 3 SoftSub mkv 480p 361 MB + 720p 989 MB + 1080p 1.5 GB (sizes from the feed volume line); no teaser. Persian name صدای دلقک (feed Persian name)."
+  },
+  {
+   "title": "Autumn Fairy Tale",
+   "tmdb": 578789,
+   "imdb": "tt9626928",
+   "year": 2019,
+   "num": 15444,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36369,
+   "identity_note": "Identity verified (check script): feed 2019 / TMDB 2019 / OMDb 2019 all agree. TMDB 578789 / tt9626928, release 2019-02-14, CN origin, vote_count 2, popularity 1.42. 3 SoftSub mkv 480p 616 MB + 720p 1.1 GB + 1080p 1.6 GB (sizes from the feed volume line); 1 teaser -> trailer key movie:578789. Persian name افسانه پاییزی (feed Persian name)."
   }
  ],
  "trailer_keys_added": [
@@ -8793,7 +8815,8 @@
   "movie:1531050",
   "movie:1616675",
   "movie:1148765",
-  "movie:1437511"
+  "movie:1437511",
+  "movie:578789"
  ],
  "queued_titles": [
   {
