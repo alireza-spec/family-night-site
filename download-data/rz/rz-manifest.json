@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15452,
- "live_base_head": "3ffafcd2800ad62e8ebf2825242d5e8a9efd1ac8 (5h run 20261208T181058Z; H3 max verified from live files)",
- "generated": "2026-12-08 (RezFlix 5-hourly run 20261208T181058Z - merge of 4 new RZ series #15449-#15452 Cunk on Cinema 2026 (9 links), Unnatural 2018 (20), Red Light Elegy 2026 (18), Alderamin on the Sky 2016 (39); 0 trailer keys; no manifest drift)",
+ "end_num": 15453,
+ "live_base_head": "c15860830fd44641c00612c2e4459545fd5966fc (5h run 20261208T201113Z; H3 max verified from live files)",
+ "generated": "2026-12-08 (RezFlix 5-hourly run 20261208T201113Z - merge of 1 new RZ series #15453 Hanamaru Kindergarten 2010 (36 links); 0 trailer keys; no manifest drift)",
  "counts": {
-  "total_titles": 787,
+  "total_titles": 788,
   "movies": 163,
-  "series": 624,
-  "total_links": 46876,
+  "series": 625,
+  "total_links": 46912,
   "by_year": {
    "2024": 6,
    "2026": 108,
@@ -71,7 +71,7 @@
    "2006": 55,
    "2013": 4,
    "2009": 58,
-   "2010": 1,
+   "2010": 2,
    "1957": 1,
    "2022": 10,
    "2016": 2,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4295,
+   "1080p": 4307,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15239,
+   "480p": 15251,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22456,
+   "720p": 22468,
    "720p x265": 1068,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -8766,6 +8766,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36356,
    "identity_note": "Identity verified (check script): feed 2016 / TMDB 2016-07-08 / OMDb 2016 all agree. TMDB 65954 / tt5905350, first_air 2016-07-08, JP origin, vote_count 55, popularity 6.8844. 39 NoSub mkv (13 eps x 480/720/1080, BluRay SigmaFa). No Persian name in the feed description."
+  },
+  {
+   "title": "Hanamaru Kindergarten",
+   "tmdb": 42408,
+   "imdb": "tt1590931",
+   "year": 2010,
+   "num": 15453,
+   "links": 36,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36341,
+   "identity_note": "Identity verified (check script): feed 2010 / TMDB 2010-01-11 / OMDb 2010 all agree. TMDB 42408 / tt1590931, first_air 2010-01-11, JP origin, vote_count 7, popularity 12.3774. 36 NoSub mkv (12 eps x 480/720/1080, SigmaFa; quality from the URL path segment, filenames carry no quality token; episodes from the 'قسمت N' labels as S01). No Persian name in the feed description."
   }
  ],
  "trailer_keys_added": [
