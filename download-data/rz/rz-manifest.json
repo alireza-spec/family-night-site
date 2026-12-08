@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15447,
- "live_base_head": "aba4958e254bb81773b02c8e2adf6bad760c65b2 (5h run 20261208T141012Z; H3 max verified from live files)",
- "generated": "2026-12-08 (RezFlix 5-hourly run 20261208T141012Z - merge of 3 new RZ movies #15445 Violent Night 2 2026 CAM (3 links) + #15446 The Ghost and the Gun 2026 (2 links) + #15447 Unholy Night 2026 (2 links); 3 trailer keys; no manifest drift)",
+ "end_num": 15448,
+ "live_base_head": "73d3ba3b79d3f1ee9af1c232597edcb18e56c302 (5h run 20261208T164617Z; H3 max verified from live files)",
+ "generated": "2026-12-08 (RezFlix 5-hourly run 20261208T164617Z - merge of 1 new RZ movie #15448 Drummer Boy 2026 (3 links); 1 trailer key; no manifest drift)",
  "counts": {
-  "total_titles": 782,
-  "movies": 162,
+  "total_titles": 783,
+  "movies": 163,
   "series": 620,
-  "total_links": 46787,
+  "total_links": 46790,
   "by_year": {
    "2024": 6,
-   "2026": 105,
+   "2026": 106,
    "2023": 8,
    "2025": 18,
    "2014": 3,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4278,
+   "1080p": 4279,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15203,
+   "480p": 15204,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22420,
+   "720p": 22421,
    "720p x265": 1068,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -8711,6 +8711,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36373,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1629109 / tt39386269, release 2026-12-03, CA origin, vote_count 7, popularity 8.90. 2 SoftSub mkv 720p 853 MB + 1080p 1.7 GB (YTS) (sizes from the feed volume line); 1 teaser -> trailer key movie:1629109. Persian name شب نامقدس (feed Persian name)."
+  },
+  {
+   "title": "Drummer Boy",
+   "tmdb": 1697911,
+   "imdb": "tt10098420",
+   "year": 2026,
+   "num": 15448,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36374,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1697911 / tt10098420, release 2026-11-05, US origin, vote_count 15, popularity 12.1699. 3 SoftSub mkv 480p 541 MB + 720p 1.4 GB + 1080p 2.4 GB (Film2Media) (sizes from the feed volume line); 1 teaser -> trailer key movie:1697911. Persian name پسرک طبل‌زن (feed Persian name)."
   }
  ],
  "trailer_keys_added": [
@@ -8853,7 +8864,8 @@
   "movie:578789",
   "movie:1478484",
   "movie:1629109",
-  "movie:1078446"
+  "movie:1078446",
+  "movie:1697911"
  ],
  "queued_titles": [
   {
