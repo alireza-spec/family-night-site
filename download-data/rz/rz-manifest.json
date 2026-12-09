@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15479,
- "live_base_head": "3f6021d5a3d434417ed188d8254a9b7bf67bf3a3 (5h run 20261209T165740Z; H3 max verified from live files)",
- "generated": "2026-12-09 (RezFlix 5-hourly run 20261209T165740Z - merge of 1 new RZ series (#15479, 8 links, E03 same-encode dup dropped) ; 1 trailer key (asserted in the trailer-delta block below); no manifest drift)",
+ "end_num": 15481,
+ "live_base_head": "145b4aca6533e2d91cf612d48cb1e55f97a6afa2 (5h run 20261209T185039Z; H3 max verified from live files)",
+ "generated": "2026-12-09 (RezFlix 5-hourly run 20261209T185039Z - merge of 2 new RZ titles (#15480 Yu-Gi-Oh! Vrains, 360 links; #15481 Grandmasters, 3 links) + 1 old-part encode completion (Clear and Present Danger #2597, +4 links) ; 2 trailer keys (asserted in the trailer-delta block below); no manifest drift)",
  "counts": {
-  "total_titles": 796,
-  "movies": 170,
-  "series": 626,
-  "total_links": 46935,
+  "total_titles": 798,
+  "movies": 171,
+  "series": 627,
+  "total_links": 47298,
   "by_year": {
    "2024": 7,
-   "2026": 113,
+   "2026": 114,
    "2023": 9,
    "2025": 19,
    "2014": 3,
@@ -52,7 +52,7 @@
    "1994": 11,
    "2020": 12,
    "2007": 53,
-   "2017": 6,
+   "2017": 7,
    "1997": 7,
    "1996": 15,
    "1995": 10,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4317,
+   "1080p": 4438,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15255,
+   "480p": 15376,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22477,
+   "720p": 22598,
    "720p x265": 1068,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -8865,6 +8865,28 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36391,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-09 / OMDb 2026– dir N/A all agree. TMDB 338215 / tt38681839, first_air 2026-12-09, PL origin, vote_count 0, popularity 2.2501. 8 SoftSub mkv (E01-E03, 480/720/1080, Film2Media) + 1 teaser. Persian name in the feed description: 'شورش'. E03 same-encode duplicate DROPPED (fasl1720 URL, filename 480p, label said 720)."
+  },
+  {
+   "title": "Yu-Gi-Oh! Vrains",
+   "tmdb": 71360,
+   "imdb": "tt5628740",
+   "year": 2017,
+   "num": 15480,
+   "links": 360,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36357,
+   "identity_note": "Identity verified (check script): feed 2017 / TMDB 2017-05-10 / OMDb 2017–2019 dir N/A all agree. TMDB 71360 / tt5628740, 2017-05-10, JP origin, vote_count 27, popularity 36.2387. Persian name in the feed description: 'یو-گی-او ورنز'. 360 NoSub mkv (S01 E001-E120, 480/720/1080, SigmaFa filenames under a 1SoftSub folder — muxed Persian subtitle tracks possible; NOT reclassified by hand; the report-only subtitle check reports)."
+  },
+  {
+   "title": "Grandmasters",
+   "tmdb": 1768029,
+   "imdb": "tt41974622",
+   "year": 2026,
+   "num": 15481,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36390,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-10-11 / OMDb 2026 dir N/A all agree. TMDB 1768029 / tt41974622, 2026-10-11, US origin, vote_count 0, popularity 2.7938. Persian name in the feed description: 'استادان بزرگ'. 3 SoftSub mkv (480/720/1080, ZarFilm) + 1 teaser. Sizes from the feed حجم line in quality order (863 MB / 1.52 GB / 3.14 GB)."
   }
  ],
  "trailer_keys_added": [
@@ -9017,7 +9039,9 @@
   "movie:1733409",
   "movie:1578488",
   "movie:1351033",
-  "tv:338215"
+  "tv:338215",
+  "movie:9331",
+  "movie:1768029"
  ],
  "queued_titles": [
   {
