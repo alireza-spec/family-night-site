@@ -340,6 +340,94 @@
   "tier": 1,
   "verified_at": "2026-12-07T02:09:56Z"
  },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Gordon/Gordon.S01E01.480p.WEB-DL.Farsi.Dubbed.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 569,
+  "cues": 2,
+  "display_name": "Gordon.S01E01.480p.WEB-DL.Farsi.Dubbed.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "aef6bbfbd6bf30726737eccfb4b024dd",
+  "probe": {
+   "duration": 3182.123,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "per",
+     "type": "audio"
+    },
+    {
+     "codec": "aac",
+     "index": 2,
+     "lang": "spa",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 3,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Gordon.S01E01.480p.WEB-DL.Farsi.Dubbed.Film2Media.srt",
+  "sub_url": "/download-data/subs/Gordon.S01E01.480p.WEB-DL.Farsi.Dubbed.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-09T14:07:09Z"
+ },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Gordon/Gordon.S01E02.480p.WEB-DL.Farsi.Dubbed.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 569,
+  "cues": 2,
+  "display_name": "Gordon.S01E02.480p.WEB-DL.Farsi.Dubbed.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "9d2ad5ded1789856d2cfe0a26a33d509",
+  "probe": {
+   "duration": 2712.49,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "per",
+     "type": "audio"
+    },
+    {
+     "codec": "aac",
+     "index": 2,
+     "lang": "spa",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 3,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Gordon.S01E02.480p.WEB-DL.Farsi.Dubbed.Film2Media.srt",
+  "sub_url": "/download-data/subs/Gordon.S01E02.480p.WEB-DL.Farsi.Dubbed.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-09T14:07:09Z"
+ },
  "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E01.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv": {
   "aggregator_src": null,
   "bytes": 43617,
@@ -378,6 +466,44 @@
   "tier": 1,
   "verified_at": "2026-12-09T01:56:07Z"
  },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E01.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 43617,
+  "cues": 443,
+  "display_name": "Helluva.Boss.S03E01.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "360c48547aa203b2dec56551a1b7cbc5",
+  "probe": {
+   "duration": 1481.173,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Helluva.Boss.S03E01.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/Helluva.Boss.S03E01.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-09T14:07:09Z"
+ },
  "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E01.720p.WEB-DL.Farsi.Sub.Film2Media.mkv": {
   "aggregator_src": null,
   "bytes": 43617,
@@ -415,6 +541,44 @@
   "sub_url": "/download-data/subs/Helluva.Boss.S03E01.720p.WEB-DL.Farsi.Sub.Film2Media.srt",
   "tier": 1,
   "verified_at": "2026-12-09T01:56:07Z"
+ },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E02.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 54486,
+  "cues": 585,
+  "display_name": "Helluva.Boss.S03E02.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "223f099a4920ee24bae4b286b856923a",
+  "probe": {
+   "duration": 1967.229,
+   "streams": [
+    {
+     "codec": "hevc",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Helluva.Boss.S03E02.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/Helluva.Boss.S03E02.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-09T14:07:09Z"
  },
  "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E02.480p.WEB-DL.Farsi.Sub.Film2Media.mkv": {
   "bytes": 54486,
@@ -682,6 +846,44 @@
   "tier": 1,
   "verified_at": "2026-12-09T01:56:07Z"
  },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E04.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 48375,
+  "cues": 469,
+  "display_name": "Helluva.Boss.S03E04.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "32379edf6ef020aa937531370f1f2268",
+  "probe": {
+   "duration": 1567.082,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Helluva.Boss.S03E04.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/Helluva.Boss.S03E04.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-09T14:07:09Z"
+ },
  "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E04.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media.mkv": {
   "aggregator_src": null,
   "bytes": 48375,
@@ -719,6 +921,82 @@
   "sub_url": "/download-data/subs/Helluva.Boss.S03E04.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media.srt",
   "tier": 1,
   "verified_at": "2026-12-09T01:56:07Z"
+ },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E04.720p.WEB-DL.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 48375,
+  "cues": 469,
+  "display_name": "Helluva.Boss.S03E04.720p.WEB-DL.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "32379edf6ef020aa937531370f1f2268",
+  "probe": {
+   "duration": 1567.082,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Helluva.Boss.S03E04.720p.WEB-DL.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/Helluva.Boss.S03E04.720p.WEB-DL.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-09T14:07:09Z"
+ },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E05.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 49165,
+  "cues": 559,
+  "display_name": "Helluva.Boss.S03E05.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "2aef973ad068c63c596bbe479deeff08",
+  "probe": {
+   "duration": 1757.523,
+   "streams": [
+    {
+     "codec": "hevc",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Helluva.Boss.S03E05.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/Helluva.Boss.S03E05.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-09T14:07:09Z"
  },
  "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E05.480p.WEB-DL.Farsi.Sub.Film2Media.mkv": {
   "aggregator_src": null,
@@ -872,6 +1150,44 @@
   "tier": 1,
   "verified_at": "2026-12-09T01:56:07Z"
  },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E06.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 49219,
+  "cues": 513,
+  "display_name": "Helluva.Boss.S03E06.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "50a0d1ee91bffda51bc744d5f93b1f36",
+  "probe": {
+   "duration": 1664.106,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Helluva.Boss.S03E06.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/Helluva.Boss.S03E06.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-09T14:07:09Z"
+ },
  "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E06.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media.mkv": {
   "aggregator_src": null,
   "bytes": 49219,
@@ -909,6 +1225,120 @@
   "sub_url": "/download-data/subs/Helluva.Boss.S03E06.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media.srt",
   "tier": 1,
   "verified_at": "2026-12-09T01:56:07Z"
+ },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E06.720p.WEB-DL.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 49219,
+  "cues": 513,
+  "display_name": "Helluva.Boss.S03E06.720p.WEB-DL.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "50a0d1ee91bffda51bc744d5f93b1f36",
+  "probe": {
+   "duration": 1664.106,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Helluva.Boss.S03E06.720p.WEB-DL.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/Helluva.Boss.S03E06.720p.WEB-DL.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-09T14:07:09Z"
+ },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E07.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 40950,
+  "cues": 413,
+  "display_name": "Helluva.Boss.S03E07.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "833c41257fcd5f8947d6c731ec1f8daa",
+  "probe": {
+   "duration": 1620.989,
+   "streams": [
+    {
+     "codec": "hevc",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Helluva.Boss.S03E07.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/Helluva.Boss.S03E07.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-09T14:07:09Z"
+ },
+ "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E07.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 40950,
+  "cues": 413,
+  "display_name": "Helluva.Boss.S03E07.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "833c41257fcd5f8947d6c731ec1f8daa",
+  "probe": {
+   "duration": 1620.949,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Helluva.Boss.S03E07.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/Helluva.Boss.S03E07.1080p.WEB-DL.6CH.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-09T14:07:09Z"
  },
  "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Helluva.Boss/S03/Helluva.Boss.S03E07.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media.mkv": {
   "bytes": 40950,

@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15477,
- "live_base_head": "95faf51f67475c9ba8fd955d1c30eee9f2f8bad8 (5h run 20261209T095722Z; H3 max verified from live files)",
- "generated": "2026-12-09 (RezFlix 5-hourly run 20261209T095722Z - merge of 7 new RZ movies (#15471-15477, 15 links) + Semolina Pilchard encode completion into part-16 #15409 (+2 SoftSub links, not an RZ title); 8 trailer keys (asserted in the trailer-delta block below); no manifest drift)",
+ "end_num": 15479,
+ "live_base_head": "3f6021d5a3d434417ed188d8254a9b7bf67bf3a3 (5h run 20261209T165740Z; H3 max verified from live files)",
+ "generated": "2026-12-09 (RezFlix 5-hourly run 20261209T165740Z - merge of 1 new RZ series (#15479, 8 links, E03 same-encode dup dropped) ; 1 trailer key (asserted in the trailer-delta block below); no manifest drift)",
  "counts": {
-  "total_titles": 795,
+  "total_titles": 796,
   "movies": 170,
-  "series": 625,
-  "total_links": 46927,
+  "series": 626,
+  "total_links": 46935,
   "by_year": {
    "2024": 7,
-   "2026": 112,
+   "2026": 113,
    "2023": 9,
    "2025": 19,
    "2014": 3,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4314,
+   "1080p": 4317,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15252,
+   "480p": 15255,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22475,
+   "720p": 22477,
    "720p x265": 1068,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -8854,6 +8854,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36383,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-11-06 / OMDb 2026 dir Jack Spring all agree. TMDB 1578488 / tt19499670, release 2026-11-06, GB origin, vote_count 3, popularity 6.1143. 2 SoftSub mkv (720/1080, YTS). Persian name in the feed description: 'کریسمس مبارک اوبری فلین'."
+  },
+  {
+   "title": "Bunt",
+   "tmdb": 338215,
+   "imdb": "tt38681839",
+   "year": 2026,
+   "num": 15479,
+   "links": 8,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36391,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-09 / OMDb 2026– dir N/A all agree. TMDB 338215 / tt38681839, first_air 2026-12-09, PL origin, vote_count 0, popularity 2.2501. 8 SoftSub mkv (E01-E03, 480/720/1080, Film2Media) + 1 teaser. Persian name in the feed description: 'شورش'. E03 same-encode duplicate DROPPED (fasl1720 URL, filename 480p, label said 720)."
   }
  ],
  "trailer_keys_added": [
@@ -9005,7 +9016,8 @@
   "movie:1138230",
   "movie:1733409",
   "movie:1578488",
-  "movie:1351033"
+  "movie:1351033",
+  "tv:338215"
  ],
  "queued_titles": [
   {
