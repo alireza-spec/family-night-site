@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15481,
- "live_base_head": "145b4aca6533e2d91cf612d48cb1e55f97a6afa2 (5h run 20261209T185039Z; H3 max verified from live files)",
- "generated": "2026-12-09 (RezFlix 5-hourly run 20261209T185039Z - merge of 2 new RZ titles (#15480 Yu-Gi-Oh! Vrains, 360 links; #15481 Grandmasters, 3 links) + 1 old-part encode completion (Clear and Present Danger #2597, +4 links) ; 2 trailer keys (asserted in the trailer-delta block below); no manifest drift)",
+ "end_num": 15482,
+ "live_base_head": "fe9b9f36da9e4c1c878e1d3f8e1d8cb89d2a8eb5 (5h run 20261209T205150Z; H3 max verified from live files)",
+ "generated": "2026-12-09 (RezFlix 5-hourly run 20261209T205150Z - merge of 1 new RZ title (#15482 Ze Tian Ji, 78 links); no completion, no trailer keys; no manifest drift)",
  "counts": {
-  "total_titles": 798,
+  "total_titles": 799,
   "movies": 171,
-  "series": 627,
-  "total_links": 47298,
+  "series": 628,
+  "total_links": 47376,
   "by_year": {
    "2024": 7,
-   "2026": 114,
+   "2026": 115,
    "2023": 9,
    "2025": 19,
    "2014": 3,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4438,
+   "1080p": 4464,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15376,
+   "480p": 15402,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22598,
+   "720p": 22624,
    "720p x265": 1068,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -8887,6 +8887,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36390,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-10-11 / OMDb 2026 dir N/A all agree. TMDB 1768029 / tt41974622, 2026-10-11, US origin, vote_count 0, popularity 2.7938. Persian name in the feed description: 'استادان بزرگ'. 3 SoftSub mkv (480/720/1080, ZarFilm) + 1 teaser. Sizes from the feed حجم line in quality order (863 MB / 1.52 GB / 3.14 GB)."
+  },
+  {
+   "title": "Ze Tian Ji",
+   "tmdb": 282158,
+   "imdb": "tt43694788",
+   "year": 2026,
+   "num": 15482,
+   "links": 78,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36361,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-01-31 / OMDb 2026 dir N/A all agree. TMDB 282158 / tt43694788, 2026-01-31, CN origin, vote_count 3, popularity 7.2115. Persian name in the feed description: 'راه و رسم انتخاب'. 78 NoSub mkv (S01 E01-E26, 480/720/1080, SigmaFa filenames under a 1SoftSub folder — muxed Persian subtitle tracks possible; NOT reclassified by hand; the report-only subtitle check reports). Sizes from the feed حجم line (480: 250 MB / 720: 450 MB / 1080: 900 MB) are ambiguous across 26 episodes — size_bytes null, never guessed per-file. Feed description's 'نام اصلی سریال' line reads 'Chewing Gum' (a feed data quirk); TMDB original_name 择天记 + OMDb title 'Ze Tian Ji' + matching plot confirm the work."
   }
  ],
  "trailer_keys_added": [
