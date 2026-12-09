@@ -199714,5 +199714,50 @@
    "url": null
   },
   "year": 2026
+ },
+ "tt36415529": {
+  "imdb": "tt36415529",
+  "num": 15478,
+  "part": 16,
+  "play": [
+   {
+    "encoder": "Simba",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Behemoth.2026.720p.Hdcam.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "HDCAM 720p",
+    "quality_label": "HDCAM 720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "1.57 GB"
+   },
+   {
+    "encoder": "Simba",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Behemoth.2026.480p.Hdcam.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "HDCAM 480p",
+    "quality_label": "HDCAM 480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "913 MB"
+   }
+  ],
+  "title": "Behemoth!",
+  "tmdb_key": "movie:1452168",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
  }
 }
