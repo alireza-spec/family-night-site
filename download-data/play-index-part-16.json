@@ -148021,7 +148021,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": 1073741824,
-    "size_text": "1.0 GB"
+    "size_text": "1.0 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "RezFlix",
@@ -148035,7 +148036,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": 621805568,
-    "size_text": "593 MB"
+    "size_text": "593 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "RezFlix",
@@ -148049,7 +148051,8 @@
     "quality_label": "480p",
     "season": null,
     "size_bytes": 349175808,
-    "size_text": "333 MB"
+    "size_text": "333 MB",
+    "sub_status": "unverified"
    }
   ],
   "title": "A Proud Family Wizmas",
@@ -150282,7 +150285,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -150296,7 +150300,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -150310,7 +150315,8 @@
     "quality_label": "1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -150324,7 +150330,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -150338,7 +150345,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -150352,7 +150360,8 @@
     "quality_label": "1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -150366,7 +150375,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -150380,7 +150390,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -150394,7 +150405,8 @@
     "quality_label": "1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -150408,7 +150420,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -150422,7 +150435,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "GuAn",
@@ -178847,6 +178861,34 @@
     "size_bytes": 1185762346,
     "size_text": "1.2 GB",
     "join_tier": 1
+   },
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Semolina.Pilchard.2026.1080p.BluRay.x264.AAC5.1-YTS.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "2.27 GB"
+   },
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Semolina.Pilchard.2026.720p.BluRay.x264.AAC-YTS.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "1.1 GB"
    }
   ],
   "video_mp4": {
