@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15486,
- "live_base_head": "713f1ce813cf6764a8a48a00bc79eaa758188ae9 (5h run 20261210T085725Z; H3 max verified from live files)",
- "generated": "2026-12-10 (RezFlix 5-hourly run 20261210T085725Z - merge of 4 new RZ movies (#15483-15486, 9 links); no completion; 3 trailer keys (asserted in the trailer-delta block below); drift repairs: 3)",
+ "end_num": 15487,
+ "live_base_head": "009a152b57f687c884b905fae60914c01110457d (5h run 20261210T102610Z; H3 max verified from live files)",
+ "generated": "2026-12-10 (RezFlix 5-hourly run 20261210T102610Z - merge of 1 new RZ series (#15487, 66 links); no completion; 0 trailer keys; no manifest drift)",
  "counts": {
-  "total_titles": 803,
+  "total_titles": 804,
   "movies": 175,
-  "series": 628,
-  "total_links": 47407,
+  "series": 629,
+  "total_links": 47473,
   "by_year": {
    "2024": 7,
    "2026": 115,
@@ -69,7 +69,7 @@
    "2004": 25,
    "2005": 40,
    "2006": 55,
-   "2013": 4,
+   "2013": 5,
    "2009": 58,
    "2010": 2,
    "1957": 1,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4475,
+   "1080p": 4497,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15411,
+   "480p": 15433,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22635,
+   "720p": 22657,
    "720p x265": 1068,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -8942,6 +8942,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36399,
    "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025-08-28 / OMDb 2025 dir Sebastián Lelio all agree. TMDB 1229563 / tt32082522, release 2025-08-28, CL origin, vote_count 11, popularity 1.6567. 2 SoftSub mkv (720/1080, YTS). Persian name in the feed description: 'موج'."
+  },
+  {
+   "title": "Silver Spoon",
+   "tmdb": 58237,
+   "imdb": "tt2909912",
+   "year": 2013,
+   "num": 15487,
+   "links": 66,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36366,
+   "identity_note": "Identity verified (check script): feed 2013 / TMDB 2013-07-12 'Silver Spoon' / OMDb 2013-2014 'Silver Spoon' all agree. TMDB 58237 / tt2909912, first aired 2013-07-12, JP origin, vote_count 63, popularity 13.0856, 2 seasons / 22 episodes (matches S01E01-E11 + S02E01-E11). 66 NoSub mkv (480/720/1080, RezFlix). Persian name in the feed description: 'قاشق نقره ای'. Note: feed description also claims 'زیرنویس چسبیده پارسی' but per the Ze Tian Ji precedent SigmaFa files under 1SoftSub stay NoSub — not reclassified by hand."
   }
  ],
  "trailer_keys_added": [
