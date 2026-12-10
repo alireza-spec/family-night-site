@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15482,
- "live_base_head": "fe9b9f36da9e4c1c878e1d3f8e1d8cb89d2a8eb5 (5h run 20261209T205150Z; H3 max verified from live files)",
- "generated": "2026-12-09 (RezFlix 5-hourly run 20261209T205150Z - merge of 1 new RZ title (#15482 Ze Tian Ji, 78 links); no completion, no trailer keys; no manifest drift)",
+ "end_num": 15486,
+ "live_base_head": "713f1ce813cf6764a8a48a00bc79eaa758188ae9 (5h run 20261210T085725Z; H3 max verified from live files)",
+ "generated": "2026-12-10 (RezFlix 5-hourly run 20261210T085725Z - merge of 4 new RZ movies (#15483-15486, 9 links); no completion; 3 trailer keys (asserted in the trailer-delta block below); drift repairs: 3)",
  "counts": {
-  "total_titles": 799,
-  "movies": 171,
+  "total_titles": 803,
+  "movies": 175,
   "series": 628,
-  "total_links": 47376,
+  "total_links": 47407,
   "by_year": {
    "2024": 7,
    "2026": 115,
-   "2023": 9,
-   "2025": 19,
+   "2023": 10,
+   "2025": 21,
    "2014": 3,
    "1955": 2,
    "1960": 3,
@@ -60,7 +60,7 @@
    "2000": 13,
    "2019": 9,
    "2018": 5,
-   "2021": 8,
+   "2021": 9,
    "2011": 1,
    "2001": 17,
    "2002": 24,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4464,
+   "1080p": 4475,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15402,
+   "480p": 15411,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22624,
+   "720p": 22635,
    "720p x265": 1068,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -7805,8 +7805,8 @@
    "imdb": "tt34691287",
    "year": 2026,
    "num": 15145,
-   "links": 3,
-   "quality": "1080p x265,720p,720p x265",
+   "links": 4,
+   "quality": "1080p x265,480p,720p,720p x265",
    "rezflix_id": 36291,
    "identity_note": "Check-script resolved: TMDB 1588626 / tt34691287, feed 2026, TMDB 2026, OMDb 2026. date 2026-12-02; origin ['US']; popularity 36.2944, votes 15; TMDB title 'In a Holidaze'. No Persian name and no sizes (feed description not fetched) — rows carry size_text '' / size_bytes None. 1 RezFlix links + 1 teaser."
   },
@@ -8124,7 +8124,7 @@
    "imdb": "tt39495239",
    "year": 2026,
    "num": 15351,
-   "links": 18,
+   "links": 30,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36316,
    "identity_note": "Check-script resolved: TMDB 312663 / tt39495239, years feed 2026 / TMDB 2026 / OMDb 2026; first_air 2026-09-17; origin TW; popularity 4.11, votes 10. S01E01 3 SoftSub links 480/720/1080 (feed حجم 185/505/842 MB per episode — series precedent: no sizes on episode rows). 1 teaser tv:312663. Encoder Film2Media from filename. Chinese series, Netflix. Persian name حل‌ و فصل‌ کنندگان (feed description «نام پارسی»). + S01E02+E03 (6 links, 480/720/1080 each, Simba 1326; series precedent: no sizes on episode rows; teaser tv:312663 added as video_mp4)."
@@ -8861,7 +8861,7 @@
    "imdb": "tt38681839",
    "year": 2026,
    "num": 15479,
-   "links": 8,
+   "links": 17,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36391,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-09 / OMDb 2026– dir N/A all agree. TMDB 338215 / tt38681839, first_air 2026-12-09, PL origin, vote_count 0, popularity 2.2501. 8 SoftSub mkv (E01-E03, 480/720/1080, Film2Media) + 1 teaser. Persian name in the feed description: 'شورش'. E03 same-encode duplicate DROPPED (fasl1720 URL, filename 480p, label said 720)."
@@ -8898,6 +8898,50 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36361,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-01-31 / OMDb 2026 dir N/A all agree. TMDB 282158 / tt43694788, 2026-01-31, CN origin, vote_count 3, popularity 7.2115. Persian name in the feed description: 'راه و رسم انتخاب'. 78 NoSub mkv (S01 E01-E26, 480/720/1080, SigmaFa filenames under a 1SoftSub folder — muxed Persian subtitle tracks possible; NOT reclassified by hand; the report-only subtitle check reports). Sizes from the feed حجم line (480: 250 MB / 720: 450 MB / 1080: 900 MB) are ambiguous across 26 episodes — size_bytes null, never guessed per-file. Feed description's 'نام اصلی سریال' line reads 'Chewing Gum' (a feed data quirk); TMDB original_name 择天记 + OMDb title 'Ze Tian Ji' + matching plot confirm the work."
+  },
+  {
+   "title": "Suyun Ustu",
+   "tmdb": 1169658,
+   "imdb": "tt29548549",
+   "year": 2023,
+   "num": 15483,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36393,
+   "identity_note": "Identity verified (check script): feed 2023 / TMDB 2023-09-18 'Afloat' / OMDb 2023 'Afloat' dir Aslihan Unaldi all agree. TMDB 1169658 / tt29548549, release 2023-09-18, TR origin, vote_count 4, popularity 0.449. 3 HardSub mkv (480/720/1080, RezFlix). Persian name in the feed description: 'بالای آب'."
+  },
+  {
+   "title": "Substance noire",
+   "tmdb": 1000678,
+   "imdb": "tt11235222",
+   "year": 2021,
+   "num": 15484,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36396,
+   "identity_note": "Identity verified (check script): feed 2021 / TMDB 2021-01-07 / OMDb 2021 dir Carl Carniato all agree. TMDB 1000678 / tt11235222, release 2021-01-07, FR origin, vote_count 3, popularity 0.8082. 2 SoftSub mkv (720/1080, YTS). Persian name in the feed description: 'ماده سیاه'."
+  },
+  {
+   "title": "Papers",
+   "tmdb": 1237601,
+   "imdb": "tt27869819",
+   "year": 2025,
+   "num": 15485,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36398,
+   "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025-04-10 / OMDb 2025 dir Arturo Montenegro all agree. TMDB 1237601 / tt27869819, release 2025-04-10, ES/PA/UY origin, vote_count 14, popularity 1.194. 2 SoftSub mkv (720/1080, YTS). Persian name in the feed description: 'اسناد'."
+  },
+  {
+   "title": "The Wave",
+   "tmdb": 1229563,
+   "imdb": "tt32082522",
+   "year": 2025,
+   "num": 15486,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36399,
+   "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025-08-28 / OMDb 2025 dir Sebastián Lelio all agree. TMDB 1229563 / tt32082522, release 2025-08-28, CL origin, vote_count 11, popularity 1.6567. 2 SoftSub mkv (720/1080, YTS). Persian name in the feed description: 'موج'."
   }
  ],
  "trailer_keys_added": [
@@ -9052,7 +9096,10 @@
   "movie:1351033",
   "tv:338215",
   "movie:9331",
-  "movie:1768029"
+  "movie:1768029",
+  "movie:1000678",
+  "movie:1237601",
+  "movie:1229563"
  ],
  "queued_titles": [
   {
@@ -9661,6 +9708,43 @@
     "WEB-DL 720p": 13
    },
    "note": "by_quality distribution drifted vs live play rows (plain qualities overstated, WEB-DL qualities understated); recomputed from the live play rows"
+  },
+  {
+   "num": 15145,
+   "title": "In a Holidaze",
+   "imdb": "tt34691287",
+   "links_before": 3,
+   "links_after": 4,
+   "added_quality": {
+    "480p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15351,
+   "title": "The Fixers",
+   "imdb": "tt39495239",
+   "links_before": 18,
+   "links_after": 30,
+   "added_quality": {
+    "1080p": 4,
+    "480p": 4,
+    "720p": 4
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15479,
+   "title": "Bunt",
+   "imdb": "tt38681839",
+   "links_before": 8,
+   "links_after": 17,
+   "added_quality": {
+    "1080p": 3,
+    "480p": 3,
+    "720p": 3
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
   }
  ],
  "sources_check_2026_12_04_1526": {
