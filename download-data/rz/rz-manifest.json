@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15489,
- "live_base_head": "63f10ff85256cc33214f6e0d069dfd20092902cb (5h run 20261210T145723Z; H3 max verified from live files)",
- "generated": "2026-12-10 (RezFlix 5-hourly run 20261210T145723Z - merge of 1 new RZ movie (#15489, 3 links); no completion; 0 trailer keys; no manifest drift)",
+ "end_num": 15490,
+ "live_base_head": "ffe7677b3bdb1f99feccaba378c5d87a15933499 (5h run 20261210T170022Z; H3 max verified from live files)",
+ "generated": "2026-12-10 (RezFlix 5-hourly run 20261210T170022Z - merge of 1 new RZ series (#15490, 6 links); no completion; 1 trailer key; no manifest drift)",
  "counts": {
-  "total_titles": 806,
+  "total_titles": 807,
   "movies": 176,
-  "series": 630,
-  "total_links": 47524,
+  "series": 631,
+  "total_links": 47530,
   "by_year": {
    "2024": 7,
-   "2026": 115,
+   "2026": 116,
    "2023": 10,
    "2025": 22,
    "2014": 3,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4514,
+   "1080p": 4516,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15450,
+   "480p": 15452,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22674,
+   "720p": 22676,
    "720p x265": 1068,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -8975,6 +8975,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36407,
    "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025-11-06 'Mission Santa: Yoyo To The Rescue' / OMDb 2025 'Mission Santa: Yoyo to the Rescue' all agree. TMDB 1455686 / tt35820129, release 2025-11-06, origin DE/IN/US, vote_count 6, popularity 3.2452. 3 SoftSub mkv (480p 768 MB / 720p 1.6 GB / 1080p 2.4 GB, RezFlix). Persian name in the feed description: 'ماموریت بابانوئل یویو نجات می دهد' (not used in the H3 record — search row carries it)."
+  },
+  {
+   "title": "The Murder of JonBenet Ramsey",
+   "tmdb": 270596,
+   "imdb": "tt31614143",
+   "year": 2026,
+   "num": 15490,
+   "links": 6,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36408,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-10 'The Murder of JonBenét Ramsey' / OMDb 2026 'The Murder of JonBenét Ramsey' all agree. TMDB 270596 / tt31614143, first aired 2026-12-10, origin US, vote_count 1, popularity 9.6862. 6 SoftSub mkv (S01E01+E02 x 480p/720p/1080p WEB-DL, Film2Media) + 1 teaser. Persian name in the feed description: 'قتل جان‌بنت رمزی' (not used in the H3 record — search row carries it)."
   }
  ],
  "trailer_keys_added": [
@@ -9132,7 +9143,8 @@
   "movie:1768029",
   "movie:1000678",
   "movie:1237601",
-  "movie:1229563"
+  "movie:1229563",
+  "tv:270596"
  ],
  "queued_titles": [
   {
