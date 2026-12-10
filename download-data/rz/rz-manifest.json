@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15488,
- "live_base_head": "5cd2ce45b7a41fadc8d40a544948c03cbf343c27 (5h run 20261210T114850Z; H3 max verified from live files)",
- "generated": "2026-12-10 (RezFlix 5-hourly run 20261210T114850Z - merge of 1 new RZ series (#15488, 48 links); no completion; 0 trailer keys; no manifest drift)",
+ "end_num": 15489,
+ "live_base_head": "63f10ff85256cc33214f6e0d069dfd20092902cb (5h run 20261210T145723Z; H3 max verified from live files)",
+ "generated": "2026-12-10 (RezFlix 5-hourly run 20261210T145723Z - merge of 1 new RZ movie (#15489, 3 links); no completion; 0 trailer keys; no manifest drift)",
  "counts": {
-  "total_titles": 805,
-  "movies": 175,
+  "total_titles": 806,
+  "movies": 176,
   "series": 630,
-  "total_links": 47521,
+  "total_links": 47524,
   "by_year": {
    "2024": 7,
    "2026": 115,
    "2023": 10,
-   "2025": 21,
+   "2025": 22,
    "2014": 3,
    "1955": 2,
    "1960": 3,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4513,
+   "1080p": 4514,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15449,
+   "480p": 15450,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22673,
+   "720p": 22674,
    "720p x265": 1068,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -8964,6 +8964,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36375,
    "identity_note": "Identity verified (check script): feed 2015 / TMDB 2015-04-04 'The Disappearance of Nagato Yuki-chan' / OMDb 2015 'The Disappearance of Nagato Yuki-chan' all agree. TMDB 68574 / tt4292186, first aired 2015-04-04, JP origin, vote_count 86, popularity 11.4561, 1 season / 16 episodes (matches S01E01-E16). 48 NoSub mkv (480/720/1080, RezFlix). Persian name in the feed description: 'ناپدید شدن ناگاتو یوکی چان'. Note: feed description also claims 'زیرنویس چسبیده پارسی' but per the Ze Tian Ji precedent files stay NoSub — not reclassified by hand."
+  },
+  {
+   "title": "Mission Santa Yoyo to the Rescue",
+   "tmdb": 1455686,
+   "imdb": "tt35820129",
+   "year": 2025,
+   "num": 15489,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36407,
+   "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025-11-06 'Mission Santa: Yoyo To The Rescue' / OMDb 2025 'Mission Santa: Yoyo to the Rescue' all agree. TMDB 1455686 / tt35820129, release 2025-11-06, origin DE/IN/US, vote_count 6, popularity 3.2452. 3 SoftSub mkv (480p 768 MB / 720p 1.6 GB / 1080p 2.4 GB, RezFlix). Persian name in the feed description: 'ماموریت بابانوئل یویو نجات می دهد' (not used in the H3 record — search row carries it)."
   }
  ],
  "trailer_keys_added": [
