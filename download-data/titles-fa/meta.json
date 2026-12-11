@@ -1,8 +1,9 @@
 {
  "generated": "2026-12-11",
- "entries": 545,
- "shards": 230,
- "archive_seed": 542,
- "sage": 3,
+ "entries": 15994,
+ "shards": 256,
+ "archive_seed": 550,
+ "sage": 15444,
+ "full_archive_cap_per_run": 1000,
  "note": "Consulted by fn-telegram-bot ONLY when TMDB-fa returns the original title."
 }
