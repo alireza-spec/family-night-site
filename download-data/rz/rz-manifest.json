@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15503,
- "live_base_head": "7973047e7296af596b04ea735e1309a2fd5468ae (5h run 20261211T105707Z; H3 max verified from live files)",
- "generated": "2026-12-11 (RezFlix 5-hourly run 20261211T120032Z - merge of 2 new RZ series (#15502-#15503, 499 links); 0 trailer keys; no manifest drift)",
+ "end_num": 15504,
+ "live_base_head": "01b7ace1d2768a09ec0820d76e787a0570005e55 (5h run 20261211T175716Z; H3 max verified from live files)",
+ "generated": "2026-12-11 (RezFlix 5-hourly run 20261211T175716Z - merge of 1 new RZ series (#15504, 39 links); no completion; 0 trailer keys; no manifest drift)",
  "counts": {
-  "total_titles": 820,
+  "total_titles": 821,
   "movies": 185,
-  "series": 635,
-  "total_links": 48107,
+  "series": 636,
+  "total_links": 48146,
   "by_year": {
    "2024": 7,
    "2026": 117,
@@ -22,7 +22,7 @@
    "1968": 3,
    "1967": 1,
    "1966": 2,
-   "1969": 2,
+   "1969": 3,
    "1970": 2,
    "1971": 1,
    "1972": 3,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4699,
+   "1080p": 4712,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15635,
+   "480p": 15648,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22738,
+   "720p": 22751,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -9129,6 +9129,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36411,
    "identity_note": "Identity verified (check script): feed 2023 / TMDB 2023-05-12 'High Tides' / OMDb 2023- 'High Tides' all agree. TMDB 203616 / tt21093806 (TMDB detail imdb_id is null via the proxy; the tt code comes from TMDB external_ids, confirmed by OMDb), origin BE, votes 79, popularity 8.3856, 3 seasons / 26 episodes — matches the feed exactly (S01 10, S02 8, S03 8). 52 mp4: S01+S02 HardSub (Knokke.Off filenames) 720p/1080p + S03 SoftSub (High.Tides filenames) 720p/1080p, all SigmaFa, encoder RezFlix. Persian name in the feed description: 'موج‌های بلند' (not used in the H3 record — search row carries it)."
+  },
+  {
+   "title": "Pippi Longstocking",
+   "tmdb": 3714,
+   "imdb": "tt0062598",
+   "year": 1969,
+   "num": 15504,
+   "links": 39,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36414,
+   "identity_note": "Identity verified (check script): feed 1969 / TMDB 1969-02-08 Pippi Longstocking / OMDb 1969 Pippi Longstocking all agree. TMDB 3714 / tt0062598, first aired 1969-02-08, origin SE, vote_count 192, popularity 10.9812. 39 NoSub mkv (S01E01-S01E13 x 480p/720p/1080p SigmaFa). Persian name in the feed description: 'پی\\u200c پی جوراب\\u200c بلند' (not used in the H3 record — search row carries it)."
   }
  ],
  "trailer_keys_added": [
