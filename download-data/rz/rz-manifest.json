@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15514,
- "live_base_head": "b3f300ad0bd13b875188f1b74814ef607ac7b59a (5h run 20261211T205652Z; H3 max verified from live files)",
- "generated": "2026-12-12 (RezFlix 5-hourly run 20261211T205652Z - merge of 8 new RZ movies (#15507-#15514, 20 links); no completion; 7 trailer keys (movie:1384040, movie:1242426, movie:1479481, movie:1532610, movie:1655538, movie:1515392, movie:947502); no manifest drift)",
+ "end_num": 15515,
+ "live_base_head": "01e612bdf50778b0c29722f99e6661460f5a0abe (5h run 20261211T215714Z; H3 max verified from live files)",
+ "generated": "2026-12-12 (RezFlix 5-hourly run 20261211T215714Z - merge of 1 new RZ movie (#15515, 2 links); no completion; 1 trailer key (movie:1623160); no manifest drift)",
  "counts": {
-  "total_titles": 831,
-  "movies": 194,
+  "total_titles": 832,
+  "movies": 195,
   "series": 637,
-  "total_links": 48173,
+  "total_links": 48175,
   "by_year": {
    "2024": 7,
-   "2026": 125,
+   "2026": 126,
    "2023": 12,
    "2025": 25,
    "2014": 4,
@@ -82,7 +82,7 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4723,
+   "1080p": 4724,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
@@ -90,7 +90,7 @@
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22762,
+   "720p": 22763,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -9250,6 +9250,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36450,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-07-01 In Waves / OMDb 2026 In Waves all agree. TMDB 947502 / tt27672817, released 2026-07-01, origin FR, vote_count 41, popularity 4.0191. 3 SoftSub mkv (720p/1080p YIFY + 480p ZarFilm; sizes 461 MB / 834 MB / 1.7 GB; feed quality order 720/1080/480 matches source order). Persian name in the feed description: 'در امواج' (search row only)."
+  },
+  {
+   "title": "Proxies",
+   "tmdb": 1623160,
+   "imdb": "tt38973703",
+   "year": 2026,
+   "num": 15515,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36452,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-11 Proxies / OMDb 2026 En nombre de otro (Spanish original title; TMDB original_title agrees) all agree. TMDB 1623160 / tt38973703, released 2026-12-11, origin ES, vote_count 0, popularity 2.8539. 2 SoftSub mkv (720p/1080p YIFY, Film2Media; sizes 1.1 GB / 2.4 GB). Persian name in the feed description: 'پراکسی\\u200c ها' (search row only)."
   }
  ],
  "trailer_keys_added": [
@@ -9424,7 +9435,8 @@
   "movie:1532610",
   "movie:1655538",
   "movie:1515392",
-  "movie:947502"
+  "movie:947502",
+  "movie:1623160"
  ],
  "queued_titles": [
   {
