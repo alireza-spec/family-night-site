@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15505,
- "live_base_head": "3a4ade1b9b7bf9ff2f6294b818890a683d66d097 (5h run 20261211T185657Z; H3 max verified from live files)",
- "generated": "2026-12-11 (RezFlix 5-hourly run 20261211T185657Z - merge of 1 new RZ series (#15505, 4 links); no completion; 0 trailer keys; no manifest drift)",
+ "end_num": 15506,
+ "live_base_head": "20178c512c3f7216afcbd7a0a7f58de2966f36cf (5h run 20261211T195706Z; H3 max verified from live files)",
+ "generated": "2026-12-11 (RezFlix 5-hourly run 20261211T195706Z - merge of 1 new RZ movie (#15506, 3 links); no completion; 1 trailer key (movie:1389765); no manifest drift)",
  "counts": {
-  "total_titles": 822,
-  "movies": 185,
+  "total_titles": 823,
+  "movies": 186,
   "series": 637,
-  "total_links": 48150,
+  "total_links": 48153,
   "by_year": {
    "2024": 7,
-   "2026": 118,
+   "2026": 119,
    "2023": 12,
    "2025": 24,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4714,
+   "1080p": 4715,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15648,
+   "480p": 15649,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22753,
+   "720p": 22754,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -9151,6 +9151,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36431,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-10 Who the Hell Is Hamish / OMDb 2026– Who the Hell Is Hamish all agree. TMDB 331480 / tt44082819, first aired 2026-12-10, origin AU/US, vote_count 3, popularity 11.0843. 4 HardSub mp4 (S01E01-S01E02 x 720p/1080p, WEB-DL x264 HardSub 9Movie). Persian name in the feed description: 'هامیش دیگر چه کسی است' (not used in the H3 record — search row carries it)."
+  },
+  {
+   "title": "Batman Knightfall Part 2 Knightquest",
+   "tmdb": 1389765,
+   "imdb": "tt38807532",
+   "year": 2026,
+   "num": 15506,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36442,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-14 Batman: Knightfall Part 2: Knightquest / OMDb 2026 Batman Knightfall Part 2: Knightquest all agree. TMDB 1389765 / tt38807532, released 2026-12-14 (OMDb released 08 Dec 2026), origin US, vote_count 0, popularity 10.0791. 3 SoftSub mkv (480p/720p/1080p BluRay Farsi.Sub Film2Media; sizes 333 MB / 922 MB / 1.5 GB). Persian name in the feed description: 'بتمن سقوط شوالیه پارت دوم جست\\u200c و جوی شوالیه' (not used in the H3 record — search row carries it)."
   }
  ],
  "trailer_keys_added": [
@@ -9317,7 +9328,8 @@
   "movie:264763",
   "movie:425722",
   "movie:1740967",
-  "movie:160182"
+  "movie:160182",
+  "movie:1389765"
  ],
  "queued_titles": [
   {
