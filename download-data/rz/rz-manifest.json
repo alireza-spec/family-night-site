@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15515,
- "live_base_head": "01e612bdf50778b0c29722f99e6661460f5a0abe (5h run 20261211T215714Z; H3 max verified from live files)",
- "generated": "2026-12-12 (RezFlix 5-hourly run 20261211T215714Z - merge of 1 new RZ movie (#15515, 2 links); no completion; 1 trailer key (movie:1623160); no manifest drift)",
+ "end_num": 15516,
+ "live_base_head": "5f922df9b275d87ca0733fe072093bfee446703a (5h run 20261212T012605Z; H3 max verified from live files)",
+ "generated": "2026-12-12 (RezFlix 5-hourly run 20261212T012605Z - merge of 1 new RZ movie (#15516, 3 links); no completion; 1 trailer key (movie:1584720); no manifest drift)",
  "counts": {
-  "total_titles": 832,
-  "movies": 195,
+  "total_titles": 833,
+  "movies": 196,
   "series": 637,
-  "total_links": 48175,
+  "total_links": 48178,
   "by_year": {
    "2024": 7,
-   "2026": 126,
+   "2026": 127,
    "2023": 12,
    "2025": 25,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4724,
+   "1080p": 4725,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15653,
+   "480p": 15654,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22763,
+   "720p": 22764,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -9261,6 +9261,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36452,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-11 Proxies / OMDb 2026 En nombre de otro (Spanish original title; TMDB original_title agrees) all agree. TMDB 1623160 / tt38973703, released 2026-12-11, origin ES, vote_count 0, popularity 2.8539. 2 SoftSub mkv (720p/1080p YIFY, Film2Media; sizes 1.1 GB / 2.4 GB). Persian name in the feed description: 'پراکسی\\u200c ها' (search row only)."
+  },
+  {
+   "title": "Recep Ivedik 8 - Part 1: On Tab",
+   "tmdb": 1584720,
+   "imdb": "tt38950598",
+   "year": 2026,
+   "num": 15516,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36451,
+   "identity_note": "Identity verified (parent task + check): feed 2026 / TMDB 2026-12-11 Recep Ivedik 8 - Part 1: On Tab (original Recep İvedik 8 - Bölüm 1: Veresiye) / IMDb tt38950598 agree; OMDb SILENT (no record yet — Response False, not a disagreement). TMDB 1584720 / tt38950598, released 2026-12-11, origin TR, vote_count 4, popularity 40.9298. 3 SoftSub mkv (480p/720p/1080p WEB-DL ValaMovie; sizes 383 MB / 1 GB / 1.7 GB). Persian name in the feed description: 'رجب ایودیک 8' (search row only)."
   }
  ],
  "trailer_keys_added": [
@@ -9436,7 +9447,8 @@
   "movie:1655538",
   "movie:1515392",
   "movie:947502",
-  "movie:1623160"
+  "movie:1623160",
+  "movie:1584720"
  ],
  "queued_titles": [
   {
