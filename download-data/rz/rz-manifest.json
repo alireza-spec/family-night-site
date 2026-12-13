@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15525,
- "live_base_head": "c6cc213861fce2e7a2f81924859d3301e4e3bbde (5h run 20261212T215703Z; H3 max verified from live files)",
- "generated": "2026-12-13 (RezFlix 5-hourly run 20261213T115708Z - merge of 2 new RZ titles (#15524-#15525, 6 links); 1 trailer key (movie:1462776); no manifest drift)",
+ "end_num": 15526,
+ "live_base_head": "624cbe309901a22842168eba7050740281258cd7 (5h run 20261213T115708Z; H3 max verified from live files)",
+ "generated": "2026-12-13 (RezFlix 5-hourly run 20261213T125701Z - merge of 1 new RZ title (#15526, 3 links); 0 trailer keys; no manifest drift)",
  "counts": {
-  "total_titles": 842,
-  "movies": 202,
+  "total_titles": 843,
+  "movies": 203,
   "series": 640,
-  "total_links": 48545,
+  "total_links": 48548,
   "by_year": {
    "2024": 7,
-   "2026": 131,
+   "2026": 132,
    "2023": 13,
    "2025": 26,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4815,
+   "1080p": 4816,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15791,
+   "480p": 15792,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22904,
+   "720p": 22905,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -9371,6 +9371,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36475,
    "identity_note": "Identity verified (check script): feed 2015 / TMDB 2015-05-19 The Target / OMDb 2015 The Target (dir Rajesh Rajilal) all agree. TMDB 1096027 / tt4042024, released 2015-05-19, origin GB, vote_count 0, popularity 0.2955. 3 links (1080p,480p,720p; RezFlix). Persian name in the feed description: 'هدف' (search row only)."
+  },
+  {
+   "title": "Master Zhong",
+   "tmdb": 1174145,
+   "imdb": "tt27881448",
+   "year": 2026,
+   "num": 15526,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36473,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-05-30 Master Zhong / OMDb 2023 Master Zhong (dir Shanchuan Huang, Yuxi Wang) all agree. TMDB 1174145 / tt27881448, released 2026-05-30, origin CN, vote_count 3, popularity 1.0164. 3 links (1080p,480p,720p; RezFlix). Persian name in the feed description: 'استاد ژونگ' (search row only)."
   }
  ],
  "trailer_keys_added": [
