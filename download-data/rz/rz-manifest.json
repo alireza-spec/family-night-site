@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15528,
- "live_base_head": "1a44d48fb1e491fb23d2a3e27eba96809c93c995 (5h run 20261213T125701Z; H3 max verified from live files)",
- "generated": "2026-12-13 (RezFlix 5-hourly run 20261213T175725Z - merge of 2 new RZ titles (#15527-#15528, 44 links); 0 trailer keys; no manifest drift)",
+ "end_num": 15529,
+ "live_base_head": "5beb72c9707213986d476013748cfcf44f8138c7 (5h run 20261213T175725Z; H3 max verified from live files)",
+ "generated": "2026-12-13 (RezFlix 5-hourly run 20261213T185703Z - merge of 1 new RZ title (#15529, 180 links); 0 trailer keys; no manifest drift)",
  "counts": {
-  "total_titles": 845,
+  "total_titles": 846,
   "movies": 203,
-  "series": 642,
-  "total_links": 48592,
+  "series": 643,
+  "total_links": 48772,
   "by_year": {
    "2024": 7,
    "2026": 132,
@@ -69,7 +69,7 @@
    "2004": 25,
    "2005": 40,
    "2006": 55,
-   "2013": 5,
+   "2013": 6,
    "2009": 58,
    "2010": 2,
    "1957": 1,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4834,
+   "1080p": 4894,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15810,
+   "480p": 15870,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22913,
+   "720p": 22973,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -9404,6 +9404,17 @@
    "quality": "720p",
    "rezflix_id": 36470,
    "identity_note": "Identity verified (check script): feed 2022 / TMDB 2022-09-19 Women at War / OMDb 2022 Women at War (dir N/A) all agree. TMDB 155491 / tt14579330, released 2022-09-19, origin FR, vote_count 102, popularity 5.8192. 8 links (720p; RezFlix). Persian name in the feed description: 'زنان در جنگ' (search row only)."
+  },
+  {
+   "title": "Star Blazers Space Battleship Yamato 2199",
+   "tmdb": 45844,
+   "imdb": "tt2496120",
+   "year": 2013,
+   "num": 15529,
+   "links": 180,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36435,
+   "identity_note": "Identity verified (check script): feed 2013 / TMDB 2013-04-07 Star Blazers: Space Battleship Yamato 2199 / OMDb 2012–2013 Space Battleship Yamato 2199 (dir N/A) all agree. TMDB 45844 / tt2496120, released 2013-04-07, origin JP, vote_count 64, popularity 25.0656. 180 links (1080p,480p,720p; RezFlix). Persian name in the feed description: 'جارچی ستارگان: سفینه فضایی یاماتو 2199' (search row only)."
   }
  ],
  "trailer_keys_added": [
