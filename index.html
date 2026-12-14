@@ -6495,7 +6495,7 @@ async function findImdbByTitle(title, year, type) {
      old one (3 parts). Previously this only searched new parts 1-3, so
      most titles were never found when the worker could not supply an
      IMDb id (worker blocked without VPN) and the box stayed empty. */
-  const archives = [{ parts: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], which: undefined }, { parts: [1], which: 'ao' }, { parts: [1], which: 'mbm' }, { parts: [1, 2], which: 'dn' }, { parts: [1], which: 'srm' }, { parts: [1], which: 'sm' }, { parts: [1], which: 'ml' }, { parts: [1], which: 'bf' }, /* FN-MBM-SRC v1; FN-SRM-SRC v1; FN-SM-SRC v1; FN-ML-SRC v1; FN-BF-SRC v1 */ { parts: [1], which: 'fh' }, /* FN-FH-SRC v1 */ { parts: [1], which: 'rz' }, /* FN-RZ-SRC v1 */{ parts: [1], which: 'imdb' }, /* FN-IMDB-SRC v1 */{ parts: [1, 2, 3], which: 'old' }]; /* FN-AO-SRC v1: AO part added; FN-DN-SRC v1: DN parts added */
+  const archives = [{ parts: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], which: undefined }, { parts: [1], which: 'ao' }, { parts: [1], which: 'mbm' }, { parts: [1, 2], which: 'dn' }, { parts: [1], which: 'srm' }, { parts: [1], which: 'sm' }, { parts: [1], which: 'ml' }, { parts: [1], which: 'bf' }, /* FN-MBM-SRC v1; FN-SRM-SRC v1; FN-SM-SRC v1; FN-ML-SRC v1; FN-BF-SRC v1 */ { parts: [1], which: 'fh' }, /* FN-FH-SRC v1 */ { parts: [1], which: 'rz' }, /* FN-RZ-SRC v1 */{ parts: [1], which: 'imdb' }, /* FN-IMDB-SRC v1 */{ parts: [1, 2, 3], which: 'old' }]; /* FN-AO-SRC v1: AO part added; FN-DN-SRC v1: DN parts added */
   for (const arc of archives) {
   for (const part of arc.parts) {
     let doc;
@@ -6859,7 +6859,7 @@ function loadDlPart(part, which) {
   const isOld = which === 'old';
   const cache = isOld ? oldDlParts : fnDlParts;
   const base = isOld ? OLD_DL_BASE : DL_BASE;
-  const maxPart = isOld ? 3 : 16;
+  const maxPart = isOld ? 3 : 17;
   if (cache[part]) return Promise.resolve(cache[part]);
   const n = Number(part); if (!(n >= 1 && n <= maxPart)) return Promise.reject(new Error('archive part'));
   return fetch(base + 'archive-part-' + n + '.html').then(r => { if (!r.ok) throw new Error('archive'); return r.text(); })
@@ -11775,7 +11775,7 @@ let dlaListCurrent = [];   /* the filtered list currently rendered (row index ->
 /* FN-DN-SRC v1: DarkNama parts — same H3 format, own folder
    (download-data/dn/); the section loader and the background preload
    both read this one list. */
-const DLA_ARCHIVES = [{ base: DL_BASE, parts: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], src: 'new' }, { base: DL_BASE + 'ao/', parts: [1], src: 'ao' }, { base: DL_BASE + 'mbm/', parts: [1], src: 'mbm' }, { base: DL_BASE + 'dn/', parts: [1, 2], src: 'dn' }, { base: DL_BASE + 'srm/', parts: [1], src: 'srm' }, { base: DL_BASE + 'sm/', parts: [1], src: 'sm' }, { base: DL_BASE + 'ml/', parts: [1], src: 'ml' }, { base: DL_BASE + 'bf/', parts: [1], src: 'bf' }, /* FN-MBM-SRC v1; FN-SRM-SRC v1; FN-SM-SRC v1; FN-ML-SRC v1; FN-BF-SRC v1 */ { base: DL_BASE + 'fh/', parts: [1], src: 'fh' }, /* FN-FH-SRC v1 */ { base: DL_BASE + 'rz/', parts: [1], src: 'rz' }, /* FN-RZ-SRC v1 */{ base: DL_BASE + 'imdb/', parts: [1], src: 'imdb' }, /* FN-IMDB-SRC v1 */{ base: OLD_DL_BASE, parts: [1, 2, 3], src: 'old' }];
+const DLA_ARCHIVES = [{ base: DL_BASE, parts: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], src: 'new' }, { base: DL_BASE + 'ao/', parts: [1], src: 'ao' }, { base: DL_BASE + 'mbm/', parts: [1], src: 'mbm' }, { base: DL_BASE + 'dn/', parts: [1, 2], src: 'dn' }, { base: DL_BASE + 'srm/', parts: [1], src: 'srm' }, { base: DL_BASE + 'sm/', parts: [1], src: 'sm' }, { base: DL_BASE + 'ml/', parts: [1], src: 'ml' }, { base: DL_BASE + 'bf/', parts: [1], src: 'bf' }, /* FN-MBM-SRC v1; FN-SRM-SRC v1; FN-SM-SRC v1; FN-ML-SRC v1; FN-BF-SRC v1 */ { base: DL_BASE + 'fh/', parts: [1], src: 'fh' }, /* FN-FH-SRC v1 */ { base: DL_BASE + 'rz/', parts: [1], src: 'rz' }, /* FN-RZ-SRC v1 */{ base: DL_BASE + 'imdb/', parts: [1], src: 'imdb' }, /* FN-IMDB-SRC v1 */{ base: OLD_DL_BASE, parts: [1, 2, 3], src: 'old' }];
 
 /* ---------- FN-DLA-PRELOAD v1: shared chunk ingestion ----------
    dlaIngestChunk is the exact parse initDlArchive used to do inline,
