@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15586,
- "live_base_head": "20fb3d30e93af2cd62792c2635ad7e64e01184ce (hourly run 20261214T190330Z; H3 max verified from live files)",
- "generated": "2026-12-14 (RezFlix hourly run 20261214T190330Z - merge of 2 new RZ titles (#15585-#15586, 5 links); 1 trailer key; drift repairs: 1)",
+ "end_num": 15590,
+ "live_base_head": "50f36c18e03ea38da708eb942fc954577f6787fa (hourly run 20261214T205418Z; H3 max verified from live files)",
+ "generated": "2026-12-15 (RezFlix hourly run 20261214T205418Z - merge of 2 new RZ titles (#15589-#15590, 46 links); 0 trailer keys (Digger teaser key occupied); DBZ/Dangers/Digger already merged by hourly 50f36c18 (duplicates here); no manifest drift)",
  "counts": {
-  "total_titles": 855,
+  "total_titles": 857,
   "movies": 210,
-  "series": 645,
-  "total_links": 48951,
+  "series": 647,
+  "total_links": 48997,
   "by_year": {
    "2024": 7,
    "2026": 138,
    "2023": 13,
-   "2025": 29,
+   "2025": 30,
    "2014": 4,
    "1955": 2,
    "1960": 3,
@@ -51,7 +51,7 @@
    "1993": 8,
    "1994": 11,
    "2020": 12,
-   "2007": 53,
+   "2007": 54,
    "2017": 7,
    "1997": 7,
    "1996": 15,
@@ -82,7 +82,7 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4956,
+   "1080p": 4964,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
@@ -90,7 +90,7 @@
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 23035,
+   "720p": 23073,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -9514,6 +9514,28 @@
    "quality": "1080p,720p",
    "rezflix_id": 36490,
    "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025-12-02 Sklif / OMDb 2025– Sklif (dir N/A) all agree. TMDB 307454 / tt32604313, released 2025-12-02, origin RU, vote_count 0, popularity 4.5885. 2 links (1080p,720p; 9Movie). Persian name in the feed description: 'اسکلیف' (search row only)."
+  },
+  {
+   "title": "Superjail",
+   "tmdb": 3108,
+   "imdb": "tt1031283",
+   "year": 2007,
+   "num": 15589,
+   "links": 30,
+   "quality": "720p",
+   "rezflix_id": 36455,
+   "identity_note": "Identity verified (check script): feed 2007 / TMDB 2008-09-28 Superjail! / OMDb 2007–2014 Superjail! (dir N/A) all agree. TMDB 3108 / tt1031283, released 2008-09-28, origin US, vote_count 108, popularity 13.7702. 30 links (720p; RezFlix). Persian name in the feed description: 'سوپرجیل!' (search row only)."
+  },
+  {
+   "title": "Do You Wanna Partner",
+   "tmdb": 249767,
+   "imdb": "tt31925787",
+   "year": 2025,
+   "num": 15590,
+   "links": 16,
+   "quality": "1080p,720p",
+   "rezflix_id": 36456,
+   "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025-09-12 Do You Wanna Partner / OMDb 2025– Do You Wanna Partner (dir N/A) all agree. TMDB 249767 / tt31925787, released 2025-09-12, origin IN, vote_count 4, popularity 3.0012. 16 links (1080p,720p; RezFlix). Persian name in the feed description: 'دوست داری شریک بشیم' (search row only)."
   }
  ],
  "trailer_keys_added": [
