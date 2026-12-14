@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15590,
- "live_base_head": "50f36c18e03ea38da708eb942fc954577f6787fa (hourly run 20261214T205418Z; H3 max verified from live files)",
- "generated": "2026-12-15 (RezFlix hourly run 20261214T205418Z - merge of 2 new RZ titles (#15589-#15590, 46 links); 0 trailer keys (Digger teaser key occupied); DBZ/Dangers/Digger already merged by hourly 50f36c18 (duplicates here); no manifest drift)",
+ "end_num": 15591,
+ "live_base_head": "c755da8399412d27669997e5c5fc523a628fbc2f (hourly run 20261214T223107Z; H3 max verified from live files)",
+ "generated": "2026-12-15 (RezFlix hourly run 20261214T223107Z - merge of 1 new RZ title (#15591, 6 links); completion Mickeys Home Alone part-17 #15548 +2 SoftSub; 2 trailer keys (movie:1715686, tv:334379); no manifest drift)",
  "counts": {
-  "total_titles": 857,
+  "total_titles": 858,
   "movies": 210,
-  "series": 647,
-  "total_links": 48997,
+  "series": 648,
+  "total_links": 49003,
   "by_year": {
    "2024": 7,
-   "2026": 138,
+   "2026": 139,
    "2023": 13,
    "2025": 30,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4964,
+   "1080p": 4966,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15919,
+   "480p": 15921,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 23073,
+   "720p": 23075,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -9536,6 +9536,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36456,
    "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025-09-12 Do You Wanna Partner / OMDb 2025– Do You Wanna Partner (dir N/A) all agree. TMDB 249767 / tt31925787, released 2025-09-12, origin IN, vote_count 4, popularity 3.0012. 16 links (1080p,720p; RezFlix). Persian name in the feed description: 'دوست داری شریک بشیم' (search row only)."
+  },
+  {
+   "title": "Empress of Flames",
+   "tmdb": 334379,
+   "imdb": "tt39749939",
+   "year": 2026,
+   "num": 15591,
+   "links": 6,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36496,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-03 Empress of Flames / OMDb 2026– Empress of Flames (dir N/A) all agree. TMDB 334379 / tt39749939, released 2026-12-03, origin TH, vote_count 6, popularity 12.0272. 6 links (1080p,480p,720p; Film2Media). Persian name in the feed description: 'ملکه\\u200cی شعله\\u200cها' (search row only)."
   }
  ],
  "trailer_keys_added": [
@@ -9722,7 +9733,9 @@
   "movie:1822732",
   "movie:1796880",
   "movie:77117",
-  "tv:292111"
+  "tv:292111",
+  "movie:1715686",
+  "tv:334379"
  ],
  "queued_titles": [
   {
