@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15529,
- "live_base_head": "5beb72c9707213986d476013748cfcf44f8138c7 (5h run 20261213T175725Z; H3 max verified from live files)",
- "generated": "2026-12-13 (RezFlix 5-hourly run 20261213T185703Z - merge of 1 new RZ title (#15529, 180 links); 0 trailer keys; no manifest drift)",
+ "end_num": 15583,
+ "live_base_head": "ece83d3ee7db5f3d9d58a6a1dfad4c7986fb45c2 (hourly run 20261214T135931Z; H3 max verified from live files)",
+ "generated": "2026-12-14 (RezFlix hourly run 20261214T135931Z - merge of 7 new RZ titles (#15577-#15583, 21 links); 5 trailer keys; drift repairs: 28)",
  "counts": {
-  "total_titles": 846,
-  "movies": 203,
+  "total_titles": 853,
+  "movies": 210,
   "series": 643,
-  "total_links": 48772,
+  "total_links": 48943,
   "by_year": {
    "2024": 7,
-   "2026": 132,
+   "2026": 137,
    "2023": 13,
-   "2025": 27,
+   "2025": 28,
    "2014": 4,
    "1955": 2,
    "1960": 3,
@@ -61,7 +61,7 @@
    "2019": 9,
    "2018": 5,
    "2021": 9,
-   "2011": 2,
+   "2011": 3,
    "2001": 17,
    "2002": 24,
    "2008": 55,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4894,
+   "1080p": 4954,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15870,
+   "480p": 15918,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 22973,
+   "720p": 23033,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -98,11 +98,11 @@
    "Cam 1080p": 1,
    "HDCAM 1080p": 1,
    "HDCAM 720p": 1,
-   "WEB-DL 1080p": 120,
+   "WEB-DL 1080p": 121,
    "WEB-DL 1080p 10bit x265": 19,
    "WEB-DL 1080p x265": 2,
-   "WEB-DL 480p": 56,
-   "WEB-DL 720p": 121,
+   "WEB-DL 480p": 57,
+   "WEB-DL 720p": 122,
    "WEB-DL 720p 10bit x265": 21,
    "WEB-DL 720p x265": 1,
    "نامشخص": 2586,
@@ -6650,8 +6650,8 @@
    "imdb": "tt15426712",
    "year": 2026,
    "num": 13740,
-   "links": 5,
-   "quality": "1080p,720p,480p",
+   "links": 8,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36142,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt15426712). Persian name آخرین شوت (feed, verified vs synopsis)."
   },
@@ -6727,7 +6727,7 @@
    "imdb": "tt45368240",
    "year": 2026,
    "num": 13747,
-   "links": 17,
+   "links": 22,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36150,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt45368240). Persian name می‌توانید همه چیز را ببینید (feed, verified vs synopsis; 2nd نام پارسی line)."
@@ -7035,8 +7035,8 @@
    "imdb": "tt14813764",
    "year": 2025,
    "num": 14380,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 5,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36194,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2025, TMDB 2025, tt14813764). OMDb year 2024 vs feed/TMDB 2025: OMDb title 'Fleak' + genre Animation agree; OMDb plot/director silent (N/A); TMDB origin US/FI/FR/MY/PL matches the feed countries exactly — same work, 2024 is the festival year. Persian name فلیک (feed description). Sizes from the feed حجم line (1:1 in quality order): 720p 760 MB, 1080p 1.38 GB. Encoder YTS from filename."
   },
@@ -7211,8 +7211,8 @@
    "imdb": "tt40311603",
    "year": 2026,
    "num": 14458,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 5,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36244,
    "identity_note": "Parent-run resolved identity: TMDB 1643567 / tt40311603, years feed 2026 / TMDB 2026 / OMDb 2026 (all three agree); TMDB title 'Ghosts: The Possession of Button House', release_date 2026-10-23, origin GB, popularity 18.8509, votes 29, no fa poster. No sizes: the feed description carries no per-file size for this title — never guessed. Encoder Simba per task instruction (feed encoder field, trailing .simba token); generic encoder_of() would say YTS (7 Dogs precedent #14427)."
   },
@@ -7684,7 +7684,7 @@
    "imdb": "tt38984184",
    "year": 2026,
    "num": 15057,
-   "links": 3,
+   "links": 6,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36270,
    "identity_note": "Check-script resolved: TMDB 1606527 / tt38984184, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-10-22; origin IN; popularity 6.03, votes 8. Sizes from the feed حجم line (480 747 MB, 720 1.49 GB, 1080 2.48 GB, quality line in order). Teaser -> trailer key movie:1606527. Persian name چهارصد و هجده (feed description «نام پارسی»).. Encoder RezFlix from filename."
@@ -7717,7 +7717,7 @@
    "imdb": "tt37433759",
    "year": 2026,
    "num": 15061,
-   "links": 21,
+   "links": 42,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36276,
    "identity_note": "Check-script resolved: TMDB 294607 / tt37433759, years feed 2026 / TMDB 2026 / OMDb 2026; first_air_date 2026-12-01; origin GB, US; popularity 9.33, votes 2. Sizes from the feed حجم line (480 142 MB, 720 389 MB, 1080 648 MB, quality line in order). Teaser -> trailer key tv:294607. Season 1 has 7 episodes (TMDB); feed carries S01E01 only. Persian name ترینیتی (feed description «نام پارسی»).. Encoder ValaMovie from filename."
@@ -7805,8 +7805,8 @@
    "imdb": "tt34691287",
    "year": 2026,
    "num": 15145,
-   "links": 4,
-   "quality": "1080p x265,480p,720p,720p x265",
+   "links": 7,
+   "quality": "1080p,1080p x265,480p,720p,720p x265",
    "rezflix_id": 36291,
    "identity_note": "Check-script resolved: TMDB 1588626 / tt34691287, feed 2026, TMDB 2026, OMDb 2026. date 2026-12-02; origin ['US']; popularity 36.2944, votes 15; TMDB title 'In a Holidaze'. No Persian name and no sizes (feed description not fetched) — rows carry size_text '' / size_bytes None. 1 RezFlix links + 1 teaser."
   },
@@ -7838,7 +7838,7 @@
    "imdb": "tt16995302",
    "year": 2026,
    "num": 15148,
-   "links": 3,
+   "links": 8,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36294,
    "identity_note": "Check-script resolved: TMDB 1137888 / tt16995302, feed 2026, TMDB 2026, OMDb 2026. date 2026-12-02; origin ['US']; popularity 111.6445, votes 42; TMDB title 'The Man with the Bag'. No Persian name and no sizes (feed description not fetched) — rows carry size_text '' / size_bytes None. 3 RezFlix links + 1 teaser."
@@ -8135,7 +8135,7 @@
    "imdb": "tt36329495",
    "year": 2026,
    "num": 15352,
-   "links": 12,
+   "links": 15,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36317,
    "identity_note": "Check-script resolved: TMDB 287296 / tt36329495, years feed 2026 / TMDB 2026 / OMDb 2026; first_air 2026-11-14; origin GB; popularity 7.43, votes 7. S01E01 3 SoftSub links 480/720/1080 (feed حجم 205/568/904 MB per episode — series precedent: no sizes on episode rows). 1 teaser tv:287296. Encoder Film2Media from filename. BBC mini-series. Persian name عسل (feed description «نام پارسی»). + S01E02-E04 (9 links, 480/720/1080 each, Simba 1326; series precedent: no sizes on episode rows; teaser tv:287296 added as video_mp4)."
@@ -8179,8 +8179,8 @@
    "imdb": "tt48503221",
    "year": 2026,
    "num": 15358,
-   "links": 4,
-   "quality": "1080p,720p",
+   "links": 14,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36326,
    "identity_note": "Check-script resolved: TMDB 1519780 / tt48503221, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-12-04; origin CA/US; popularity 18.96, votes 5. 2 SoftSub links 720/1080 WEBRip (feed حجم 640 MB / 1.3 GB in quality order). 0 teasers. Encoder Simba (SoftSub.simba filenames). Animated family comedy. Persian name خاطرات یک بی عرضه تعطیلات کریسمس (feed description «نام پارسی»)."
   },
@@ -8399,8 +8399,8 @@
    "imdb": "tt47963072",
    "year": 2026,
    "num": 15402,
-   "links": 2,
-   "quality": "480p,720p",
+   "links": 8,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36328,
    "identity_note": "AGENT-CORRECTED identity: check script picked TMDB 314647 / tt42498501 — the WRONG work (Japanese GIFT, 2026-04-12, astrophysicist + wheelchair rugby, OMDb Country Japan). Correct work is the KOREAN series TMDB 302987 / tt47963072: ko, KR, first_air_date 2026-12-05, tvN, 12 eps, overview identical to the feed synopsis (baseball coach, Kim Woo Bin, directors Kim Kyu Tae / Ham Seung Hun). IMDb tt47963072 from Wikipedia's 'Gift at IMDb' external link, VERIFIED via OMDb (Title Gift, Year 2026-, Country South Korea, Language Korean, Genre Drama/Fantasy/Sport, Plot verbatim = TMDB overview, Actors Kim Woo-bin/Seo Eun-su/Seo Hyun-woo, Type series). TMDB external_ids for 302987 returns imdb_id null (TMDB lag for a title premiered today) — code is sourced + OMDb-confirmed, not fabricated. First aired TODAY 2026-12-05; origin KR; popularity 5.41, votes 0. 2 NoSub links S01E01 480/720 (BaroMovie); 1 teaser. Persian name موهبت. Persian name موهبت (feed description «نام پارسی»)."
   },
@@ -8443,8 +8443,8 @@
    "imdb": null,
    "year": 2026,
    "num": 15408,
-   "links": 9,
-   "quality": "480p,720p,1080p",
+   "links": 12,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36329,
    "identity_note": "Identity verified (Simba leg 0326): TMDB tv 261305 'Dao of the Bizarre Immortal', original_name Huo Wang (U+706B U+65FA), first air 2026-12-05, CN, Tencent Video, 18 eps planned, 1 season, genres Animation/Drama/Sci-Fi & Fantasy/Action & Adventure, vote 8.667 (3 votes), popularity 1.26. Overview hero Li Huowang matches Simba exactly. NO IMDb id exists (TMDB external_ids imdb_id null) — merged TMDB-only per user order 2026-12-06 (the identity decision), never fabricated. 9 SoftSub mkv S01E01-E03 x 480/720/1080 ([@AnimeGateOfficial], s1.dlserver1010.info); Simba shows no sizes and the host did not answer VM Range probes (000) — sizes not captured (series rows carry no sizes by precedent). Persian name Huo Wang (Simba)."
   },
@@ -8476,7 +8476,7 @@
    "imdb": "tt40657922",
    "year": 2026,
    "num": 15413,
-   "links": 6,
+   "links": 9,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36337,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1796104 / tt40657922, release 2026-10-29, US origin, vote_count 4, popularity 14.14. 3 SoftSub Film2Media WEB-DL mkv 480/720/1080 (sizes 456 MB / 850 MB / 1.7 GB from the feed حجم line, quality order); 1 teaser. Persian name امگا. Persian name امگا (feed description «نام پارسی»)."
@@ -8498,8 +8498,8 @@
    "imdb": "tt37232950",
    "year": 2026,
    "num": 15415,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 5,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36339,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1817736 / tt37232950, release 2026-11-27, US origin, vote_count 6, popularity 14.01. 2 SoftSub mkv 720p 590 MB + 1080p 1.3 GB (sizes from the feed حجم line); 1 teaser -> trailer key movie:1817736. Persian name دشر (feed نام پارسی)."
   },
@@ -8652,7 +8652,7 @@
    "imdb": "tt35866986",
    "year": 2026,
    "num": 15442,
-   "links": 8,
+   "links": 13,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 1080p 10bit x265,WEB-DL 480p,WEB-DL 720p,WEB-DL 720p 10bit x265",
    "rezflix_id": 36370,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1437511 / tt35866986, release 2026-11-10, US origin, vote_count 83, popularity 23.31. 3 SoftSub mkv 480p 646 MB + 720p 1 GB + 1080p 2.2 GB (sizes from the feed volume line); 1 teaser -> trailer key movie:1437511. Persian name چگونه از بانک سرقت کنید (feed Persian name)."
@@ -8784,7 +8784,7 @@
    "imdb": "tt42680840",
    "year": 2026,
    "num": 15471,
-   "links": 3,
+   "links": 6,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36376,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-04-17 'The Victors' / OMDb 2026 'Los Vencedores' dir Pablo Aparo all agree. TMDB 1661239 / tt42680840, release 2026-04-17, AR/GB origin, vote_count 3, popularity 1.209. 3 SoftSub mkv (480/720/1080, Film2Media/YIFY). Persian name in the feed description: 'برندگان'."
@@ -8883,7 +8883,7 @@
    "imdb": "tt41974622",
    "year": 2026,
    "num": 15481,
-   "links": 3,
+   "links": 6,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36390,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-10-11 / OMDb 2026 dir N/A all agree. TMDB 1768029 / tt41974622, 2026-10-11, US origin, vote_count 0, popularity 2.7938. Persian name in the feed description: 'استادان بزرگ'. 3 SoftSub mkv (480/720/1080, ZarFilm) + 1 teaser. Sizes from the feed حجم line in quality order (863 MB / 1.52 GB / 3.14 GB)."
@@ -8982,7 +8982,7 @@
    "imdb": "tt31614143",
    "year": 2026,
    "num": 15490,
-   "links": 6,
+   "links": 36,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36408,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-10 'The Murder of JonBenét Ramsey' / OMDb 2026 'The Murder of JonBenét Ramsey' all agree. TMDB 270596 / tt31614143, first aired 2026-12-10, origin US, vote_count 1, popularity 9.6862. 6 SoftSub mkv (S01E01+E02 x 480p/720p/1080p WEB-DL, Film2Media) + 1 teaser. Persian name in the feed description: 'قتل جان‌بنت رمزی' (not used in the H3 record — search row carries it)."
@@ -9004,8 +9004,8 @@
    "imdb": "tt21431604",
    "year": 2025,
    "num": 15492,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 5,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36412,
    "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025-12-25 'Handbook for Superheroes' / OMDb 2025 'Handbok för superhjältar' all agree. TMDB 1545652 / tt21431604, released 2025-12-25, origin NO/SE, vote_count 8, popularity 1.1471. 2 SoftSub mkv (720p/1080p Farsi.Subbed; 1 GB / 1.7 GB) + 1 teaser. Persian name in the feed description: 'دفترچه راهنمای ابرقهرمانان' (not used in the H3 record — search row carries it)."
   },
@@ -9081,7 +9081,7 @@
    "imdb": "tt6233882",
    "year": 2016,
    "num": 15499,
-   "links": 6,
+   "links": 12,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36422,
    "identity_note": "Identity verified (check script): feed 2016 / TMDB 2016-11-04 'Behind the Blue Door' / OMDb 2016 'Behind the Blue Door' all agree. TMDB 425722 / tt6233882, origin PL, votes 32, popularity 0.9084. 6 mkv: 480/720/1080 SoftSub Film2Media + 480/720/1080 Dubbed Film2Media; sizes 350/486/742 MB + 1.1/1.6/2.2 GB in feed order (the حجم line lists 6 volumes against 3 qualities — positional alignment). Persian name in the feed description: 'پشت در آبی' (not used in the H3 record — search row carries it)."
@@ -9147,8 +9147,8 @@
    "imdb": "tt44082819",
    "year": 2026,
    "num": 15505,
-   "links": 4,
-   "quality": "1080p,720p",
+   "links": 7,
+   "quality": "1080p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36431,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-10 Who the Hell Is Hamish / OMDb 2026– Who the Hell Is Hamish all agree. TMDB 331480 / tt44082819, first aired 2026-12-10, origin AU/US, vote_count 3, popularity 11.0843. 4 HardSub mp4 (S01E01-S01E02 x 720p/1080p, WEB-DL x264 HardSub 9Movie). Persian name in the feed description: 'هامیش دیگر چه کسی است' (not used in the H3 record — search row carries it)."
   },
@@ -9158,7 +9158,7 @@
    "imdb": "tt38807532",
    "year": 2026,
    "num": 15506,
-   "links": 3,
+   "links": 6,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36442,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-14 Batman: Knightfall Part 2: Knightquest / OMDb 2026 Batman Knightfall Part 2: Knightquest all agree. TMDB 1389765 / tt38807532, released 2026-12-14 (OMDb released 08 Dec 2026), origin US, vote_count 0, popularity 10.0791. 3 SoftSub mkv (480p/720p/1080p BluRay Farsi.Sub Film2Media; sizes 333 MB / 922 MB / 1.5 GB). Persian name in the feed description: 'بتمن سقوط شوالیه پارت دوم جست\\u200c و جوی شوالیه' (not used in the H3 record — search row carries it)."
@@ -9180,7 +9180,7 @@
    "imdb": "tt34890565",
    "year": 2026,
    "num": 15508,
-   "links": 3,
+   "links": 6,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36444,
    "identity_note": "Identity verified (check script): feed 2025 / TMDB 2026-07-24 Haunted Heist / OMDb 2026 Haunted Heist all agree (year 2026 per TMDB/OMDb). TMDB 1384040 / tt34890565, released 2026-07-24, origin US, vote_count 7, popularity 1.7906. 3 SoftSub mkv (480p/720p/1080p; sizes 304 MB / 664 MB / 1.76 GB). Persian name in the feed description: 'سرقت تسخیر شده' (search row only)."
@@ -9235,7 +9235,7 @@
    "imdb": "tt37593192",
    "year": 2026,
    "num": 15513,
-   "links": 3,
+   "links": 8,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36449,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-11 Bad Day / OMDb 2026 Bad Day all agree. TMDB 1515392 / tt37593192, released 2026-12-11, origin US, vote_count 14, popularity 8.4007. 3 SoftSub mkv (480p Pahe / 720p+1080p YIFY, Film2Media; sizes 450 MB / 940 MB / 2 GB). Persian name in the feed description: 'روز بد' (search row only)."
@@ -9246,7 +9246,7 @@
    "imdb": "tt27672817",
    "year": 2026,
    "num": 15514,
-   "links": 3,
+   "links": 6,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36450,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-07-01 In Waves / OMDb 2026 In Waves all agree. TMDB 947502 / tt27672817, released 2026-07-01, origin FR, vote_count 41, popularity 4.0191. 3 SoftSub mkv (720p/1080p YIFY + 480p ZarFilm; sizes 461 MB / 834 MB / 1.7 GB; feed quality order 720/1080/480 matches source order). Persian name in the feed description: 'در امواج' (search row only)."
@@ -9257,8 +9257,8 @@
    "imdb": "tt38973703",
    "year": 2026,
    "num": 15515,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 5,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36452,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-11 Proxies / OMDb 2026 En nombre de otro (Spanish original title; TMDB original_title agrees) all agree. TMDB 1623160 / tt38973703, released 2026-12-11, origin ES, vote_count 0, popularity 2.8539. 2 SoftSub mkv (720p/1080p YIFY, Film2Media; sizes 1.1 GB / 2.4 GB). Persian name in the feed description: 'پراکسی\\u200c ها' (search row only)."
   },
@@ -9323,8 +9323,8 @@
    "imdb": "tt42690877",
    "year": 2026,
    "num": 15521,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 5,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36454,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-11-01 Death Before Dawn / OMDb 2026 Death Before Dawn (dir Matthew Garvin) all agree. TMDB 1873338 / tt42690877, released 2026-11-01, origin US, vote_count 2, popularity 4.1077. 2 links (1080p,720p; Film2Media). Persian name in the feed description: 'مرگ قبل از سپیده دم' (search row only)."
   },
@@ -9356,7 +9356,7 @@
    "imdb": "tt36462227",
    "year": 2025,
    "num": 15524,
-   "links": 3,
+   "links": 6,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36474,
    "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025-05-05 Britain and the Blitz / OMDb 2025 Britain and the Blitz (dir Ella Wright) all agree. TMDB 1462776 / tt36462227, released 2025-05-05, origin GB, vote_count 30, popularity 1.3682. 3 links (1080p,480p,720p; Film2Media,ZarFilm). Persian name in the feed description: 'بریتانیا و بلیتس' (search row only)."
@@ -9415,6 +9415,83 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36435,
    "identity_note": "Identity verified (check script): feed 2013 / TMDB 2013-04-07 Star Blazers: Space Battleship Yamato 2199 / OMDb 2012–2013 Space Battleship Yamato 2199 (dir N/A) all agree. TMDB 45844 / tt2496120, released 2013-04-07, origin JP, vote_count 64, popularity 25.0656. 180 links (1080p,480p,720p; RezFlix). Persian name in the feed description: 'جارچی ستارگان: سفینه فضایی یاماتو 2199' (search row only)."
+  },
+  {
+   "title": "The Odyssey The Making of an Epic",
+   "tmdb": 1731494,
+   "imdb": "tt43677301",
+   "year": 2026,
+   "num": 15577,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36482,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-07-14 The Odyssey: The Making of an Epic / OMDb 2026 The Odyssey: The Making of an Epic (dir N/A) all agree. TMDB 1731494 / tt43677301, released 2026-07-14, origin US, vote_count 21, popularity 3.0872. 3 links (1080p,480p,720p; RezFlix). Persian name in the feed description: 'ادیسه شکل\\u200cگیری یک حماسه' (search row only)."
+  },
+  {
+   "title": "Sing Holiday Dance Off",
+   "tmdb": 1866031,
+   "imdb": "tt53142050",
+   "year": 2026,
+   "num": 15578,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36483,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-09 Sing: Holiday Dance-Off / OMDb 2026 Sing: Holiday Dance-Off (dir Garth Jennings) all agree. TMDB 1866031 / tt53142050, released 2026-12-09, origin US, vote_count 11, popularity 9.8491. 3 links (1080p,480p,720p; RezFlix). Persian name in the feed description: 'رقابت رقص تعطیلات با آواز' (search row only)."
+  },
+  {
+   "title": "A Light That Never Goes Out",
+   "tmdb": 1304527,
+   "imdb": "tt28865633",
+   "year": 2025,
+   "num": 15579,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36484,
+   "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025-09-12 A Light That Never Goes Out / OMDb 2025 A Light That Never Goes Out (dir Lauri-Matti Parppei) all agree. TMDB 1304527 / tt28865633, released 2025-09-12, origin FI, vote_count 11, popularity 1.8833. 3 links (1080p,480p,720p; RezFlix). Persian name in the feed description: 'نوری که هرگز خاموش نمی\\u200cشود' (search row only)."
+  },
+  {
+   "title": "Daniel and the Fiery Furnace",
+   "tmdb": 1706702,
+   "imdb": "tt37542993",
+   "year": 2026,
+   "num": 15580,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36486,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-09-18 Daniel and the Fiery Furnace / OMDb 2026 Daniel (dir Daniel Kooman, Matthew Kooman) all agree. TMDB 1706702 / tt37542993, released 2026-09-18, origin US/CA, vote_count 7, popularity 7.8239. 3 links (1080p,480p,720p; RezFlix). Persian name in the feed description: 'دانیال و کوره آتشین' (search row only)."
+  },
+  {
+   "title": "Vampire Esq",
+   "tmdb": 1822732,
+   "imdb": "tt35251928",
+   "year": 2026,
+   "num": 15581,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36487,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-10-01 Vampire, Esq. / OMDb 2026 Vampire Esq (dir Colin Patrick Ryan) all agree. TMDB 1822732 / tt35251928, released 2026-10-01, origin US, vote_count 1, popularity 2.1428. 3 links (1080p,480p,720p; RezFlix). Persian name in the feed description: 'خفاش طلاق' (search row only)."
+  },
+  {
+   "title": "The Holiday Spark",
+   "tmdb": 1796880,
+   "imdb": "tt41611921",
+   "year": 2026,
+   "num": 15582,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36488,
+   "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-11-02 The Holiday Spark / OMDb 2026 The Holiday Spark (dir Rhonda Baraka) all agree. TMDB 1796880 / tt41611921, released 2026-11-02, origin US, vote_count 5, popularity 1.4799. 3 links (1080p,480p,720p; RezFlix). Persian name in the feed description: 'جرقه تعطیلات' (search row only)."
+  },
+  {
+   "title": "Sunny",
+   "tmdb": 77117,
+   "imdb": "tt1937339",
+   "year": 2011,
+   "num": 15583,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36489,
+   "identity_note": "Identity verified (check script): feed 2011 / TMDB 2011-05-04 Sunny / OMDb 2011 Sunny (dir Kang Hyoung-chul) all agree. TMDB 77117 / tt1937339, released 2011-05-04, origin KR, vote_count 203, popularity 2.7207. 3 links (1080p,480p,720p; RezFlix). Persian name in the feed description: 'آفتابی' (search row only)."
   }
  ],
  "trailer_keys_added": [
@@ -9595,7 +9672,12 @@
   "movie:1724637",
   "movie:1873338",
   "movie:1709391",
-  "movie:1462776"
+  "movie:1462776",
+  "movie:1304527",
+  "movie:1706702",
+  "movie:1822732",
+  "movie:1796880",
+  "movie:77117"
  ],
  "queued_titles": [
   {
@@ -10239,6 +10321,370 @@
     "1080p": 3,
     "480p": 3,
     "720p": 3
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 13740,
+   "title": "Last Shot",
+   "imdb": "tt15426712",
+   "links_before": 5,
+   "links_after": 8,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 13747,
+   "title": "You Can See Everything",
+   "imdb": "tt45368240",
+   "links_before": 17,
+   "links_after": 22,
+   "added_quality": {
+    "1080p": 2,
+    "480p": 1,
+    "720p": 2
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 14380,
+   "title": "Fleak",
+   "imdb": "tt14813764",
+   "links_before": 2,
+   "links_after": 5,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 14458,
+   "title": "Ghosts: The Possession of Button House",
+   "imdb": "tt40311603",
+   "links_before": 2,
+   "links_after": 5,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15057,
+   "title": "418",
+   "imdb": "tt38984184",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15061,
+   "title": "Trinity",
+   "imdb": "tt37433759",
+   "links_before": 21,
+   "links_after": 42,
+   "added_quality": {
+    "1080p": 7,
+    "480p": 7,
+    "720p": 7
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15145,
+   "title": "In a Holidaze",
+   "imdb": "tt34691287",
+   "links_before": 4,
+   "links_after": 7,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15148,
+   "title": "The Man with the Bag",
+   "imdb": "tt16995302",
+   "links_before": 3,
+   "links_after": 8,
+   "added_quality": {
+    "1080p": 2,
+    "480p": 1,
+    "720p": 2
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15352,
+   "title": "Honey",
+   "imdb": "tt36329495",
+   "links_before": 12,
+   "links_after": 15,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15358,
+   "title": "Diary of a Wimpy Kid Christmas The Getaway",
+   "imdb": "tt48503221",
+   "links_before": 4,
+   "links_after": 14,
+   "added_quality": {
+    "1080p": 4,
+    "480p": 2,
+    "720p": 4
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15402,
+   "title": "Gift",
+   "imdb": "tt47963072",
+   "links_before": 2,
+   "links_after": 8,
+   "added_quality": {
+    "1080p": 2,
+    "480p": 2,
+    "720p": 2
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15408,
+   "title": "Huo Wang",
+   "imdb": null,
+   "links_before": 9,
+   "links_after": 12,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15413,
+   "title": "Omega",
+   "imdb": "tt40657922",
+   "links_before": 6,
+   "links_after": 9,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15415,
+   "title": "Dasher",
+   "imdb": "tt37232950",
+   "links_before": 2,
+   "links_after": 5,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15442,
+   "title": "How to Rob a Bank",
+   "imdb": "tt35866986",
+   "links_before": 8,
+   "links_after": 13,
+   "added_quality": {
+    "1080p": 2,
+    "480p": 1,
+    "720p": 2
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15471,
+   "title": "Los Vencedores",
+   "imdb": "tt42680840",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15481,
+   "title": "Grandmasters",
+   "imdb": "tt41974622",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15490,
+   "title": "The Murder of JonBenet Ramsey",
+   "imdb": "tt31614143",
+   "links_before": 6,
+   "links_after": 36,
+   "added_quality": {
+    "1080p": 12,
+    "480p": 6,
+    "720p": 12
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15492,
+   "title": "Handbook for Superheroes",
+   "imdb": "tt21431604",
+   "links_before": 2,
+   "links_after": 5,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15499,
+   "title": "Behind the Blue Door",
+   "imdb": "tt6233882",
+   "links_before": 6,
+   "links_after": 12,
+   "added_quality": {
+    "1080p": 2,
+    "480p": 2,
+    "720p": 2
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15505,
+   "title": "Who the Hell Is Hamish",
+   "imdb": "tt44082819",
+   "links_before": 4,
+   "links_after": 7,
+   "added_quality": {
+    "WEB-DL 1080p": 1,
+    "WEB-DL 480p": 1,
+    "WEB-DL 720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15506,
+   "title": "Batman Knightfall Part 2 Knightquest",
+   "imdb": "tt38807532",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15508,
+   "title": "Haunted Heist",
+   "imdb": "tt34890565",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15513,
+   "title": "Bad Day",
+   "imdb": "tt37593192",
+   "links_before": 3,
+   "links_after": 8,
+   "added_quality": {
+    "1080p": 2,
+    "480p": 1,
+    "720p": 2
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15514,
+   "title": "In Waves",
+   "imdb": "tt27672817",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15515,
+   "title": "Proxies",
+   "imdb": "tt38973703",
+   "links_before": 2,
+   "links_after": 5,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15521,
+   "title": "Death Before Dawn",
+   "imdb": "tt42690877",
+   "links_before": 2,
+   "links_after": 5,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 15524,
+   "title": "Britain and the Blitz",
+   "imdb": "tt36462227",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
    },
    "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
   }
