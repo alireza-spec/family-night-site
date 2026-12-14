@@ -644526,6 +644526,51 @@
   },
   "year": 2026
  },
+ "tt32604313": {
+  "imdb": "tt32604313",
+  "num": 15586,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "9Movie",
+    "episode": "S01E01",
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Sklif/fasl1720/Sklif.S01E01.720p.WEB-DL.x264.HardSub.9Movie.mp4",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "9Movie",
+    "episode": "S01E01",
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Sklif/fasl11080/Sklif.S01E01.1080p.WEB-DL.x264.HardSub.9Movie.mp4",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Sklif",
+  "tmdb_key": "tv:307454",
+  "type": "series",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2025
+ },
  "tt32750414": {
   "imdb": "tt32750414",
   "num": 14428,
@@ -658436,6 +658481,65 @@
   "title": "Fatherland",
   "tmdb_key": "movie:1437696",
   "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
+ "tt37350966": {
+  "imdb": "tt37350966",
+  "num": 15585,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "ValaMovie",
+    "episode": "S01E01",
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/The%20Reluctant%20Vampire/fasl1480/The.Reluctant.Vampire.S01E01.480p.WEB-DL.ValaMovie.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ValaMovie",
+    "episode": "S01E01",
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/The%20Reluctant%20Vampire/fasl1720/The.Reluctant.Vampire.S01E01.720p.WEB-DL.ValaMovie.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "ValaMovie",
+    "episode": "S01E01",
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/The%20Reluctant%20Vampire/fasl11080/The.Reluctant.Vampire.S01E01.1080p.WEB-DL.ValaMovie.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "The Reluctant Vampire",
+  "tmdb_key": "tv:292111",
+  "type": "series",
   "video_mp4": {
    "is_trailer": false,
    "size_bytes": null,
