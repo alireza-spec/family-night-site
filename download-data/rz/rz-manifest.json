@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15600,
- "live_base_head": "88dc73ff3f1afea0adbbbde3acb8edd1b9fbb223 (run 20261215T195747Z)",
- "generated": "2026-12-15 (RezFlix run 20261215T195747Z - 1 new RZ titles (#15600, 16 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
+ "end_num": 15602,
+ "live_base_head": "c9cf81704eb6cfb14cf971c9dd4ecfc2bcf990aa (app-titles audit merge fix 2026-12-16)",
+ "generated": "2026-12-16 (app-titles audit merge fix - 1 new RZ title (#15602 Secret Soldier, 3 links, retitle exception); drift repairs 2)",
  "counts": {
-  "total_titles": 863,
-  "movies": 214,
+  "total_titles": 864,
+  "movies": 215,
   "series": 649,
-  "total_links": 49504,
+  "total_links": 49525,
   "by_year": {
    "2024": 7,
-   "2026": 141,
+   "2026": 142,
    "2023": 13,
    "2025": 30,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5130,
+   "1080p": 5137,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16073,
+   "480p": 16080,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 23228,
+   "720p": 23235,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -6804,7 +6804,7 @@
    "imdb": "tt41278592",
    "year": 2026,
    "num": 13912,
-   "links": 63,
+   "links": 72,
    "quality": "1080p,480p,720p",
    "rezflix_id": 33719,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt41278592). Persian name رودخانه سرخ (feed description, verified vs synopsis). Series: single episodes, SoftSub, no per-episode sizes (RZ series precedent). TMDB /videos: none — no trailer anywhere."
@@ -6815,7 +6815,7 @@
    "imdb": "tt39390769",
    "year": 2026,
    "num": 13913,
-   "links": 21,
+   "links": 30,
    "quality": "1080p,480p,720p",
    "rezflix_id": 35382,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt39390769). Persian name دارک ماشین انیمیشن (feed description, verified vs synopsis). Series: single episodes, SoftSub, no per-episode sizes (RZ series precedent). TMDB /videos: none — no trailer anywhere."
@@ -9602,6 +9602,17 @@
    "quality": "480p,720p",
    "rezflix_id": 36480,
    "identity_note": "Identity verified: feed 2019 / TMDB 2019-10-14 Dublin Murders / OMDb 2019 Dublin Murders (dir N/A) agree. TMDB 93481 / tt7768192, origin GB, votes 144, popularity 4.9651. 16 links (480p,720p; RezFlix). Persian: 'قتل های دوبلین' (feed description)."
+  },
+  {
+   "title": "Secret Soldier",
+   "tmdb": 1772558,
+   "imdb": "tt37563690",
+   "year": 2026,
+   "num": 15602,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36485,
+   "identity_note": "Identity: RETITLE EXCEPTION documented (audit-c 2026-12-16). TMDB 1772558 'Secret Soldier' 2026-09-18, te, IN, dir Akki Viswanadha Reddy, imdb tt37563690. OMDb same IMDb id still stale 'China Piece' 2025 (same director/cast/plot) — film renamed China Piece -> Secret Soldier after CBFC objection, released 2026. Merged as Secret Soldier 2026, never China Piece. 3 links (480p,720p,1080p SoftSub mkv; RezFlix). Persian: 'سرباز مخفی' (feed description). No trailer (source trailer http only, https rule)."
   }
  ],
  "trailer_keys_added": [
@@ -10955,6 +10966,32 @@
    "added_quality": {
     "480p": 5,
     "720p": 5
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 13912,
+   "title": "Red River",
+   "imdb": "tt41278592",
+   "links_before": 63,
+   "links_after": 72,
+   "added_quality": {
+    "1080p": 3,
+    "480p": 3,
+    "720p": 3
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 13913,
+   "title": "Dark Machine the Animation",
+   "imdb": "tt39390769",
+   "links_before": 21,
+   "links_after": 30,
+   "added_quality": {
+    "1080p": 3,
+    "480p": 3,
+    "720p": 3
    },
    "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
   }
