@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15598,
- "live_base_head": "e8f28fddebdb026e2038b6690b4fca9e5e49abba (run 20261215T162957Z)",
- "generated": "2026-12-15 (RezFlix run 20261215T162957Z - 1 new RZ titles (#15598, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15599,
+ "live_base_head": "53f4f7967fd13a738e5981302a453833a4ebab42 (run 20261215T175221Z)",
+ "generated": "2026-12-15 (RezFlix run 20261215T175221Z - 1 new RZ titles (#15599, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 861,
-  "movies": 213,
+  "total_titles": 862,
+  "movies": 214,
   "series": 648,
-  "total_links": 49428,
+  "total_links": 49431,
   "by_year": {
    "2024": 7,
-   "2026": 140,
+   "2026": 141,
    "2023": 13,
    "2025": 30,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5126,
+   "1080p": 5127,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16037,
+   "480p": 16038,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 23192,
+   "720p": 23193,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -9580,6 +9580,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36507,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-09-17 Thomas & Friends: Really Helpful Engines / OMDb 2026 Really Helpful Engines (dir N/A) agree. TMDB 1764166 / tt41007422, origin US/IE/GB, votes 10, popularity 1.1185. 3 links (1080p,480p,720p; RezFlix). Persian: 'داستان\\u200cهای راه\\u200cآهن توماس و دوستان' (feed description)."
+  },
+  {
+   "title": "Mouse",
+   "tmdb": 1241052,
+   "imdb": "tt13652154",
+   "year": 2026,
+   "num": 15599,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36509,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-06 Mouse / OMDb 2026 Mouse (dir Kelly O&apos;Sullivan, Alex Thompson) agree. TMDB 1241052 / tt13652154, origin US, votes 3, popularity 3.022. 3 links (1080p,480p,720p; ValaMovie). Persian: 'موش' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -9770,7 +9781,8 @@
   "movie:1715686",
   "tv:334379",
   "movie:25638",
-  "movie:1461490"
+  "movie:1461490",
+  "movie:1241052"
  ],
  "queued_titles": [
   {
