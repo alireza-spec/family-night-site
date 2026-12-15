@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 305276,
+ "joined": 305809,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1089,
  "mp4_total": 10727,
@@ -15,8 +15,8 @@
    "part": 0
   },
   {
-   "bytes": 9474101,
-   "entries": 2196,
+   "bytes": 9479937,
+   "entries": 2195,
    "file": "play-index-part-1.json",
    "part": 1
   },
@@ -33,13 +33,13 @@
    "part": 3
   },
   {
-   "bytes": 9653733,
+   "bytes": 9655089,
    "entries": 1595,
    "file": "play-index-part-4.json",
    "part": 4
   },
   {
-   "bytes": 9485811,
+   "bytes": 9492036,
    "entries": 128,
    "file": "play-index-part-5.json",
    "part": 5
@@ -63,7 +63,7 @@
    "part": 8
   },
   {
-   "bytes": 9039715,
+   "bytes": 9047253,
    "entries": 168,
    "file": "play-index-part-9.json",
    "part": 9
@@ -105,14 +105,14 @@
    "part": 15
   },
   {
-   "bytes": 7313954,
+   "bytes": 7322856,
    "entries": 738,
    "file": "play-index-part-16.json",
    "part": 16
   },
   {
-   "bytes": 1988096,
-   "entries": 53,
+   "bytes": 1989732,
+   "entries": 54,
    "file": "play-index-part-17.json",
    "part": 17
   },
@@ -129,7 +129,7 @@
    "part": "mbm"
   },
   {
-   "bytes": 13296001,
+   "bytes": 13300348,
    "entries": 1728,
    "file": "dn/play-index-dn.json",
    "part": "dn"
@@ -141,7 +141,7 @@
    "part": "srm"
   },
   {
-   "bytes": 1619334,
+   "bytes": 1643396,
    "entries": 86,
    "file": "sm/play-index-sm.json",
    "part": "sm"
@@ -165,7 +165,7 @@
    "part": "fh"
   },
   {
-   "bytes": 20353567,
+   "bytes": 20520463,
    "entries": 857,
    "file": "rz/play-index-rz.json",
    "part": "rz"
@@ -178,6 +178,6 @@
   }
  ],
  "total_entries": 15200,
- "total_play_entries": 311638,
+ "total_play_entries": 312171,
  "unjoined": 3824
 }
