@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15599,
- "live_base_head": "53f4f7967fd13a738e5981302a453833a4ebab42 (run 20261215T175221Z)",
- "generated": "2026-12-15 (RezFlix run 20261215T175221Z - 1 new RZ titles (#15599, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15600,
+ "live_base_head": "88dc73ff3f1afea0adbbbde3acb8edd1b9fbb223 (run 20261215T195747Z)",
+ "generated": "2026-12-15 (RezFlix run 20261215T195747Z - 1 new RZ titles (#15600, 16 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
  "counts": {
-  "total_titles": 862,
+  "total_titles": 863,
   "movies": 214,
-  "series": 648,
-  "total_links": 49431,
+  "series": 649,
+  "total_links": 49504,
   "by_year": {
    "2024": 7,
    "2026": 141,
@@ -58,7 +58,7 @@
    "1995": 10,
    "1999": 12,
    "2000": 13,
-   "2019": 9,
+   "2019": 10,
    "2018": 5,
    "2021": 9,
    "2011": 3,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5127,
+   "1080p": 5130,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16038,
+   "480p": 16073,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 23193,
+   "720p": 23228,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -6793,7 +6793,7 @@
    "imdb": "tt35769369",
    "year": 2025,
    "num": 13911,
-   "links": 60,
+   "links": 69,
    "quality": "1080p,480p,720p",
    "rezflix_id": 30986,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2025, TMDB 2025, tt35769369). Persian name چیتوسه توی بطری رامونه است (feed description, verified vs synopsis). Series: single episodes, SoftSub, no per-episode sizes (RZ series precedent). RezFlix «فصل دوم» is cour 2 of TMDB S1: mapped to S01E14–E20 (13+7=20 aired-to-date, last_air 2026-11-17). S2 E02/E06 720p file sits in a 480 folder (uploader misfile; sources listed 480/720/1080 in order in all 20 episodes; host size check impossible from VM). TMDB YouTube trailer ahnbKqceZ-A (Official Trailer [Subtitled]) — site serves via the YouTube fallback; NOT added to dn-trailer-index (direct-mp4 only)."
@@ -8597,7 +8597,7 @@
    "imdb": "tt38277657",
    "year": 2026,
    "num": 15426,
-   "links": 14,
+   "links": 52,
    "quality": "480p,720p",
    "rezflix_id": 36320,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB tv 304083 / tt38277657, first aired 2026-12-03, CN origin, vote_count 1, popularity 10.41. 14 NoSub mkv links S01E01-E07 x 480p/720p (220/350 MB per episode, sizes from the feed حجم lines); 0 teasers. Persian name در لحظه زندگی کن (feed نام پارسی سریال). Section NoSub per the filename-primary rule (no subtitle marker in any filename); the 1Softsub URL folder + 'فصل اول 720 زیرنویس' season title are noted for the subtitle queue, not filename evidence."
@@ -9312,7 +9312,7 @@
    "imdb": "tt2374683",
    "year": 2011,
    "num": 15520,
-   "links": 100,
+   "links": 110,
    "quality": "480p,720p",
    "rezflix_id": 36428,
    "identity_note": "Identity verified (check script): feed 2011 / TMDB 2011-11-17 Empresses in the Palace / OMDb 2011–2012 Empresses in the Palace (dir N/A) all agree. TMDB 50878 / tt2374683, released 2011-11-17, origin CN, vote_count 82, popularity 24.7126. 100 links (480p,720p; RezFlix). Persian name in the feed description: 'ملکه های قصر' (search row only)."
@@ -9591,6 +9591,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36509,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-06 Mouse / OMDb 2026 Mouse (dir Kelly O&apos;Sullivan, Alex Thompson) agree. TMDB 1241052 / tt13652154, origin US, votes 3, popularity 3.022. 3 links (1080p,480p,720p; ValaMovie). Persian: 'موش' (feed description)."
+  },
+  {
+   "title": "Dublin Murders",
+   "tmdb": 93481,
+   "imdb": "tt7768192",
+   "year": 2019,
+   "num": 15600,
+   "links": 16,
+   "quality": "480p,720p",
+   "rezflix_id": 36480,
+   "identity_note": "Identity verified: feed 2019 / TMDB 2019-10-14 Dublin Murders / OMDb 2019 Dublin Murders (dir N/A) agree. TMDB 93481 / tt7768192, origin GB, votes 144, popularity 4.9651. 16 links (480p,720p; RezFlix). Persian: 'قتل های دوبلین' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10907,6 +10918,43 @@
     "WEB-DL 1080p": 2,
     "WEB-DL 480p": 2,
     "WEB-DL 720p": 2
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 13911,
+   "title": "Chitose Is in the Ramune Bottle",
+   "imdb": "tt35769369",
+   "links_before": 60,
+   "links_after": 69,
+   "added_quality": {
+    "1080p": 3,
+    "480p": 3,
+    "720p": 3
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15426,
+   "title": "Live in This Moment",
+   "imdb": "tt38277657",
+   "links_before": 14,
+   "links_after": 52,
+   "added_quality": {
+    "480p": 19,
+    "720p": 19
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15520,
+   "title": "Empresses in the Palace",
+   "imdb": "tt2374683",
+   "links_before": 100,
+   "links_after": 110,
+   "added_quality": {
+    "480p": 5,
+    "720p": 5
    },
    "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
   }
