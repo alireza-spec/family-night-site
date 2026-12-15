@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15591,
- "live_base_head": "c755da8399412d27669997e5c5fc523a628fbc2f (hourly run 20261214T223107Z; H3 max verified from live files)",
- "generated": "2026-12-15 (RezFlix hourly run 20261214T223107Z - merge of 1 new RZ title (#15591, 6 links); completion Mickeys Home Alone part-17 #15548 +2 SoftSub; 2 trailer keys (movie:1715686, tv:334379); no manifest drift)",
+ "end_num": 15597,
+ "live_base_head": "47b0d8ec99dd3fa5eb887e93f70a231fcef994a4 (run 20261215T145745Z)",
+ "generated": "2026-12-15 (RezFlix run 20261215T145745Z - 2 new RZ titles (#15596,#15597, 6 links); 5 completions (+15, CAM removed 6); trailers below; drift repairs 8)",
  "counts": {
-  "total_titles": 858,
-  "movies": 210,
+  "total_titles": 860,
+  "movies": 212,
   "series": 648,
-  "total_links": 49003,
+  "total_links": 49425,
   "by_year": {
    "2024": 7,
    "2026": 139,
@@ -51,7 +51,7 @@
    "1993": 8,
    "1994": 11,
    "2020": 12,
-   "2007": 54,
+   "2007": 55,
    "2017": 7,
    "1997": 7,
    "1996": 15,
@@ -69,7 +69,7 @@
    "2004": 25,
    "2005": 40,
    "2006": 55,
-   "2013": 6,
+   "2013": 7,
    "2009": 58,
    "2010": 2,
    "1957": 1,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 4966,
+   "1080p": 5125,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 15921,
+   "480p": 16036,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 23075,
+   "720p": 23191,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -98,11 +98,11 @@
    "Cam 1080p": 1,
    "HDCAM 1080p": 1,
    "HDCAM 720p": 1,
-   "WEB-DL 1080p": 122,
+   "WEB-DL 1080p": 134,
    "WEB-DL 1080p 10bit x265": 19,
    "WEB-DL 1080p x265": 2,
-   "WEB-DL 480p": 58,
-   "WEB-DL 720p": 123,
+   "WEB-DL 480p": 66,
+   "WEB-DL 720p": 135,
    "WEB-DL 720p 10bit x265": 21,
    "WEB-DL 720p x265": 1,
    "نامشخص": 2586,
@@ -182,7 +182,7 @@
    "imdb": "tt35410859",
    "year": 2026,
    "num": 12566,
-   "links": 14,
+   "links": 22,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
@@ -1458,8 +1458,8 @@
    "imdb": "tt0103369",
    "year": 1992,
    "num": 12964,
-   "links": 89,
-   "quality": "480p,720p",
+   "links": 462,
+   "quality": "1080p,480p,720p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
   },
@@ -6606,7 +6606,7 @@
    "imdb": "tt50164002",
    "year": 2026,
    "num": 13511,
-   "links": 26,
+   "links": 32,
    "quality": " 1080p, 480p, 720p, WEB-DL 1080p, WEB-DL 480p, WEB-DL 720p,540p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36139,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt50164002). Persian name جایگزین (feed)."
@@ -7706,7 +7706,7 @@
    "imdb": "tt37304295",
    "year": 2026,
    "num": 15060,
-   "links": 3,
+   "links": 6,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36275,
    "identity_note": "Check-script resolved: TMDB 1437696 / tt37304295, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-06-19; origin PL; popularity 6.71, votes 85. Sizes from the feed حجم line (480 343 MB, 720 950 MB, 1080 1.5 GB, quality line in order). Teaser -> trailer key movie:1437696. Persian name میهن (feed description «نام پارسی»).. Encoder Film2Media from filename."
@@ -7871,8 +7871,8 @@
    "imdb": "tt36475261",
    "year": 2026,
    "num": 15151,
-   "links": 30,
-   "quality": "1080p,480p,720p,WEB-DL 1080p 10bit x265,WEB-DL 720p 10bit x265",
+   "links": 35,
+   "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 1080p 10bit x265,WEB-DL 480p,WEB-DL 720p,WEB-DL 720p 10bit x265",
    "rezflix_id": 36303,
    "identity_note": "Check-script resolved: TMDB 288672 / tt36475261, feed 2026, TMDB 2026, OMDb 2026. date 2026-12-03; origin ['GB']; popularity 10.6448, votes 1; TMDB title 'Pride and Prejudice'. No Persian name and no sizes (feed description not fetched) — rows carry size_text '' / size_bytes None. 3 RezFlix links + 1 teaser."
   },
@@ -8608,7 +8608,7 @@
    "imdb": "tt38781281",
    "year": 2026,
    "num": 15427,
-   "links": 6,
+   "links": 14,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36358,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB tv 305487 / tt38781281, first aired 2026-11-13, ES origin, vote_count 6, popularity 6.5258. 6 SoftSub mkv links S01E01-E02 x 480p/720p/1080p (sizes are ranges across episodes per the feed حجم lines, so size_bytes null); 0 teasers. Persian name هزارتوی پروانه ها (feed نام پارسی سریال). Section SoftSub per the filename-primary rule (filenames carry '.SoftSub.')."
@@ -8718,8 +8718,8 @@
    "imdb": "tt10098420",
    "year": 2026,
    "num": 15448,
-   "links": 3,
-   "quality": "1080p,480p,720p",
+   "links": 10,
+   "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36374,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1697911 / tt10098420, release 2026-11-05, US origin, vote_count 15, popularity 12.1699. 3 SoftSub mkv 480p 541 MB + 720p 1.4 GB + 1080p 2.4 GB (Film2Media) (sizes from the feed volume line); 1 teaser -> trailer key movie:1697911. Persian name پسرک طبل‌زن (feed Persian name)."
   },
@@ -9147,7 +9147,7 @@
    "imdb": "tt44082819",
    "year": 2026,
    "num": 15505,
-   "links": 7,
+   "links": 13,
    "quality": "1080p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36431,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-10 Who the Hell Is Hamish / OMDb 2026– Who the Hell Is Hamish all agree. TMDB 331480 / tt44082819, first aired 2026-12-10, origin AU/US, vote_count 3, popularity 11.0843. 4 HardSub mp4 (S01E01-S01E02 x 720p/1080p, WEB-DL x264 HardSub 9Movie). Persian name in the feed description: 'هامیش دیگر چه کسی است' (not used in the H3 record — search row carries it)."
@@ -9547,6 +9547,28 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36496,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-03 Empress of Flames / OMDb 2026– Empress of Flames (dir N/A) all agree. TMDB 334379 / tt39749939, released 2026-12-03, origin TH, vote_count 6, popularity 12.0272. 6 links (1080p,480p,720p; Film2Media). Persian name in the feed description: 'ملکه\\u200cی شعله\\u200cها' (search row only)."
+  },
+  {
+   "title": "Marvel One Shot Agent Carter",
+   "tmdb": 211387,
+   "imdb": "tt3067038",
+   "year": 2013,
+   "num": 15596,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36497,
+   "identity_note": "Identity verified: feed 2013 / TMDB 2013-10-04 Marvel One-Shot: Agent Carter / OMDb 2013 Marvel One-Shot: Agent Carter (dir Louis D'Esposito) agree. TMDB 211387 / tt3067038, origin US, votes 980, popularity 4.05. 3 links (1080p,480p,720p; ZarFilm). Persian: 'مارول یک حمله مامور کارتر' (feed description)."
+  },
+  {
+   "title": "Laaga Chunari Mein Daag Journey of a Woman",
+   "tmdb": 25638,
+   "imdb": "tt0985636",
+   "year": 2007,
+   "num": 15597,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36499,
+   "identity_note": "Identity verified: feed 2007 / TMDB 2007-10-12 Laaga Chunari Mein Daag / OMDb 2007 Laaga Chunari Mein Daag: Journey of a Woman (dir Pradeep Sarkar) agree. TMDB 25638 / tt0985636, origin IN, votes 43, popularity 0.8518. 3 links (1080p,480p,720p; Baharatmovie). Persian: 'روبنده\\u200cام رنگی شده' (feed Persian name was wrong/copied; corrected from fa.wikipedia)."
   }
  ],
  "trailer_keys_added": [
@@ -9735,7 +9757,9 @@
   "movie:77117",
   "tv:292111",
   "movie:1715686",
-  "tv:334379"
+  "tv:334379",
+  "movie:25638",
+  "movie:1461490"
  ],
  "queued_titles": [
   {
@@ -10758,6 +10782,110 @@
     "WEB-DL 720p": 1
    },
    "note": "sources-check encode completion added rows to the RZ part + play index without updating rz-manifest.json; repaired from the live part diff (H3==play) with quality attribution from the live play rows"
+  },
+  {
+   "num": 12566,
+   "title": "Fjord",
+   "imdb": "tt35410859",
+   "links_before": 14,
+   "links_after": 22,
+   "added_quality": {
+    "WEB-DL 1080p": 3,
+    "WEB-DL 480p": 2,
+    "WEB-DL 720p": 3
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 12964,
+   "title": "Sailor Moon",
+   "imdb": "tt0103369",
+   "links_before": 89,
+   "links_after": 462,
+   "added_quality": {
+    "1080p": 153,
+    "480p": 110,
+    "720p": 110
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 13511,
+   "title": "The Substitute",
+   "imdb": "tt50164002",
+   "links_before": 26,
+   "links_after": 32,
+   "added_quality": {
+    "WEB-DL 1080p": 2,
+    "WEB-DL 480p": 2,
+    "WEB-DL 720p": 2
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15060,
+   "title": "Fatherland",
+   "imdb": "tt37304295",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15151,
+   "title": "Pride and Prejudice",
+   "imdb": "tt36475261",
+   "links_before": 30,
+   "links_after": 35,
+   "added_quality": {
+    "WEB-DL 1080p": 2,
+    "WEB-DL 480p": 1,
+    "WEB-DL 720p": 2
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15427,
+   "title": "El laberinto de las mariposas",
+   "imdb": "tt38781281",
+   "links_before": 6,
+   "links_after": 14,
+   "added_quality": {
+    "1080p": 3,
+    "480p": 2,
+    "720p": 3
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15448,
+   "title": "Drummer Boy",
+   "imdb": "tt10098420",
+   "links_before": 3,
+   "links_after": 10,
+   "added_quality": {
+    "WEB-DL 1080p": 3,
+    "WEB-DL 480p": 1,
+    "WEB-DL 720p": 3
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15505,
+   "title": "Who the Hell Is Hamish",
+   "imdb": "tt44082819",
+   "links_before": 7,
+   "links_after": 13,
+   "added_quality": {
+    "WEB-DL 1080p": 2,
+    "WEB-DL 480p": 2,
+    "WEB-DL 720p": 2
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
   }
  ],
  "sources_check_2026_12_04_1526": {
