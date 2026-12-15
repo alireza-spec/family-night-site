@@ -4489,7 +4489,8 @@
     "quality_label": "web-dl 1080p 10bit x265",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "YIFY",
@@ -38887,7 +38888,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -38901,7 +38903,8 @@
     "quality_label": "480p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "Franz",
@@ -46146,7 +46149,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -46160,7 +46164,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "NextMovie",
@@ -99393,7 +99398,7 @@
    {
     "encoder": "Sermovie",
     "episode": null,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
     "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Movies/2026/Clayface/Web/1080x265/Clayface.2026.1080p.10bit.WEB-DL.6CH.x265.PSA.SoftSub.Sermovie.mkv",
@@ -99402,7 +99407,8 @@
     "quality_label": "web-dl 1080p 10bit x265",
     "season": null,
     "size_bytes": 1557985416,
-    "size_text": "1.5 GB"
+    "size_text": "1.5 GB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "YIFY",
@@ -99422,7 +99428,7 @@
    {
     "encoder": "Sermovie",
     "episode": null,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
     "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Movies/2026/Clayface/Web/720x265/Clayface.2026.720p.10bit.WEB-DL.6CH.x265.PSA.SoftSub.Sermovie.mkv",
@@ -99431,7 +99437,8 @@
     "quality_label": "web-dl 720p 10bit x265",
     "season": null,
     "size_bytes": 817522505,
-    "size_text": "780 MB"
+    "size_text": "780 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "PSA",
@@ -99460,7 +99467,8 @@
     "season": null,
     "size_bytes": 1296874322,
     "size_text": "1.21 GB",
-    "join_tier": 1
+    "join_tier": 1,
+    "sub_status": "unverified"
    },
    {
     "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Clayface.2026/RSUB/Clayface.2026.720p.WEB-DL.x265.10Bit.Pahe.Farsi.Sub.Film2Media.mkv?v=771244154440",
@@ -99474,7 +99482,8 @@
     "season": null,
     "size_bytes": 697433170,
     "size_text": "665.12 MB",
-    "join_tier": 1
+    "join_tier": 1,
+    "sub_status": "unverified"
    },
    {
     "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Clayface.2026/RSUB/Clayface.2026.480p.WEB-DL.Pahe.Farsi.Sub.Film2Media.mkv?v=946255208563",
@@ -99488,7 +99497,8 @@
     "season": null,
     "size_bytes": 472347659,
     "size_text": "450.47 MB",
-    "join_tier": 1
+    "join_tier": 1,
+    "sub_status": "unverified"
    },
    {
     "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Clayface.2026/RSUB/Clayface.2026.1080p.WEB-DL.Full-HD.CHORTLE.Farsi.Sub.Film2Media.mkv?v=948583912815",
@@ -99502,7 +99512,8 @@
     "season": null,
     "size_bytes": 5948809056,
     "size_text": "5.54 GB",
-    "join_tier": 1
+    "join_tier": 1,
+    "sub_status": "unverified"
    },
    {
     "encoder": "PSA",
@@ -99516,7 +99527,8 @@
     "quality_label": "web-dl 2160p x265",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -99530,7 +99542,8 @@
     "quality_label": "web-dl 1080p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -99544,7 +99557,8 @@
     "quality_label": "web-dl 1080p x265",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -99558,7 +99572,8 @@
     "quality_label": "web-dl 720p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -99572,7 +99587,8 @@
     "quality_label": "web-dl 720p 10bit x265",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -99586,7 +99602,8 @@
     "quality_label": "web-dl 480p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -241066,7 +241083,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": null,
-    "size_text": "2.3 GB"
+    "size_text": "2.3 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -241080,7 +241098,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": null,
-    "size_text": "7.9 GB"
+    "size_text": "7.9 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "PSA",
@@ -241094,7 +241113,8 @@
     "quality_label": "720p x265",
     "season": null,
     "size_bytes": null,
-    "size_text": "1.1 GB"
+    "size_text": "1.1 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "ValaMovie",
