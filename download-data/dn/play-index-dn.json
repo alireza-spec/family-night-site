@@ -478037,5 +478037,50 @@
    "url": null
   },
   "year": 2026
+ },
+ "tt36721183": {
+  "imdb": "tt36721183",
+  "num": 15603,
+  "part": "dn2",
+  "play": [
+   {
+    "encoder": "darknama",
+    "episode": 1,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Liao%20Zhai/fasl1720/Liao.Zhai.2026.S01E01.720p-%5BBaroMoviz.ir%5D.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "darknama",
+    "episode": 1,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Liao%20Zhai/fasl1480/Liao.Zhai.2026.S01E01.480p-%5BBaroMoviz.ir%5D.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "Liao Zhai",
+  "tmdb_key": "tv:284200",
+  "type": "series",
+  "video_mp4": {
+   "is_trailer": true,
+   "size_bytes": null,
+   "size_text": "",
+   "url": "http://drive4.google.dlserver8080.info/tizer/Liao.Zhai.2026.Trailer.mp4"
+  },
+  "year": 2026
  }
 }

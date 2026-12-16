@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 306273,
+ "joined": 306279,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1089,
  "mp4_total": 10727,
@@ -21,7 +21,7 @@
    "part": 1
   },
   {
-   "bytes": 9215081,
+   "bytes": 9215273,
    "entries": 2320,
    "file": "play-index-part-2.json",
    "part": 2
@@ -33,19 +33,19 @@
    "part": 3
   },
   {
-   "bytes": 9680093,
+   "bytes": 9680381,
    "entries": 1595,
    "file": "play-index-part-4.json",
    "part": 4
   },
   {
-   "bytes": 9511096,
+   "bytes": 9511224,
    "entries": 128,
    "file": "play-index-part-5.json",
    "part": 5
   },
   {
-   "bytes": 8239304,
+   "bytes": 8239592,
    "entries": 135,
    "file": "play-index-part-6.json",
    "part": 6
@@ -63,7 +63,7 @@
    "part": 8
   },
   {
-   "bytes": 9056180,
+   "bytes": 9056360,
    "entries": 168,
    "file": "play-index-part-9.json",
    "part": 9
@@ -81,7 +81,7 @@
    "part": 11
   },
   {
-   "bytes": 8940596,
+   "bytes": 8940884,
    "entries": 108,
    "file": "play-index-part-12.json",
    "part": 12
@@ -105,13 +105,13 @@
    "part": 15
   },
   {
-   "bytes": 7341794,
+   "bytes": 7342082,
    "entries": 738,
    "file": "play-index-part-16.json",
    "part": 16
   },
   {
-   "bytes": 1996361,
+   "bytes": 1998085,
    "entries": 55,
    "file": "play-index-part-17.json",
    "part": 17
@@ -129,8 +129,8 @@
    "part": "mbm"
   },
   {
-   "bytes": 13311540,
-   "entries": 1728,
+   "bytes": 13312680,
+   "entries": 1729,
    "file": "dn/play-index-dn.json",
    "part": "dn"
   },
@@ -177,7 +177,7 @@
    "part": "imdb"
   }
  ],
- "total_entries": 15200,
- "total_play_entries": 312631,
+ "total_entries": 15201,
+ "total_play_entries": 312637,
  "unjoined": 3823
 }
