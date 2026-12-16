@@ -414620,7 +414620,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": 730857472,
-    "size_text": "697 MB"
+    "size_text": "697 MB",
+    "sub_status": "unverified"
    }
   ],
   "title": "Midori",
@@ -660106,7 +660107,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": 2684354560,
-    "size_text": "2.5 GB"
+    "size_text": "2.5 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "RezFlix",
@@ -660120,7 +660122,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": 1610612736,
-    "size_text": "1.5 GB"
+    "size_text": "1.5 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "RezFlix",
@@ -660134,7 +660137,8 @@
     "quality_label": "480p",
     "season": null,
     "size_bytes": 790626304,
-    "size_text": "754 MB"
+    "size_text": "754 MB",
+    "sub_status": "unverified"
    }
   ],
   "title": "Anbil Avan",
@@ -662878,7 +662882,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": 1760936591,
-    "size_text": "1.64 GB"
+    "size_text": "1.64 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "YTS",
@@ -662892,7 +662897,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": 856686592,
-    "size_text": "817 MB"
+    "size_text": "817 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "ZarFilm",
@@ -662906,7 +662912,8 @@
     "quality_label": "480p",
     "season": null,
     "size_bytes": 470810624,
-    "size_text": "449 MB"
+    "size_text": "449 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "YIFY",
@@ -670657,7 +670664,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": 1825361101,
-    "size_text": "1.7 GB"
+    "size_text": "1.7 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -670671,7 +670679,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": 950009856,
-    "size_text": "906 MB"
+    "size_text": "906 MB",
+    "sub_status": "unverified"
    }
   ],
   "title": "Barbara Forever",
@@ -672501,6 +672510,90 @@
     "playit_url": null,
     "quality": "1080p",
     "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": 1,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Empress.Of.Flames.Farsi/Empress.Of.Flames.S01E01.1080p.WEB-DL.Farsi.Dubbed.Film2Media.mkv?v=696211383504",
+    "playit_url": null,
+    "quality": "WEB-DL 1080p",
+    "quality_label": "web-dl 1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": 1,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Empress.Of.Flames.Farsi/Empress.Of.Flames.S01E01.720p.WEB-DL.Farsi.Dubbed.Film2Media.mkv?v=823727672685",
+    "playit_url": null,
+    "quality": "WEB-DL 720p",
+    "quality_label": "web-dl 720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": 1,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Empress.Of.Flames.Farsi/Empress.Of.Flames.S01E01.480p.WEB-DL.Farsi.Dubbed.Film2Media.mkv?v=916776329723",
+    "playit_url": null,
+    "quality": "WEB-DL 480p",
+    "quality_label": "web-dl 480p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": 2,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Empress.Of.Flames.Farsi/Empress.Of.Flames.S01E02.1080p.WEB-DL.Farsi.Dubbed.Film2Media.mkv?v=164420136305",
+    "playit_url": null,
+    "quality": "WEB-DL 1080p",
+    "quality_label": "web-dl 1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": 2,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Empress.Of.Flames.Farsi/Empress.Of.Flames.S01E02.720p.WEB-DL.Farsi.Dubbed.Film2Media.mkv?v=872902384890",
+    "playit_url": null,
+    "quality": "WEB-DL 720p",
+    "quality_label": "web-dl 720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": 2,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Empress.Of.Flames.Farsi/Empress.Of.Flames.S01E02.480p.WEB-DL.Farsi.Dubbed.Film2Media.mkv?v=876034316024",
+    "playit_url": null,
+    "quality": "WEB-DL 480p",
+    "quality_label": "web-dl 480p",
     "season": 1,
     "size_bytes": null,
     "size_text": ""
