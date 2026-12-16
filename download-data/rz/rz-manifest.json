@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15607,
- "live_base_head": "85a5fbeebb8fd9931216e248744374a37c8a0c01 (run 20261216T155718Z)",
- "generated": "2026-12-16 (RezFlix run 20261216T155718Z - 3 new RZ titles (#15605,#15606,#15607, 9 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 8)",
+ "end_num": 15609,
+ "live_base_head": "e5db99438e3e4d9dfd3b79a89d4813cac7a954da (run 20261216T165654Z)",
+ "generated": "2026-12-16 (RezFlix run 20261216T165654Z - 1 new RZ titles (#15609, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 867,
-  "movies": 218,
+  "total_titles": 868,
+  "movies": 219,
   "series": 649,
-  "total_links": 49576,
+  "total_links": 49579,
   "by_year": {
    "2024": 7,
    "2026": 143,
@@ -68,7 +68,7 @@
    "2003": 25,
    "2004": 25,
    "2005": 40,
-   "2006": 55,
+   "2006": 56,
    "2013": 7,
    "2009": 58,
    "2010": 3,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5144,
+   "1080p": 5145,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16086,
+   "480p": 16087,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 23244,
+   "720p": 23245,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -9649,6 +9649,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36529,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-12 Itllu Arjuna / OMDb 2026 Itllu Arjuna (dir Mahesh Uppala) agree. TMDB 1440539 / tt39131708, origin IN, votes 5, popularity 13.3411. 3 links (1080p,480p,720p; Baharatmovie). Persian: 'ایتلو آرجونا' (feed description)."
+  },
+  {
+   "title": "Dragon Ball Z Wrath of the Dragon",
+   "tmdb": 39108,
+   "imdb": "tt0142243",
+   "year": 2006,
+   "num": 15609,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36530,
+   "identity_note": "Identity verified: feed 2006 / TMDB 1995-07-15 Dragon Ball Z: Wrath of the Dragon / OMDb 2006 Dragon Ball Z: Wrath of the Dragon (dir Mitsuo Hashimoto) agree. TMDB 39108 / tt0142243, origin JP, votes 831, popularity 4.1955. 3 links (1080p,480p,720p; ZarFilm). Persian: 'رقص اژدها خشم اژدها' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -9841,7 +9852,8 @@
   "movie:25638",
   "movie:1461490",
   "movie:1241052",
-  "movie:76535"
+  "movie:76535",
+  "movie:39108"
  ],
  "queued_titles": [
   {
