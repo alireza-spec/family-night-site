@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15602,
- "live_base_head": "c9cf81704eb6cfb14cf971c9dd4ecfc2bcf990aa (app-titles audit merge fix 2026-12-16)",
- "generated": "2026-12-16 (app-titles audit merge fix - 1 new RZ title (#15602 Secret Soldier, 3 links, retitle exception); drift repairs 2)",
+ "end_num": 15607,
+ "live_base_head": "85a5fbeebb8fd9931216e248744374a37c8a0c01 (run 20261216T155718Z)",
+ "generated": "2026-12-16 (RezFlix run 20261216T155718Z - 3 new RZ titles (#15605,#15606,#15607, 9 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 8)",
  "counts": {
-  "total_titles": 864,
-  "movies": 215,
+  "total_titles": 867,
+  "movies": 218,
   "series": 649,
-  "total_links": 49525,
+  "total_links": 49576,
   "by_year": {
    "2024": 7,
-   "2026": 142,
+   "2026": 143,
    "2023": 13,
    "2025": 30,
    "2014": 4,
@@ -61,7 +61,7 @@
    "2019": 10,
    "2018": 5,
    "2021": 9,
-   "2011": 3,
+   "2011": 4,
    "2001": 17,
    "2002": 24,
    "2008": 55,
@@ -71,7 +71,7 @@
    "2006": 55,
    "2013": 7,
    "2009": 58,
-   "2010": 2,
+   "2010": 3,
    "1957": 1,
    "2022": 13,
    "2016": 3,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5137,
+   "1080p": 5144,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16080,
+   "480p": 16086,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 23235,
+   "720p": 23244,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -98,15 +98,18 @@
    "Cam 1080p": 1,
    "HDCAM 1080p": 1,
    "HDCAM 720p": 1,
-   "WEB-DL 1080p": 134,
-   "WEB-DL 1080p 10bit x265": 19,
+   "WEB-DL 1080p": 142,
+   "WEB-DL 1080p 10bit x265": 20,
    "WEB-DL 1080p x265": 2,
-   "WEB-DL 480p": 66,
-   "WEB-DL 720p": 135,
-   "WEB-DL 720p 10bit x265": 21,
+   "WEB-DL 480p": 74,
+   "WEB-DL 720p": 143,
+   "WEB-DL 720p 10bit x265": 22,
    "WEB-DL 720p x265": 1,
    "نامشخص": 2586,
-   "CAM 480p": 1
+   "CAM 480p": 1,
+   "BluRay 1080p YIFY": 1,
+   "BluRay 720p YIFY": 1,
+   "BluRay 480p Film2Media": 1
   }
  },
  "films": [
@@ -6947,8 +6950,8 @@
    "imdb": "tt41149182",
    "year": 2026,
    "num": 14104,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 5,
+   "quality": "1080p,720p,BluRay 1080p YIFY,BluRay 480p Film2Media,BluRay 720p YIFY",
    "rezflix_id": 36175,
    "identity_note": "TMDB+IMDb+OMDb agree (TMDB 2026-03-20 Japanese romance, tt41149182; OMDb 'The Last song You Left Behind' 2026, Takahiro Miki, 117 min; feed director Takahiro Miki, cast Shunsuke Michieda. Persian name آخرین آهنگی که از خودت به جا گذاشتی (feed description)."
   },
@@ -7772,7 +7775,7 @@
    "imdb": "tt45737169",
    "year": 2026,
    "num": 15068,
-   "links": 2,
+   "links": 6,
    "quality": "480p,720p",
    "rezflix_id": 36279,
    "identity_note": "Check-script resolved: TMDB 340591 / tt45737169, years feed 2026 / TMDB 2026, OMDb SILENT — user-approved merge on TMDB+IMDb agreement (Cicekci Kiz precedent; user order 2026-12-02 14:49). first_air_date 2026-12-01; origin TR; popularity 2.32, votes 0. 2 HardSub links S01E01 480/720. Sizes from the feed حجم lines (480: 604 MB, 720: 1.1 GB). No teaser. Encoder RezFlix (no encoder token in filename). Season 1 has 3 episodes (TMDB); feed carries S01E01 only. Persian name تابستان بی‌ آب (feed description «نام پارسی»)."
@@ -7871,7 +7874,7 @@
    "imdb": "tt36475261",
    "year": 2026,
    "num": 15151,
-   "links": 35,
+   "links": 40,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 1080p 10bit x265,WEB-DL 480p,WEB-DL 720p,WEB-DL 720p 10bit x265",
    "rezflix_id": 36303,
    "identity_note": "Check-script resolved: TMDB 288672 / tt36475261, feed 2026, TMDB 2026, OMDb 2026. date 2026-12-03; origin ['GB']; popularity 10.6448, votes 1; TMDB title 'Pride and Prejudice'. No Persian name and no sizes (feed description not fetched) — rows carry size_text '' / size_bytes None. 3 RezFlix links + 1 teaser."
@@ -9147,7 +9150,7 @@
    "imdb": "tt44082819",
    "year": 2026,
    "num": 15505,
-   "links": 13,
+   "links": 24,
    "quality": "1080p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36431,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-10 Who the Hell Is Hamish / OMDb 2026– Who the Hell Is Hamish all agree. TMDB 331480 / tt44082819, first aired 2026-12-10, origin AU/US, vote_count 3, popularity 11.0843. 4 HardSub mp4 (S01E01-S01E02 x 720p/1080p, WEB-DL x264 HardSub 9Movie). Persian name in the feed description: 'هامیش دیگر چه کسی است' (not used in the H3 record — search row carries it)."
@@ -9246,8 +9249,8 @@
    "imdb": "tt27672817",
    "year": 2026,
    "num": 15514,
-   "links": 6,
-   "quality": "1080p,480p,720p",
+   "links": 9,
+   "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36450,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-07-01 In Waves / OMDb 2026 In Waves all agree. TMDB 947502 / tt27672817, released 2026-07-01, origin FR, vote_count 41, popularity 4.0191. 3 SoftSub mkv (720p/1080p YIFY + 480p ZarFilm; sizes 461 MB / 834 MB / 1.7 GB; feed quality order 720/1080/480 matches source order). Persian name in the feed description: 'در امواج' (search row only)."
   },
@@ -9510,7 +9513,7 @@
    "imdb": "tt32604313",
    "year": 2025,
    "num": 15586,
-   "links": 2,
+   "links": 6,
    "quality": "1080p,720p",
    "rezflix_id": 36490,
    "identity_note": "Identity verified (check script): feed 2025 / TMDB 2025-12-02 Sklif / OMDb 2025– Sklif (dir N/A) all agree. TMDB 307454 / tt32604313, released 2025-12-02, origin RU, vote_count 0, popularity 4.5885. 2 links (1080p,720p; 9Movie). Persian name in the feed description: 'اسکلیف' (search row only)."
@@ -9543,8 +9546,8 @@
    "imdb": "tt39749939",
    "year": 2026,
    "num": 15591,
-   "links": 6,
-   "quality": "1080p,480p,720p",
+   "links": 15,
+   "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36496,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-03 Empress of Flames / OMDb 2026– Empress of Flames (dir N/A) all agree. TMDB 334379 / tt39749939, released 2026-12-03, origin TH, vote_count 6, popularity 12.0272. 6 links (1080p,480p,720p; Film2Media). Persian name in the feed description: 'ملکه\\u200cی شعله\\u200cها' (search row only)."
   },
@@ -9587,8 +9590,8 @@
    "imdb": "tt13652154",
    "year": 2026,
    "num": 15599,
-   "links": 3,
-   "quality": "1080p,480p,720p",
+   "links": 6,
+   "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36509,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-06 Mouse / OMDb 2026 Mouse (dir Kelly O&apos;Sullivan, Alex Thompson) agree. TMDB 1241052 / tt13652154, origin US, votes 3, popularity 3.022. 3 links (1080p,480p,720p; ValaMovie). Persian: 'موش' (feed description)."
   },
@@ -9613,6 +9616,39 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36485,
    "identity_note": "Identity: RETITLE EXCEPTION documented (audit-c 2026-12-16). TMDB 1772558 'Secret Soldier' 2026-09-18, te, IN, dir Akki Viswanadha Reddy, imdb tt37563690. OMDb same IMDb id still stale 'China Piece' 2025 (same director/cast/plot) — film renamed China Piece -> Secret Soldier after CBFC objection, released 2026. Merged as Secret Soldier 2026, never China Piece. 3 links (480p,720p,1080p SoftSub mkv; RezFlix). Persian: 'سرباز مخفی' (feed description). No trailer (source trailer http only, https rule)."
+  },
+  {
+   "title": "Marvel One Shot A Funny Thing Happened on the Way to Thors Hammer",
+   "tmdb": 76535,
+   "imdb": "tt2011109",
+   "year": 2011,
+   "num": 15605,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36517,
+   "identity_note": "Identity verified: feed 2011 / TMDB 2011-10-25 Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer / OMDb 2011 Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer (dir Leythum) agree. TMDB 76535 / tt2011109, origin US, votes 625, popularity 2.9287. 3 links (1080p,480p,720p; ZarFilm). Persian: 'مارول وان شات یک اتفاق جالب سر راه تور همر می افتد' (feed description)."
+  },
+  {
+   "title": "The Unjust",
+   "tmdb": 61062,
+   "imdb": "tt1843120",
+   "year": 2010,
+   "num": 15606,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36528,
+   "identity_note": "Identity verified: feed 2010 / TMDB 2010-10-28 The Unjust / OMDb 2010 The Unjust (dir Ryoo Seung-wan) agree. TMDB 61062 / tt1843120, origin KR, votes 126, popularity 1.9087. 3 links (1080p,480p,720p; RezFlix). Persian: 'بی\\u200cعدالتی' (feed description)."
+  },
+  {
+   "title": "Itllu Arjuna",
+   "tmdb": 1440539,
+   "imdb": "tt39131708",
+   "year": 2026,
+   "num": 15607,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36529,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-12 Itllu Arjuna / OMDb 2026 Itllu Arjuna (dir Mahesh Uppala) agree. TMDB 1440539 / tt39131708, origin IN, votes 5, popularity 13.3411. 3 links (1080p,480p,720p; Baharatmovie). Persian: 'ایتلو آرجونا' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -9804,7 +9840,8 @@
   "tv:334379",
   "movie:25638",
   "movie:1461490",
-  "movie:1241052"
+  "movie:1241052",
+  "movie:76535"
  ],
  "queued_titles": [
   {
@@ -10992,6 +11029,115 @@
     "1080p": 3,
     "480p": 3,
     "720p": 3
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 14104,
+   "title": "The Last Song You Left Behind",
+   "imdb": "tt41149182",
+   "links_before": 2,
+   "links_after": 5,
+   "added_quality": {
+    "BluRay 1080p YIFY": 1,
+    "BluRay 480p Film2Media": 1,
+    "BluRay 720p YIFY": 1
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15068,
+   "title": "Susuz Yaz",
+   "imdb": "tt45737169",
+   "links_before": 2,
+   "links_after": 6,
+   "added_quality": {
+    "480p": 2,
+    "720p": 2
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15151,
+   "title": "Pride and Prejudice",
+   "imdb": "tt36475261",
+   "links_before": 35,
+   "links_after": 40,
+   "added_quality": {
+    "WEB-DL 1080p": 1,
+    "WEB-DL 1080p 10bit x265": 1,
+    "WEB-DL 480p": 1,
+    "WEB-DL 720p": 1,
+    "WEB-DL 720p 10bit x265": 1
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15505,
+   "title": "Who the Hell Is Hamish",
+   "imdb": "tt44082819",
+   "links_before": 13,
+   "links_after": 24,
+   "added_quality": {
+    "1080p": 1,
+    "720p": 1,
+    "WEB-DL 1080p": 3,
+    "WEB-DL 480p": 3,
+    "WEB-DL 720p": 3
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15514,
+   "title": "In Waves",
+   "imdb": "tt27672817",
+   "links_before": 6,
+   "links_after": 9,
+   "added_quality": {
+    "WEB-DL 1080p": 1,
+    "WEB-DL 480p": 1,
+    "WEB-DL 720p": 1
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15586,
+   "title": "Sklif",
+   "imdb": "tt32604313",
+   "links_before": 2,
+   "links_after": 6,
+   "added_quality": {
+    "1080p": 2,
+    "720p": 2
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15591,
+   "title": "Empress of Flames",
+   "imdb": "tt39749939",
+   "links_before": 6,
+   "links_after": 15,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1,
+    "WEB-DL 1080p": 2,
+    "WEB-DL 480p": 2,
+    "WEB-DL 720p": 2
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15599,
+   "title": "Mouse",
+   "imdb": "tt13652154",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {
+    "WEB-DL 1080p": 1,
+    "WEB-DL 480p": 1,
+    "WEB-DL 720p": 1
    },
    "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
   }
