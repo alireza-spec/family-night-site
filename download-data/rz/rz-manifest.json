@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15621,
- "live_base_head": "747d9188eae695a48eb8924e7767f150c3bcb6f1 (run 20261217T140302Z)",
- "generated": "2026-12-17 (RezFlix run 20261217T140302Z - 2 new RZ titles (#15620,#15621, 6 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15631,
+ "live_base_head": "4216286e73ebd24e5c9d09c0b9141aa86764d65f (run 20261217T153937Z)",
+ "generated": "2026-12-17 (RezFlix run 20261217T153937Z - 7 new RZ titles (#15625,#15626,#15627,#15628,#15629,#15630,#15631, 131 links); 1 completions (+39, CAM removed 0); trailers below; drift repairs 4)",
  "counts": {
-  "total_titles": 872,
-  "movies": 222,
-  "series": 650,
-  "total_links": 49637,
+  "total_titles": 879,
+  "movies": 226,
+  "series": 653,
+  "total_links": 49814,
   "by_year": {
    "2024": 7,
-   "2026": 144,
+   "2026": 145,
    "2023": 13,
    "2025": 32,
    "2014": 4,
@@ -52,10 +52,10 @@
    "1994": 11,
    "2020": 12,
    "2007": 55,
-   "2017": 7,
+   "2017": 8,
    "1997": 7,
    "1996": 15,
-   "1995": 10,
+   "1995": 11,
    "1999": 12,
    "2000": 13,
    "2019": 11,
@@ -64,17 +64,17 @@
    "2011": 4,
    "2001": 17,
    "2002": 24,
-   "2008": 55,
-   "2003": 25,
+   "2008": 56,
+   "2003": 26,
    "2004": 25,
-   "2005": 40,
+   "2005": 41,
    "2006": 56,
    "2013": 7,
    "2009": 58,
    "2010": 3,
    "1957": 1,
    "2022": 13,
-   "2016": 3,
+   "2016": 4,
    "2012": 2,
    "1916": 1,
    "1915": 1,
@@ -82,18 +82,25 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5156,
+   "1080p": 5201,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16094,
-   "540p": 294,
+   "480p": 16161,
+   "540p": 295,
    "544p": 140,
    "576p": 181,
-   "720p": 23282,
-   "720p x265": 1217,
-   "CAM 1080p": 119,
-   "CAM 720p": 37,
+   "720p": 23305,
+   "720p x265": 1255,
+   "BluRay 1080p": 1,
+   "BluRay 1080p YIFY": 1,
+   "BluRay 480p": 1,
+   "BluRay 480p Film2Media": 1,
+   "BluRay 720p": 1,
+   "BluRay 720p YIFY": 1,
+   "CAM 1080p": 120,
+   "CAM 480p": 2,
+   "CAM 720p": 38,
    "CAM ?": 4,
    "Cam 1080p": 1,
    "HDCAM 1080p": 1,
@@ -105,14 +112,7 @@
    "WEB-DL 720p": 143,
    "WEB-DL 720p 10bit x265": 22,
    "WEB-DL 720p x265": 1,
-   "نامشخص": 2586,
-   "CAM 480p": 1,
-   "BluRay 1080p YIFY": 1,
-   "BluRay 720p YIFY": 1,
-   "BluRay 480p Film2Media": 1,
-   "BluRay 1080p": 1,
-   "BluRay 720p": 1,
-   "BluRay 480p": 1
+   "نامشخص": 2586
   }
  },
  "films": [
@@ -2927,8 +2927,8 @@
    "imdb": "tt0380113",
    "year": 2002,
    "num": 13157,
-   "links": 13,
-   "quality": "720p",
+   "links": 52,
+   "quality": "1080p,480p,720p,720p x265",
    "rezflix_id": 22900,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2002, tmdb 34164, tt0380113). Persian name اتحادیه پر زغال."
   },
@@ -9241,7 +9241,7 @@
    "imdb": "tt37593192",
    "year": 2026,
    "num": 15513,
-   "links": 8,
+   "links": 13,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36449,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-11 Bad Day / OMDb 2026 Bad Day all agree. TMDB 1515392 / tt37593192, released 2026-12-11, origin US, vote_count 14, popularity 8.4007. 3 SoftSub mkv (480p Pahe / 720p+1080p YIFY, Film2Media; sizes 450 MB / 940 MB / 2 GB). Persian name in the feed description: 'روز بد' (search row only)."
@@ -9703,10 +9703,87 @@
    "imdb": "tt38629827",
    "year": 2025,
    "num": 15621,
-   "links": 2,
+   "links": 4,
    "quality": "1080p,720p",
    "rezflix_id": 36541,
    "identity_note": "Identity verified: feed 2025 / TMDB 2025-12-04 Flood / OMDb 2025 Potopa (dir Martin Gonda) agree. TMDB 1567441 / tt38629827, origin SK, votes 13, popularity 1.1657. 2 links (1080p,720p; YIFY). Persian: 'سیل' (feed description)."
+  },
+  {
+   "title": "Skip Beat",
+   "tmdb": 46669,
+   "imdb": "tt1329466",
+   "year": 2008,
+   "num": 15625,
+   "links": 75,
+   "quality": "1080p,480p,720p x265",
+   "rezflix_id": 36510,
+   "identity_note": "Identity verified: feed 2008 / TMDB 2008-10-05 Skip Beat! / OMDb 2008–2009 Skip Beat! (dir N/A) agree. TMDB 46669 / tt1329466, origin JP, votes 25, popularity 9.6657. 75 links (1080p,480p,720p x265; RezFlix). Persian: 'اسکیپ بیت' (feed description)."
+  },
+  {
+   "title": "Entourage",
+   "tmdb": 67277,
+   "imdb": "tt5849698",
+   "year": 2016,
+   "num": 15626,
+   "links": 16,
+   "quality": "720p",
+   "rezflix_id": 36511,
+   "identity_note": "Identity verified: feed 2016 / TMDB 2016-11-04 Entourage / OMDb 2016 Entourage (dir N/A) agree. TMDB 67277 / tt5849698, origin KR, votes 10, popularity 6.3046. 16 links (720p; RezFlix). Persian: 'همراهان' (feed description)."
+  },
+  {
+   "title": "Gilgamesh",
+   "tmdb": 26107,
+   "imdb": "tt0813709",
+   "year": 2003,
+   "num": 15627,
+   "links": 26,
+   "quality": "480p",
+   "rezflix_id": 36513,
+   "identity_note": "Identity verified: feed 2003 / TMDB 2003-10-02 Gilgamesh / OMDb 2003–2004 Gilgamesh (dir N/A) agree. TMDB 26107 / tt0813709, origin JP, votes 19, popularity 7.2863. 26 links (480p; RezFlix). Persian: 'گیلگمش' (feed description)."
+  },
+  {
+   "title": "Dragon Ball Z Fusion Reborn",
+   "tmdb": 39107,
+   "imdb": "tt0142236",
+   "year": 1995,
+   "num": 15628,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36543,
+   "identity_note": "Identity verified: feed 1995 / TMDB 1995-03-04 Dragon Ball Z: Fusion Reborn / OMDb 1995 Dragon Ball Z: Fusion Reborn (dir Shigeyasu Yamauchi) agree. TMDB 39107 / tt0142236, origin JP, votes 984, popularity 4.6918. 3 links (1080p,480p,720p; ZarFilm). Persian: 'درگون بال زد: ادغام دوباره' (feed Persian name was wrong/copied; corrected from fa.wikipedia)."
+  },
+  {
+   "title": "Ask Uykusu",
+   "tmdb": 502127,
+   "imdb": "tt6677500",
+   "year": 2017,
+   "num": 15629,
+   "links": 3,
+   "quality": "1080p,540p,720p",
+   "rezflix_id": 36544,
+   "identity_note": "Identity verified: feed 2017 / TMDB 2017-03-31 Take Him Back / OMDb 2017 Ask Uykusu (dir Nisan Akman) agree. TMDB 502127 / tt6677500, origin TR, votes 6, popularity 1.1034. 3 links (1080p,540p,720p; RezFlix). Persian: 'خواب عشق' (feed description)."
+  },
+  {
+   "title": "Yours Mine & Ours",
+   "tmdb": 13499,
+   "imdb": "tt0443295",
+   "year": 2005,
+   "num": 15630,
+   "links": 5,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36546,
+   "identity_note": "Identity verified: feed 2005 / TMDB 2005-11-23 Yours, Mine & Ours / OMDb 2005 Yours, Mine & Ours (dir Raja Gosnell) agree. TMDB 13499 / tt0443295, origin US, votes 941, popularity 3.771. 5 links (1080p,480p,720p; RezFlix,ZarFilm). Persian: 'مال تو، مال من و مال ما' (feed Persian name was wrong/copied; corrected from fa.wikipedia)."
+  },
+  {
+   "title": "Dune: Part Three",
+   "tmdb": 1170608,
+   "imdb": "tt31378509",
+   "year": 2026,
+   "num": 15631,
+   "links": 3,
+   "quality": "CAM 1080p,CAM 480p,CAM 720p",
+   "rezflix_id": 36548,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-15 Dune: Part Three / OMDb 2026 Dune: Part Three (dir Denis Villeneuve) agree. TMDB 1170608 / tt31378509, origin US, votes 170, popularity 358.3777. 3 links (CAM 1080p,CAM 480p,CAM 720p; RezFlix). Persian: 'تل ماسه قسمت سوم' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -9904,7 +9981,10 @@
   "movie:1788455",
   "movie:656908",
   "movie:1365598",
-  "movie:572158"
+  "movie:572158",
+  "movie:39107",
+  "movie:13499",
+  "movie:1170608"
  ],
  "queued_titles": [
   {
@@ -11241,6 +11321,50 @@
     "720p": 1
    },
    "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 13157,
+   "title": "Haibane Renmei",
+   "imdb": "tt0380113",
+   "links_before": 13,
+   "links_after": 52,
+   "added_quality": {
+    "1080p": 13,
+    "480p": 13,
+    "720p x265": 13
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15513,
+   "title": "Bad Day",
+   "imdb": "tt37593192",
+   "links_before": 8,
+   "links_after": 13,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15621,
+   "title": "Flood",
+   "imdb": "tt38629827",
+   "links_before": 2,
+   "links_after": 4,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 3,
+    "480p": 1,
+    "720p": 3
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
   }
  ],
  "sources_check_2026_12_04_1526": {
