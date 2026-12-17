@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15631,
- "live_base_head": "4216286e73ebd24e5c9d09c0b9141aa86764d65f (run 20261217T153937Z)",
- "generated": "2026-12-17 (RezFlix run 20261217T153937Z - 7 new RZ titles (#15625,#15626,#15627,#15628,#15629,#15630,#15631, 131 links); 1 completions (+39, CAM removed 0); trailers below; drift repairs 4)",
+ "end_num": 15632,
+ "live_base_head": "d412f6b1ec0cb73d982d8e98e843d6900ccc51f8 (run 20261217T172805Z)",
+ "generated": "2026-12-17 (RezFlix run 20261217T172805Z - 1 new RZ titles (#15632, 9 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 879,
+  "total_titles": 880,
   "movies": 226,
-  "series": 653,
-  "total_links": 49814,
+  "series": 654,
+  "total_links": 49823,
   "by_year": {
    "2024": 7,
-   "2026": 145,
+   "2026": 146,
    "2023": 13,
    "2025": 32,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5201,
+   "1080p": 5204,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16161,
+   "480p": 16164,
    "540p": 295,
    "544p": 140,
    "576p": 181,
-   "720p": 23305,
+   "720p": 23308,
    "720p x265": 1255,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -9784,6 +9784,17 @@
    "quality": "CAM 1080p,CAM 480p,CAM 720p",
    "rezflix_id": 36548,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-15 Dune: Part Three / OMDb 2026 Dune: Part Three (dir Denis Villeneuve) agree. TMDB 1170608 / tt31378509, origin US, votes 170, popularity 358.3777. 3 links (CAM 1080p,CAM 480p,CAM 720p; RezFlix). Persian: 'تل ماسه قسمت سوم' (feed description)."
+  },
+  {
+   "title": "Ted The Animated Series",
+   "tmdb": 291074,
+   "imdb": "tt36881756",
+   "year": 2026,
+   "num": 15632,
+   "links": 9,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36549,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-17 ted: the animated series / OMDb 2026– Ted: The Animated Series (dir N/A) agree. TMDB 291074 / tt36881756, origin US, votes 0, popularity 5.5714. 9 links (1080p,480p,720p; ValaMovie). Persian: 'تد انیمیشن سریالی' (feed description)."
   }
  ],
  "trailer_keys_added": [
