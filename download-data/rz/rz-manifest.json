@@ -2,18 +2,18 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15632,
- "live_base_head": "d412f6b1ec0cb73d982d8e98e843d6900ccc51f8 (run 20261217T172805Z)",
- "generated": "2026-12-17 (RezFlix run 20261217T172805Z - 1 new RZ titles (#15632, 9 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15645,
+ "live_base_head": "d3eed0f05ce5568e267424bd109c856afc57427a (run 20261217T205732Z)",
+ "generated": "2026-12-18 (RezFlix run 20261217T205732Z - 2 new RZ titles (#15644,#15645, 53 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 5)",
  "counts": {
-  "total_titles": 880,
-  "movies": 226,
-  "series": 654,
-  "total_links": 49823,
+  "total_titles": 882,
+  "movies": 227,
+  "series": 655,
+  "total_links": 49906,
   "by_year": {
    "2024": 7,
-   "2026": 146,
-   "2023": 13,
+   "2026": 147,
+   "2023": 14,
    "2025": 32,
    "2014": 4,
    "1955": 2,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5204,
+   "1080p": 5233,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16164,
+   "480p": 16189,
    "540p": 295,
    "544p": 140,
    "576p": 181,
-   "720p": 23308,
+   "720p": 23337,
    "720p x265": 1255,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -9164,7 +9164,7 @@
    "imdb": "tt38807532",
    "year": 2026,
    "num": 15506,
-   "links": 6,
+   "links": 9,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36442,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-14 Batman: Knightfall Part 2: Knightquest / OMDb 2026 Batman Knightfall Part 2: Knightquest all agree. TMDB 1389765 / tt38807532, released 2026-12-14 (OMDb released 08 Dec 2026), origin US, vote_count 0, popularity 10.0791. 3 SoftSub mkv (480p/720p/1080p BluRay Farsi.Sub Film2Media; sizes 333 MB / 922 MB / 1.5 GB). Persian name in the feed description: 'بتمن سقوط شوالیه پارت دوم جست\\u200c و جوی شوالیه' (not used in the H3 record — search row carries it)."
@@ -9340,7 +9340,7 @@
    "imdb": "tt39163347",
    "year": 2026,
    "num": 15522,
-   "links": 2,
+   "links": 5,
    "quality": "1080p,720p",
    "rezflix_id": 36462,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-10-16 Once Upon a Time in Harlem / OMDb 2026 Once Upon a Time in Harlem (dir N/A) all agree. TMDB 1596300 / tt39163347, released 2026-10-16, origin US, vote_count 5, popularity 3.0645. 2 links (1080p,720p; Simba). Persian name in the feed description: 'روزی روزگاری در هارلم' (search row only)."
@@ -9549,7 +9549,7 @@
    "imdb": "tt39749939",
    "year": 2026,
    "num": 15591,
-   "links": 15,
+   "links": 24,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36496,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-03 Empress of Flames / OMDb 2026– Empress of Flames (dir N/A) all agree. TMDB 334379 / tt39749939, released 2026-12-03, origin TH, vote_count 6, popularity 12.0272. 6 links (1080p,480p,720p; Film2Media). Persian name in the feed description: 'ملکه\\u200cی شعله\\u200cها' (search row only)."
@@ -9791,10 +9791,32 @@
    "imdb": "tt36881756",
    "year": 2026,
    "num": 15632,
-   "links": 9,
+   "links": 24,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36549,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-17 ted: the animated series / OMDb 2026– Ted: The Animated Series (dir N/A) agree. TMDB 291074 / tt36881756, origin US, votes 0, popularity 5.5714. 9 links (1080p,480p,720p; ValaMovie). Persian: 'تد انیمیشن سریالی' (feed description)."
+  },
+  {
+   "title": "The First Order",
+   "tmdb": 230246,
+   "imdb": "tt29007226",
+   "year": 2023,
+   "num": 15644,
+   "links": 51,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36540,
+   "identity_note": "Identity verified: feed 2023 / TMDB 2023-07-19 The First Order / OMDb 2023– The First Order (dir N/A) agree. TMDB 230246 / tt29007226, origin CN, votes 8, popularity 4.5861. 51 links (1080p,480p,720p; RezFlix). Persian: 'اولین مأموریت' (feed description)."
+  },
+  {
+   "title": "Soul Patrol",
+   "tmdb": 1591604,
+   "imdb": "tt38952225",
+   "year": 2026,
+   "num": 15645,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36551,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-06 Soul Patrol / OMDb 2026 Soul Patrol (dir J.M. Harper) agree. TMDB 1591604 / tt38952225, origin US, votes 4, popularity 2.6871. 2 links (1080p,720p; YIFY). Persian: 'گشت روح' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -11374,6 +11396,55 @@
     "1080p": 3,
     "480p": 1,
     "720p": 3
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15506,
+   "title": "Batman Knightfall Part 2 Knightquest",
+   "imdb": "tt38807532",
+   "links_before": 6,
+   "links_after": 9,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15522,
+   "title": "Once Upon a Time in Harlem",
+   "imdb": "tt39163347",
+   "links_before": 2,
+   "links_after": 5,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15591,
+   "title": "Empress of Flames",
+   "imdb": "tt39749939",
+   "links_before": 15,
+   "links_after": 24,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15632,
+   "title": "Ted The Animated Series",
+   "imdb": "tt36881756",
+   "links_before": 9,
+   "links_after": 24,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 11,
+    "480p": 8,
+    "720p": 11
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
