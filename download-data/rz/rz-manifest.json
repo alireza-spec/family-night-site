@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15618,
- "live_base_head": "7933a2bbe7232afe7c7147d89279b7925b430b96 (run 20261217T115721Z)",
- "generated": "2026-12-17 (RezFlix run 20261217T115721Z - 2 new RZ titles (#15617,#15618, 6 links); 3 completions (+9, CAM removed 0); trailers below; drift repairs 3)",
+ "end_num": 15621,
+ "live_base_head": "747d9188eae695a48eb8924e7767f150c3bcb6f1 (run 20261217T140302Z)",
+ "generated": "2026-12-17 (RezFlix run 20261217T140302Z - 2 new RZ titles (#15620,#15621, 6 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 870,
-  "movies": 221,
-  "series": 649,
-  "total_links": 49631,
+  "total_titles": 872,
+  "movies": 222,
+  "series": 650,
+  "total_links": 49637,
   "by_year": {
    "2024": 7,
    "2026": 144,
    "2023": 13,
-   "2025": 30,
+   "2025": 32,
    "2014": 4,
    "1955": 2,
    "1960": 3,
@@ -82,7 +82,7 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5151,
+   "1080p": 5156,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
@@ -90,7 +90,7 @@
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 23281,
+   "720p": 23282,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -9685,6 +9685,28 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36536,
    "identity_note": "Identity verified: feed 2019 / TMDB 2019-07-10 The Culprit / OMDb 2019 The Culprit (dir Jung-Wook Ko) agree. TMDB 572158 / tt10633722, origin KR, votes 27, popularity 0.7576. 3 links (1080p,480p,720p; AAC,RezFlix). Persian: 'مجرم' (feed description)."
+  },
+  {
+   "title": "Kiz Babasi",
+   "tmdb": 290761,
+   "imdb": "tt36109780",
+   "year": 2025,
+   "num": 15620,
+   "links": 4,
+   "quality": "1080p",
+   "rezflix_id": 36539,
+   "identity_note": "Identity verified: feed 2025 / TMDB 2025-05-07 Kız Babası / OMDb 2025– Kiz Babasi (dir N/A) agree. TMDB 290761 / tt36109780, origin TR, votes 1, popularity 5.6107. 4 links (1080p; RezFlix). Persian: 'پدر دختر' (feed description)."
+  },
+  {
+   "title": "Flood",
+   "tmdb": 1567441,
+   "imdb": "tt38629827",
+   "year": 2025,
+   "num": 15621,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36541,
+   "identity_note": "Identity verified: feed 2025 / TMDB 2025-12-04 Flood / OMDb 2025 Potopa (dir Martin Gonda) agree. TMDB 1567441 / tt38629827, origin SK, votes 13, popularity 1.1657. 2 links (1080p,720p; YIFY). Persian: 'سیل' (feed description)."
   }
  ],
  "trailer_keys_added": [

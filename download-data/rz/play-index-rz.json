@@ -662757,6 +662757,79 @@
   },
   "year": 2014
  },
+ "tt36109780": {
+  "imdb": "tt36109780",
+  "num": 15620,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E01",
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Kiz%20Babasi/fasl11080/Kiz%20Babasi%20S01E01%201080p%20HardSub%20.mp4",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "467-533 MB"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E02",
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Kiz%20Babasi/fasl11080/Kiz%20Babasi%20S01E02%201080p%20HardSub%20.mp4",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "467-533 MB"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E03",
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Kiz%20Babasi/fasl11080/Kiz%20Babasi%20S01E03%201080p%20HardSub%20.mp4",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "467-533 MB"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E04",
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Kiz%20Babasi/fasl11080/Kiz%20Babasi%20S01E04%201080p%20HardSub%20.mp4",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "467-533 MB"
+   }
+  ],
+  "title": "Kiz Babasi",
+  "tmdb_key": "tv:290761",
+  "type": "series",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2025
+ },
  "tt36119435": {
   "imdb": "tt36119435",
   "num": 15523,
@@ -669148,6 +669221,51 @@
    "url": null
   },
   "year": 2026
+ },
+ "tt38629827": {
+  "imdb": "tt38629827",
+  "num": 15621,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Flood.2025.1080p.WEB-DL.6CH.YIFY.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "1.9 GB"
+   },
+   {
+    "encoder": "YIFY",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Flood.2025.720p.WEB-DL.YIFY.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": 986710016,
+    "size_text": "941 MB"
+   }
+  ],
+  "title": "Flood",
+  "tmdb_key": "movie:1567441",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2025
  },
  "tt38681811": {
   "imdb": "tt38681811",
