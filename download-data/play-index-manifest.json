@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 307104,
+ "joined": 307119,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1089,
  "mp4_total": 10727,
@@ -15,7 +15,7 @@
    "part": 0
   },
   {
-   "bytes": 9487963,
+   "bytes": 9489157,
    "entries": 2194,
    "file": "play-index-part-1.json",
    "part": 1
@@ -45,49 +45,49 @@
    "part": 5
   },
   {
-   "bytes": 8239816,
+   "bytes": 8240072,
    "entries": 135,
    "file": "play-index-part-6.json",
    "part": 6
   },
   {
-   "bytes": 9002411,
+   "bytes": 9002763,
    "entries": 135,
    "file": "play-index-part-7.json",
    "part": 7
   },
   {
-   "bytes": 9096566,
+   "bytes": 9096918,
    "entries": 135,
    "file": "play-index-part-8.json",
    "part": 8
   },
   {
-   "bytes": 9066596,
+   "bytes": 9066926,
    "entries": 168,
    "file": "play-index-part-9.json",
    "part": 9
   },
   {
-   "bytes": 8762633,
+   "bytes": 8763017,
    "entries": 130,
    "file": "play-index-part-10.json",
    "part": 10
   },
   {
-   "bytes": 9796482,
+   "bytes": 9796866,
    "entries": 176,
    "file": "play-index-part-11.json",
    "part": 11
   },
   {
-   "bytes": 8941236,
+   "bytes": 8941620,
    "entries": 108,
    "file": "play-index-part-12.json",
    "part": 12
   },
   {
-   "bytes": 8995537,
+   "bytes": 8995761,
    "entries": 86,
    "file": "play-index-part-13.json",
    "part": 13
@@ -99,19 +99,19 @@
    "part": 14
   },
   {
-   "bytes": 8691316,
+   "bytes": 8691348,
    "entries": 226,
    "file": "play-index-part-15.json",
    "part": 15
   },
   {
-   "bytes": 7344612,
+   "bytes": 7344996,
    "entries": 738,
    "file": "play-index-part-16.json",
    "part": 16
   },
   {
-   "bytes": 2130717,
+   "bytes": 2133085,
    "entries": 64,
    "file": "play-index-part-17.json",
    "part": 17
@@ -123,13 +123,13 @@
    "part": "ao"
   },
   {
-   "bytes": 1272319,
+   "bytes": 1268073,
    "entries": 78,
    "file": "mbm/play-index-mbm.json",
    "part": "mbm"
   },
   {
-   "bytes": 13332164,
+   "bytes": 13316980,
    "entries": 1729,
    "file": "dn/play-index-dn.json",
    "part": "dn"
@@ -165,8 +165,8 @@
    "part": "fh"
   },
   {
-   "bytes": 20614169,
-   "entries": 867,
+   "bytes": 20617060,
+   "entries": 869,
    "file": "rz/play-index-rz.json",
    "part": "rz"
   },
@@ -178,6 +178,6 @@
   }
  ],
  "total_entries": 15211,
- "total_play_entries": 313462,
+ "total_play_entries": 313477,
  "unjoined": 3823
 }

@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15609,
- "live_base_head": "e5db99438e3e4d9dfd3b79a89d4813cac7a954da (run 20261216T165654Z)",
- "generated": "2026-12-16 (RezFlix run 20261216T165654Z - 1 new RZ titles (#15609, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15618,
+ "live_base_head": "7933a2bbe7232afe7c7147d89279b7925b430b96 (run 20261217T115721Z)",
+ "generated": "2026-12-17 (RezFlix run 20261217T115721Z - 2 new RZ titles (#15617,#15618, 6 links); 3 completions (+9, CAM removed 0); trailers below; drift repairs 3)",
  "counts": {
-  "total_titles": 868,
-  "movies": 219,
+  "total_titles": 870,
+  "movies": 221,
   "series": 649,
-  "total_links": 49579,
+  "total_links": 49631,
   "by_year": {
    "2024": 7,
-   "2026": 143,
+   "2026": 144,
    "2023": 13,
    "2025": 30,
    "2014": 4,
@@ -58,7 +58,7 @@
    "1995": 10,
    "1999": 12,
    "2000": 13,
-   "2019": 10,
+   "2019": 11,
    "2018": 5,
    "2021": 9,
    "2011": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5145,
+   "1080p": 5151,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16087,
+   "480p": 16094,
    "540p": 294,
    "544p": 140,
    "576p": 181,
-   "720p": 23245,
+   "720p": 23281,
    "720p x265": 1217,
    "CAM 1080p": 119,
    "CAM 720p": 37,
@@ -109,7 +109,10 @@
    "CAM 480p": 1,
    "BluRay 1080p YIFY": 1,
    "BluRay 720p YIFY": 1,
-   "BluRay 480p Film2Media": 1
+   "BluRay 480p Film2Media": 1,
+   "BluRay 1080p": 1,
+   "BluRay 720p": 1,
+   "BluRay 480p": 1
   }
  },
  "films": [
@@ -2869,8 +2872,8 @@
    "imdb": "tt0466352",
    "year": 2001,
    "num": 13152,
-   "links": 234,
-   "quality": "480p,720p,نامشخص",
+   "links": 275,
+   "quality": "1080p,480p,720p,نامشخص",
    "rezflix_id": 15902,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2001, tmdb 27845, tt0466352). Persian name ‌ شاهزاده تنیس. Quality «نامشخص» (unknown — real size/quality to be corrected later; exact URLs + SxxExx mapping in the batch build report)."
   },
@@ -7742,8 +7745,8 @@
    "imdb": "tt36639420",
    "year": 2026,
    "num": 15065,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 5,
+   "quality": "1080p,720p,BluRay 1080p,BluRay 480p,BluRay 720p",
    "rezflix_id": 36283,
    "identity_note": "Check-script resolved: TMDB 1441453 / tt36639420, years feed 2026 / TMDB 2025 / OMDb 2026 (year 2026 per feed+OMDb, Disinvited precedent); release 2025-05-16; origin JP; popularity 1.33, votes 2. 2 SoftSub YTS links 720/1080 + teaser movie:1441453. Sizes from the feed حجم line (720: 852 MB, 1080: 1.72 GB, quality line in order). Encoder YTS from filename. Persian name زندگی بی‌ نام (feed description «نام پارسی»)."
   },
@@ -9315,7 +9318,7 @@
    "imdb": "tt2374683",
    "year": 2011,
    "num": 15520,
-   "links": 110,
+   "links": 112,
    "quality": "480p,720p",
    "rezflix_id": 36428,
    "identity_note": "Identity verified (check script): feed 2011 / TMDB 2011-11-17 Empresses in the Palace / OMDb 2011–2012 Empresses in the Palace (dir N/A) all agree. TMDB 50878 / tt2374683, released 2011-11-17, origin CN, vote_count 82, popularity 24.7126. 100 links (480p,720p; RezFlix). Persian name in the feed description: 'ملکه های قصر' (search row only)."
@@ -9660,6 +9663,28 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36530,
    "identity_note": "Identity verified: feed 2006 / TMDB 1995-07-15 Dragon Ball Z: Wrath of the Dragon / OMDb 2006 Dragon Ball Z: Wrath of the Dragon (dir Mitsuo Hashimoto) agree. TMDB 39108 / tt0142243, origin JP, votes 831, popularity 4.1955. 3 links (1080p,480p,720p; ZarFilm). Persian: 'رقص اژدها خشم اژدها' (feed description)."
+  },
+  {
+   "title": "Ramayana",
+   "tmdb": 656908,
+   "imdb": "tt27988879",
+   "year": 2026,
+   "num": 15617,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36534,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-05 Ramayana: Rise of a Legend / OMDb 2026 Ramayana (dir Nitesh Tiwari) agree. TMDB 656908 / tt27988879, origin IN, votes 97, popularity 52.5436. 3 links (1080p,480p,720p; Film2Media). Persian: 'رامایانا' (feed description)."
+  },
+  {
+   "title": "The Culprit",
+   "tmdb": 572158,
+   "imdb": "tt10633722",
+   "year": 2019,
+   "num": 15618,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36536,
+   "identity_note": "Identity verified: feed 2019 / TMDB 2019-07-10 The Culprit / OMDb 2019 The Culprit (dir Jung-Wook Ko) agree. TMDB 572158 / tt10633722, origin KR, votes 27, popularity 0.7576. 3 links (1080p,480p,720p; AAC,RezFlix). Persian: 'مجرم' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -9853,7 +9878,11 @@
   "movie:1461490",
   "movie:1241052",
   "movie:76535",
-  "movie:39108"
+  "movie:39108",
+  "movie:1788455",
+  "movie:656908",
+  "movie:1365598",
+  "movie:572158"
  ],
  "queued_titles": [
   {
@@ -11150,6 +11179,44 @@
     "WEB-DL 1080p": 1,
     "WEB-DL 480p": 1,
     "WEB-DL 720p": 1
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 13152,
+   "title": "The Prince of Tennis",
+   "imdb": "tt0466352",
+   "links_before": 234,
+   "links_after": 275,
+   "added_quality": {
+    "1080p": 4,
+    "480p": 4,
+    "720p": 33
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15065,
+   "title": "Jinsei",
+   "imdb": "tt36639420",
+   "links_before": 2,
+   "links_after": 5,
+   "added_quality": {
+    "BluRay 1080p": 1,
+    "BluRay 480p": 1,
+    "BluRay 720p": 1
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15520,
+   "title": "Empresses in the Palace",
+   "imdb": "tt2374683",
+   "links_before": 110,
+   "links_after": 112,
+   "added_quality": {
+    "480p": 1,
+    "720p": 1
    },
    "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
   }
