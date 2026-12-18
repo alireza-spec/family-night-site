@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15674,
- "live_base_head": "bc0e25be7d3a8cf0ebde3e1b38be95929893c5d0 (run 20261218T115714Z)",
- "generated": "2026-12-18 (RezFlix run 20261218T115714Z - 2 new RZ titles (#15673,#15674, 40 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15677,
+ "live_base_head": "406dfb22da0eba717b813535c416826966a70425 (run 20261218T125706Z)",
+ "generated": "2026-12-18 (RezFlix run 20261218T125706Z - 1 new RZ titles (#15677, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 888,
+  "total_titles": 889,
   "movies": 227,
-  "series": 661,
-  "total_links": 50207,
+  "series": 662,
+  "total_links": 50210,
   "by_year": {
    "2024": 7,
-   "2026": 148,
+   "2026": 149,
    "2023": 14,
    "2025": 34,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5367,
+   "1080p": 5368,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16266,
+   "480p": 16267,
    "540p": 295,
    "544p": 140,
    "576p": 181,
-   "720p": 23427,
+   "720p": 23428,
    "720p x265": 1255,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -9883,6 +9883,17 @@
    "quality": "480p,720p",
    "rezflix_id": 36524,
    "identity_note": "Identity verified: feed 2022 / TMDB 2022-06-07 My Coach / OMDb 2022– My Coach (dir N/A) agree. TMDB 203694 / tt21943588, origin TH, votes 1, popularity 3.455. 32 links (480p,720p; RezFlix). Persian: 'مربیم' (feed description)."
+  },
+  {
+   "title": "The Witch Farm",
+   "tmdb": 340566,
+   "imdb": "tt41492493",
+   "year": 2026,
+   "num": 15677,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36555,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-22 The Witch Farm / OMDb 2026– The Witch Farm (dir N/A) agree. TMDB 340566 / tt41492493, origin GB, votes 10, popularity 3.6349. 3 links (1080p,480p,720p; ValaMovie). Persian: 'مزرعه جادوگر' (feed description)."
   }
  ],
  "trailer_keys_added": [
