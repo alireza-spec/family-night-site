@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15678,
- "live_base_head": "6e35649f79ce2c4eded3121cc963861dfb15e320 (run 20261218T135704Z)",
- "generated": "2026-12-18 (RezFlix run 20261218T135704Z - 1 new RZ titles (#15678, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15682,
+ "live_base_head": "e70d78868bb9718e1e1188e170a61c32812b00e7 (run 20261218T165705Z)",
+ "generated": "2026-12-18 (RezFlix run 20261218T165705Z - 1 new RZ titles (#15682, 3 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 5)",
  "counts": {
-  "total_titles": 890,
+  "total_titles": 891,
   "movies": 227,
-  "series": 663,
-  "total_links": 50213,
+  "series": 664,
+  "total_links": 50247,
   "by_year": {
    "2024": 7,
-   "2026": 150,
+   "2026": 151,
    "2023": 14,
    "2025": 34,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5369,
+   "1080p": 5381,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16268,
+   "480p": 16277,
    "540p": 295,
    "544p": 140,
    "576p": 181,
-   "720p": 23429,
+   "720p": 23442,
    "720p x265": 1255,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -8449,7 +8449,7 @@
    "imdb": null,
    "year": 2026,
    "num": 15408,
-   "links": 12,
+   "links": 15,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36329,
    "identity_note": "Identity verified (Simba leg 0326): TMDB tv 261305 'Dao of the Bizarre Immortal', original_name Huo Wang (U+706B U+65FA), first air 2026-12-05, CN, Tencent Video, 18 eps planned, 1 season, genres Animation/Drama/Sci-Fi & Fantasy/Action & Adventure, vote 8.667 (3 votes), popularity 1.26. Overview hero Li Huowang matches Simba exactly. NO IMDb id exists (TMDB external_ids imdb_id null) — merged TMDB-only per user order 2026-12-06 (the identity decision), never fabricated. 9 SoftSub mkv S01E01-E03 x 480/720/1080 ([@AnimeGateOfficial], s1.dlserver1010.info); Simba shows no sizes and the host did not answer VM Range probes (000) — sizes not captured (series rows carry no sizes by precedent). Persian name Huo Wang (Simba)."
@@ -8757,7 +8757,7 @@
    "imdb": "tt48903037",
    "year": 2026,
    "num": 15451,
-   "links": 20,
+   "links": 22,
    "quality": "480p,720p",
    "rezflix_id": 36355,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-10-09 / OMDb 2026 all agree. TMDB 332635 / tt48903037, first_air 2026-10-09, JP origin, vote_count 2, popularity 3.7204. 18 NoSub mkv (9 eps x 480/720, DSNP WEB-DL SigmaFa; filenames EP01..EP09, no S01 marker — treated as S01). No Persian name in the feed description."
@@ -9791,7 +9791,7 @@
    "imdb": "tt36881756",
    "year": 2026,
    "num": 15632,
-   "links": 33,
+   "links": 58,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36549,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-17 ted: the animated series / OMDb 2026– Ted: The Animated Series (dir N/A) agree. TMDB 291074 / tt36881756, origin US, votes 0, popularity 5.5714. 9 links (1080p,480p,720p; ValaMovie). Persian: 'تد انیمیشن سریالی' (feed description)."
@@ -9813,8 +9813,8 @@
    "imdb": "tt38952225",
    "year": 2026,
    "num": 15645,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 3,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36551,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-06 Soul Patrol / OMDb 2026 Soul Patrol (dir J.M. Harper) agree. TMDB 1591604 / tt38952225, origin US, votes 4, popularity 2.6871. 2 links (1080p,720p; YIFY). Persian: 'گشت روح' (feed description)."
   },
@@ -9905,6 +9905,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36559,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-10-31 Calling All Villains / OMDb 2026– Calling All Villains (dir N/A) agree. TMDB 340659 / tt43714804, origin AU/US, votes 5, popularity 1.6977. 3 links (1080p,480p,720p; NextMovie). Persian: 'فراخوان تمام شرورها' (feed description)."
+  },
+  {
+   "title": "Frisco King",
+   "tmdb": 296244,
+   "imdb": "tt37196475",
+   "year": 2026,
+   "num": 15682,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36560,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-18 Frisco King / OMDb 2027– Frisco King (dir N/A) agree. TMDB 296244 / tt37196475, origin US, votes 1, popularity 10.6401. 3 links (1080p,480p,720p; ValaMovie). Persian: 'فریسکو کینگ' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -11645,6 +11656,57 @@
     "1080p": 85,
     "480p": 11,
     "720p": 14
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15408,
+   "title": "Huo Wang",
+   "imdb": null,
+   "links_before": 12,
+   "links_after": 15,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15451,
+   "title": "Red Light Elegy",
+   "imdb": "tt48903037",
+   "links_before": 20,
+   "links_after": 22,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15632,
+   "title": "Ted The Animated Series",
+   "imdb": "tt36881756",
+   "links_before": 33,
+   "links_after": 58,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15645,
+   "title": "Soul Patrol",
+   "imdb": "tt38952225",
+   "links_before": 2,
+   "links_after": 3,
+   "added_quality": {
+    "480p": 1
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 11,
+    "480p": 7,
+    "720p": 12
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
