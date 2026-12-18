@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15646,
- "live_base_head": "11e7cce1e833d9b60fba7612dbcd8fbb4db8b72c (run 20261218T005731Z)",
- "generated": "2026-12-18 (RezFlix run 20261218T005731Z - 1 new RZ titles (#15646, 2 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15672,
+ "live_base_head": "8a5ea983b7fc7540021720afb0254fff412f5ffe (run 20261218T105709Z)",
+ "generated": "2026-12-18 (RezFlix run 20261218T105709Z - 3 new RZ titles (#15670,#15671,#15672, 149 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 12)",
  "counts": {
-  "total_titles": 883,
+  "total_titles": 886,
   "movies": 227,
-  "series": 656,
-  "total_links": 49908,
+  "series": 659,
+  "total_links": 50167,
   "by_year": {
    "2024": 7,
    "2026": 148,
    "2023": 14,
-   "2025": 32,
+   "2025": 33,
    "2014": 4,
    "1955": 2,
    "1960": 3,
@@ -56,11 +56,11 @@
    "1997": 7,
    "1996": 15,
    "1995": 11,
-   "1999": 12,
+   "1999": 13,
    "2000": 13,
    "2019": 11,
    "2018": 5,
-   "2021": 9,
+   "2021": 10,
    "2011": 4,
    "2001": 17,
    "2002": 24,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5233,
+   "1080p": 5363,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16190,
+   "480p": 16250,
    "540p": 295,
    "544p": 140,
    "576p": 181,
-   "720p": 23338,
+   "720p": 23407,
    "720p x265": 1255,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -6898,7 +6898,7 @@
    "imdb": "tt39482377",
    "year": 2026,
    "num": 13954,
-   "links": 2,
+   "links": 5,
    "quality": "1080p,720p",
    "rezflix_id": 36167,
    "identity_note": "TMDB+IMDb+OMDb agree (TMDB 2026-10-01, tt39482377, original Galinha Pintadinha: O Filme; directors Marcos Patrizzi Luporini/Juliano Prado match feed). Persian name ماجرای مرغ خال‌خالی (feed description)."
@@ -7965,7 +7965,7 @@
    "imdb": "tt1986770",
    "year": 2012,
    "num": 15159,
-   "links": 225,
+   "links": 299,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36240,
    "identity_note": "Check-script resolved: TMDB 42878 / tt1986770, years feed 2012 / TMDB 2012 / OMDb 2012; first_air 2012-06-28, last_air 2014-12-22; origin US; popularity 39.20, votes 303. 225 SoftSub links 480/720/1080, 2 seasons, 100 episodes (S01E01-E10 + S02E01-E90; 1080p only S01E01-E10 + S02E01-E15). No teaser. No sizes (series precedent). Encoder RezFlix (SoftSub.SigmaFa filenames). Persian name مدیریت خشم (feed description «نام پارسی»)."
@@ -8086,7 +8086,7 @@
    "imdb": "tt34382912",
    "year": 2026,
    "num": 15347,
-   "links": 5,
+   "links": 10,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36314,
    "identity_note": "Check-script resolved: TMDB 1379537 / tt34382912, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-12-04; origin US; popularity 10.27, votes 5. 3 SoftSub links 480/720/1080 (439 MB / 823 MB / 1.6 GB). Sizes from the feed حجم line (labels match filenames). No teaser? NO — 1 teaser movie:1379537. Encoder Film2Media from filename. Persian name گالریست (feed description «نام پارسی»). + 2 SRM PSA x265 SoftSub links merged 2026-12-05 (run 1126): 1080p 10bit WEB-DL 6CH x265 PSA (1.8 GB, 1897805233 B), 720p 10bit WEB-DL 6CH x265 PSA (783 MB, 821399966 B). .srt left to subtitle pipeline."
@@ -8141,7 +8141,7 @@
    "imdb": "tt36329495",
    "year": 2026,
    "num": 15352,
-   "links": 15,
+   "links": 18,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36317,
    "identity_note": "Check-script resolved: TMDB 287296 / tt36329495, years feed 2026 / TMDB 2026 / OMDb 2026; first_air 2026-11-14; origin GB; popularity 7.43, votes 7. S01E01 3 SoftSub links 480/720/1080 (feed حجم 205/568/904 MB per episode — series precedent: no sizes on episode rows). 1 teaser tv:287296. Encoder Film2Media from filename. BBC mini-series. Persian name عسل (feed description «نام پارسی»). + S01E02-E04 (9 links, 480/720/1080 each, Simba 1326; series precedent: no sizes on episode rows; teaser tv:287296 added as video_mp4)."
@@ -8405,7 +8405,7 @@
    "imdb": "tt47963072",
    "year": 2026,
    "num": 15402,
-   "links": 8,
+   "links": 10,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36328,
    "identity_note": "AGENT-CORRECTED identity: check script picked TMDB 314647 / tt42498501 — the WRONG work (Japanese GIFT, 2026-04-12, astrophysicist + wheelchair rugby, OMDb Country Japan). Correct work is the KOREAN series TMDB 302987 / tt47963072: ko, KR, first_air_date 2026-12-05, tvN, 12 eps, overview identical to the feed synopsis (baseball coach, Kim Woo Bin, directors Kim Kyu Tae / Ham Seung Hun). IMDb tt47963072 from Wikipedia's 'Gift at IMDb' external link, VERIFIED via OMDb (Title Gift, Year 2026-, Country South Korea, Language Korean, Genre Drama/Fantasy/Sport, Plot verbatim = TMDB overview, Actors Kim Woo-bin/Seo Eun-su/Seo Hyun-woo, Type series). TMDB external_ids for 302987 returns imdb_id null (TMDB lag for a title premiered today) — code is sourced + OMDb-confirmed, not fabricated. First aired TODAY 2026-12-05; origin KR; popularity 5.41, votes 0. 2 NoSub links S01E01 480/720 (BaroMovie); 1 teaser. Persian name موهبت. Persian name موهبت (feed description «نام پارسی»)."
@@ -8757,7 +8757,7 @@
    "imdb": "tt48903037",
    "year": 2026,
    "num": 15451,
-   "links": 18,
+   "links": 20,
    "quality": "480p,720p",
    "rezflix_id": 36355,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-10-09 / OMDb 2026 all agree. TMDB 332635 / tt48903037, first_air 2026-10-09, JP origin, vote_count 2, popularity 3.7204. 18 NoSub mkv (9 eps x 480/720, DSNP WEB-DL SigmaFa; filenames EP01..EP09, no S01 marker — treated as S01). No Persian name in the feed description."
@@ -8867,7 +8867,7 @@
    "imdb": "tt38681839",
    "year": 2026,
    "num": 15479,
-   "links": 17,
+   "links": 18,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36391,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-09 / OMDb 2026– dir N/A all agree. TMDB 338215 / tt38681839, first_air 2026-12-09, PL origin, vote_count 0, popularity 2.2501. 8 SoftSub mkv (E01-E03, 480/720/1080, Film2Media) + 1 teaser. Persian name in the feed description: 'شورش'. E03 same-encode duplicate DROPPED (fasl1720 URL, filename 480p, label said 720)."
@@ -9241,7 +9241,7 @@
    "imdb": "tt37593192",
    "year": 2026,
    "num": 15513,
-   "links": 13,
+   "links": 16,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36449,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-11 Bad Day / OMDb 2026 Bad Day all agree. TMDB 1515392 / tt37593192, released 2026-12-11, origin US, vote_count 14, popularity 8.4007. 3 SoftSub mkv (480p Pahe / 720p+1080p YIFY, Film2Media; sizes 450 MB / 940 MB / 2 GB). Persian name in the feed description: 'روز بد' (search row only)."
@@ -9263,7 +9263,7 @@
    "imdb": "tt38973703",
    "year": 2026,
    "num": 15515,
-   "links": 5,
+   "links": 7,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36452,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-11 Proxies / OMDb 2026 En nombre de otro (Spanish original title; TMDB original_title agrees) all agree. TMDB 1623160 / tt38973703, released 2026-12-11, origin ES, vote_count 0, popularity 2.8539. 2 SoftSub mkv (720p/1080p YIFY, Film2Media; sizes 1.1 GB / 2.4 GB). Persian name in the feed description: 'پراکسی\\u200c ها' (search row only)."
@@ -9274,7 +9274,7 @@
    "imdb": "tt38950598",
    "year": 2026,
    "num": 15516,
-   "links": 3,
+   "links": 9,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36451,
    "identity_note": "Identity verified (parent task + check): feed 2026 / TMDB 2026-12-11 Recep Ivedik 8 - Part 1: On Tab (original Recep İvedik 8 - Bölüm 1: Veresiye) / IMDb tt38950598 agree; OMDb SILENT (no record yet — Response False, not a disagreement). TMDB 1584720 / tt38950598, released 2026-12-11, origin TR, vote_count 4, popularity 40.9298. 3 SoftSub mkv (480p/720p/1080p WEB-DL ValaMovie; sizes 383 MB / 1 GB / 1.7 GB). Persian name in the feed description: 'رجب ایودیک 8' (search row only)."
@@ -9791,7 +9791,7 @@
    "imdb": "tt36881756",
    "year": 2026,
    "num": 15632,
-   "links": 24,
+   "links": 33,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36549,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-17 ted: the animated series / OMDb 2026– Ted: The Animated Series (dir N/A) agree. TMDB 291074 / tt36881756, origin US, votes 0, popularity 5.5714. 9 links (1080p,480p,720p; ValaMovie). Persian: 'تد انیمیشن سریالی' (feed description)."
@@ -9828,6 +9828,39 @@
    "quality": "480p,720p",
    "rezflix_id": 36553,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-17 Sunny Days / OMDb 2026– Günesli Günler (dir N/A) agree. TMDB 345187 / tt50355411, origin TR, votes 1, popularity 1.8422. 2 links (480p,720p; RezFlix). Persian: 'روزهای آفتابی' (feed description)."
+  },
+  {
+   "title": "Redwall",
+   "tmdb": 29904,
+   "imdb": "tt0200369",
+   "year": 1999,
+   "num": 15670,
+   "links": 117,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36516,
+   "identity_note": "Identity verified: feed 1999 / TMDB 1999-09-08 Redwall / OMDb 1999–2002 Redwall (dir N/A) agree. TMDB 29904 / tt0200369, origin GB/CA/FR, votes 25, popularity 9.2874. 117 links (1080p,480p,720p; RezFlix). Persian: 'دیوار سرخ' (feed description)."
+  },
+  {
+   "title": "He's Into Her",
+   "tmdb": 102735,
+   "imdb": "tt11247108",
+   "year": 2021,
+   "num": 15671,
+   "links": 20,
+   "quality": "480p,720p",
+   "rezflix_id": 36518,
+   "identity_note": "Identity verified: feed 2021 / TMDB 2021-05-28 He's Into Her / OMDb 2021– He's Into Her (dir N/A) agree. TMDB 102735 / tt11247108, origin PH, votes 10, popularity 6.1143. 20 links (480p,720p; RezFlix). Persian: 'بهش علاقمنده' (feed description)."
+  },
+  {
+   "title": "Art Detectives",
+   "tmdb": 272947,
+   "imdb": "tt33045989",
+   "year": 2025,
+   "num": 15672,
+   "links": 12,
+   "quality": "1080p,720p",
+   "rezflix_id": 36520,
+   "identity_note": "Identity verified: feed 2025 / TMDB 2025-06-09 Art Detectives / OMDb 2025– Art Detectives (dir N/A) agree. TMDB 272947 / tt33045989, origin US, votes 30, popularity 11.1604. 12 links (1080p,720p; RezFlix). Persian: 'کارآگاهان هنری' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -11456,6 +11489,118 @@
     "1080p": 11,
     "480p": 8,
     "720p": 11
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 13954,
+   "title": "Lottie Dottie Chicken The Movie",
+   "imdb": "tt39482377",
+   "links_before": 2,
+   "links_after": 5,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15159,
+   "title": "Anger Management",
+   "imdb": "tt1986770",
+   "links_before": 225,
+   "links_after": 299,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15347,
+   "title": "The Gallerist",
+   "imdb": "tt34382912",
+   "links_before": 5,
+   "links_after": 10,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15352,
+   "title": "Honey",
+   "imdb": "tt36329495",
+   "links_before": 15,
+   "links_after": 18,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15402,
+   "title": "Gift",
+   "imdb": "tt47963072",
+   "links_before": 8,
+   "links_after": 10,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15451,
+   "title": "Red Light Elegy",
+   "imdb": "tt48903037",
+   "links_before": 18,
+   "links_after": 20,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15479,
+   "title": "Bunt",
+   "imdb": "tt38681839",
+   "links_before": 17,
+   "links_after": 18,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15513,
+   "title": "Bad Day",
+   "imdb": "tt37593192",
+   "links_before": 13,
+   "links_after": 16,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15515,
+   "title": "Proxies",
+   "imdb": "tt38973703",
+   "links_before": 5,
+   "links_after": 7,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15516,
+   "title": "Recep Ivedik 8 - Part 1: On Tab",
+   "imdb": "tt38950598",
+   "links_before": 3,
+   "links_after": 9,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15632,
+   "title": "Ted The Animated Series",
+   "imdb": "tt36881756",
+   "links_before": 24,
+   "links_after": 33,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 85,
+    "480p": 11,
+    "720p": 14
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
