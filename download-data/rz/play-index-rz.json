@@ -693185,6 +693185,53 @@
   },
   "year": 2026
  },
+ "tt50355411": {
+  "imdb": "tt50355411",
+  "num": 15646,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E01",
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Gunesli%20Gunler/fasl1480/Gunesli.Gunler.E001.Hardsub.480p.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": 1,
+    "size_bytes": 528482304,
+    "size_text": "504 MB",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E01",
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Gunesli%20Gunler/fasl1720/Gunesli.Gunler.E001.Hardsub.720p.mp4",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "1 GB",
+    "sub_status": "unverified"
+   }
+  ],
+  "title": "Gunesli Gunler",
+  "tmdb_key": "tv:345187",
+  "type": "series",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
  "tt5045900": {
   "imdb": "tt5045900",
   "num": 13081,
