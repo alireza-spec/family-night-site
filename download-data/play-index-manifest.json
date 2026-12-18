@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 310836,
+ "joined": 310954,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1089,
  "mp4_total": 10727,
@@ -45,12 +45,12 @@
    "play_entries": 15224
   },
   {
-   "bytes": 9633183,
+   "bytes": 9667627,
    "entries": 128,
    "file": "play-index-part-5.json",
    "part": 5,
-   "md5": "8853cf60d08e4a4d3c88fdb2be33b86d",
-   "play_entries": 16030
+   "md5": "92f56414d7330ba2ce2179f1745e398d",
+   "play_entries": 16118
   },
   {
    "bytes": 8314414,
@@ -77,10 +77,12 @@
    "play_entries": 14404
   },
   {
-   "bytes": 9072251,
+   "bytes": 9077343,
    "entries": 168,
    "file": "play-index-part-9.json",
-   "part": 9
+   "part": 9,
+   "md5": "5a13eb6fd593aa2573a3f1d61102f575",
+   "play_entries": 14154
   },
   {
    "bytes": 8763017,
@@ -145,10 +147,12 @@
    "part": "ao"
   },
   {
-   "bytes": 1276882,
+   "bytes": 1283034,
    "entries": 78,
    "file": "mbm/play-index-mbm.json",
-   "part": "mbm"
+   "part": "mbm",
+   "md5": "b46883188b7e5abab4366c6951b8eb1a",
+   "play_entries": 2599
   },
   {
    "bytes": 13361066,
@@ -191,12 +195,12 @@
    "part": "fh"
   },
   {
-   "bytes": 20790069,
+   "bytes": 20790883,
    "entries": 882,
    "file": "rz/play-index-rz.json",
    "part": "rz",
-   "md5": "0a3981f9c0723df19dac60b367397a62",
-   "play_entries": 50014
+   "md5": "947fae31502a29f16fac98e4a1d12e80",
+   "play_entries": 50016
   },
   {
    "bytes": 110614,
@@ -206,6 +210,6 @@
   }
  ],
  "total_entries": 15247,
- "total_play_entries": 317194,
+ "total_play_entries": 317312,
  "unjoined": 3823
 }
