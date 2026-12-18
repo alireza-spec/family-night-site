@@ -612347,6 +612347,68 @@
   },
   "year": 2026
  },
+ "tt18270542": {
+  "imdb": "tt18270542",
+  "num": 15686,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Ray.Gunn.2026.1080p.WEB-DL.6CH.YIFY.Farsi.Sub.Film2Media.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "2.2 GB",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Ray.Gunn.2026.720p.WEB-DL.YIFY.Farsi.Sub.Film2Media.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": 936378368,
+    "size_text": "893 MB",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Ray.Gunn.720p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv",
+    "playit_url": null,
+    "quality": "720p x265",
+    "quality_label": "720p x265",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "1 GB",
+    "sub_status": "unverified"
+   }
+  ],
+  "title": "Ray Gunn",
+  "tmdb_key": "movie:940009",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
  "tt18335416": {
   "imdb": "tt18335416",
   "num": 15429,
@@ -691007,6 +691069,53 @@
   "title": "Who the Hell Is Hamish",
   "tmdb_key": "tv:331480",
   "type": "series",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
+ "tt44632295": {
+  "imdb": "tt44632295",
+  "num": 15687,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Confessions.Of.A.Shaman.2026.1080p.WEBRip.x264.AAC5.1-YTS.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "2.32 GB",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "YTS",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Confessions.Of.A.Shaman.2026.720p.WEBRip.x264.AAC-YTS.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "1.13 GB",
+    "sub_status": "unverified"
+   }
+  ],
+  "title": "Confessions of a Shaman",
+  "tmdb_key": "movie:1536008",
+  "type": "movie",
   "video_mp4": {
    "is_trailer": false,
    "size_bytes": null,
