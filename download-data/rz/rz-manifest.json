@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15677,
- "live_base_head": "406dfb22da0eba717b813535c416826966a70425 (run 20261218T125706Z)",
- "generated": "2026-12-18 (RezFlix run 20261218T125706Z - 1 new RZ titles (#15677, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15678,
+ "live_base_head": "6e35649f79ce2c4eded3121cc963861dfb15e320 (run 20261218T135704Z)",
+ "generated": "2026-12-18 (RezFlix run 20261218T135704Z - 1 new RZ titles (#15678, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 889,
+  "total_titles": 890,
   "movies": 227,
-  "series": 662,
-  "total_links": 50210,
+  "series": 663,
+  "total_links": 50213,
   "by_year": {
    "2024": 7,
-   "2026": 149,
+   "2026": 150,
    "2023": 14,
    "2025": 34,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5368,
+   "1080p": 5369,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16267,
+   "480p": 16268,
    "540p": 295,
    "544p": 140,
    "576p": 181,
-   "720p": 23428,
+   "720p": 23429,
    "720p x265": 1255,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -9894,6 +9894,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36555,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-22 The Witch Farm / OMDb 2026– The Witch Farm (dir N/A) agree. TMDB 340566 / tt41492493, origin GB, votes 10, popularity 3.6349. 3 links (1080p,480p,720p; ValaMovie). Persian: 'مزرعه جادوگر' (feed description)."
+  },
+  {
+   "title": "Calling All Villains",
+   "tmdb": 340659,
+   "imdb": "tt43714804",
+   "year": 2026,
+   "num": 15678,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36559,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-10-31 Calling All Villains / OMDb 2026– Calling All Villains (dir N/A) agree. TMDB 340659 / tt43714804, origin AU/US, votes 5, popularity 1.6977. 3 links (1080p,480p,720p; NextMovie). Persian: 'فراخوان تمام شرورها' (feed description)."
   }
  ],
  "trailer_keys_added": [
