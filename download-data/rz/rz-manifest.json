@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15682,
+ "end_num": 15678,
  "live_base_head": "e70d78868bb9718e1e1188e170a61c32812b00e7 (run 20261218T165705Z)",
- "generated": "2026-12-18 (RezFlix run 20261218T165705Z - 1 new RZ titles (#15682, 3 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 5)",
+ "generated": "2026-12-18 (remediation: rz #15682 removed (ValaMovie-only, H3 collision), Ted #15632 restored to 1826 state)",
  "counts": {
-  "total_titles": 891,
+  "total_titles": 890,
   "movies": 227,
-  "series": 664,
-  "total_links": 50247,
+  "series": 663,
+  "total_links": 50235,
   "by_year": {
    "2024": 7,
-   "2026": 151,
+   "2026": 150,
    "2023": 14,
    "2025": 34,
    "2014": 4,
@@ -9791,7 +9791,7 @@
    "imdb": "tt36881756",
    "year": 2026,
    "num": 15632,
-   "links": 58,
+   "links": 49,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36549,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-17 ted: the animated series / OMDb 2026– Ted: The Animated Series (dir N/A) agree. TMDB 291074 / tt36881756, origin US, votes 0, popularity 5.5714. 9 links (1080p,480p,720p; ValaMovie). Persian: 'تد انیمیشن سریالی' (feed description)."
@@ -9905,17 +9905,6 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36559,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-10-31 Calling All Villains / OMDb 2026– Calling All Villains (dir N/A) agree. TMDB 340659 / tt43714804, origin AU/US, votes 5, popularity 1.6977. 3 links (1080p,480p,720p; NextMovie). Persian: 'فراخوان تمام شرورها' (feed description)."
-  },
-  {
-   "title": "Frisco King",
-   "tmdb": 296244,
-   "imdb": "tt37196475",
-   "year": 2026,
-   "num": 15682,
-   "links": 3,
-   "quality": "1080p,480p,720p",
-   "rezflix_id": 36560,
-   "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-18 Frisco King / OMDb 2027– Frisco King (dir N/A) agree. TMDB 296244 / tt37196475, origin US, votes 1, popularity 10.6401. 3 links (1080p,480p,720p; ValaMovie). Persian: 'فریسکو کینگ' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -11839,5 +11828,6 @@
     "teaser_only": true
    }
   ]
- }
+ },
+ "entries": []
 }
