@@ -1,115 +1,16 @@
 {
- "generated_at": "2026-12-19T02:44:32Z",
+ "generated_at": "2026-12-19T09:47:01Z",
  "date": "2026-12-19",
  "events": [
-  {
-   "id": "anten:189034",
-   "title": "بسکتبال: لس آنجلس لیکرز – مینه سوتا تیمبرولوز",
-   "comp": "بسکتبال NBA",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2026/10/13/B/81e66ca8-1c36-4e1c-8a8c-d8a5608c403b.jpg",
-   "alt": "بسکتبال: لس آنجلس لیکرز – مینه سوتا تیمبرولوز — بسکتبال NBA",
-   "start": 1797642600000,
-   "dur": 120,
-   "end": 1797649800,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189034,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189034/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189034/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189034,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189034/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189034/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/6bf79e32-f2cd-4c1d-acfc-2ca16d2d4350.png",
-   "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/77bb2e1c-b0d6-47d2-ab6a-d2b349d3225b.png",
-   "sportName": "بسکتبال"
-  },
-  {
-   "id": "f360:2026121863",
-   "title": "ونکوور وایتکپس – نیو انگلند",
-   "comp": "ام‌ال‌اس",
-   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1-%D9%BE%D8%AE%D8%B4-%D8%B2%D9%86%D8%AF%D9%87-%D9%88%D9%86%DA%A9%D9%88%D9%88%D8%B1-%D9%86%DB%8C%D9%88%D8%A7%D9%86%DA%AF%D9%84%D9%86%D8%AF.jpg",
-   "alt": "ونکوور وایتکپس – نیو انگلند — ام‌ال‌اس",
-   "start": 1797645600000,
-   "dur": 120,
-   "end": 1797652800,
-   "src": "f360",
-   "code": 2026121863,
-   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=eBEa9dd453DF423",
-   "hls": null,
-   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/20/22845.png?width=72&q=100",
-   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2023/06/13/uploads/teams/2023/06/13/641_thumb.png?width=72&q=100",
-   "sportName": "فوتبال",
-   "servers": [
-    {
-     "key": "aparat",
-     "label": "سرور آپارات اسپورت",
-     "src": "f360",
-     "code": 2026121863,
-     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=eBEa9dd453DF423"
-    },
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189023,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189023/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189023/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "end_estimated": true
-  },
-  {
-   "id": "anten:189025",
-   "title": "بریزبن رور – وسترن سیدنی",
-   "comp": "هفته 9 لیگ آ استرالیا",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2024/1/6/A/9fa8ea3a-d519-42eb-881e-2fad03cf57ab.jpg",
-   "alt": "بریزبن رور – وسترن سیدنی — هفته 9 لیگ آ استرالیا",
-   "start": 1797660000000,
-   "dur": 120,
-   "end": 1797667200,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189025,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189025/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189025/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189025,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189025/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189025/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/2e23d064-0fa0-41e1-9c8e-e467e5d6efc6.png",
-   "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/c0f5863d-5d75-4983-a3b7-7d092ec561ab.png",
-   "sportName": "فوتبال"
-  },
   {
    "id": "anten:189026",
    "title": "ملبورن سیتی – ملبورن ویکتوری",
    "comp": "هفته 9 لیگ آ استرالیا",
    "img": "https://static.r1-edge-v2.s3mer.net/images/2024/1/6/A/9fa8ea3a-d519-42eb-881e-2fad03cf57ab.jpg",
    "alt": "ملبورن سیتی – ملبورن ویکتوری — هفته 9 لیگ آ استرالیا",
-   "start": 1797669600000,
+   "start": 1797669900000,
    "dur": 120,
-   "end": 1797676800,
+   "end": 1797677100,
    "end_estimated": true,
    "src": "anten",
    "anten_id": 189026,
@@ -130,37 +31,6 @@
    ],
    "hostLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/989ef2c8-394b-4bf6-85dc-b89554efaf44.png",
    "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/59ec344e-5eaa-487c-a56e-c3042b0a6e74.png",
-   "sportName": "فوتبال"
-  },
-  {
-   "id": "anten:189587",
-   "title": "پتوی لاله اصفهان – سرخ پوشان شهرضا",
-   "comp": "پخش اختصاصی باشگاه",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/e1218403-9438-4426-8717-d04ee92b2461/e1218403-9438-4426-8717-d04ee92b2461.png",
-   "alt": "پتوی لاله اصفهان – سرخ پوشان شهرضا — پخش اختصاصی باشگاه",
-   "start": 1797679800000,
-   "dur": 120,
-   "end": 1797687000,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189587,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189587/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189587/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189587,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189587/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189587/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": null,
-   "guestLogo": null,
    "sportName": "فوتبال"
   },
   {
@@ -284,6 +154,37 @@
    "sportName": "فوتبال"
   },
   {
+   "id": "anten:189616",
+   "title": "سایر ورزش ها: مسابقات دارت قهرمانی جهان",
+   "comp": "دارت قهرمانی جهان (PDC)",
+   "img": "https://static.r1-edge-v2.s3mer.net/images/2020/12/26/D/e5337f90-ca77-41b2-bea8-219e54ea08cf.png",
+   "alt": "سایر ورزش ها: مسابقات دارت قهرمانی جهان — دارت قهرمانی جهان (PDC)",
+   "start": 1797683400000,
+   "dur": 120,
+   "end": 1797690600,
+   "end_estimated": true,
+   "src": "anten",
+   "anten_id": 189616,
+   "embed_stream_id": null,
+   "urlaccess_hq": "https://api2.anten.ir/programs/189616/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/189616/urlaccess/lq",
+   "servers": [
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189616,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189616/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189616/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "hostLogo": null,
+   "guestLogo": null,
+   "sportName": "سایر ورزش ها"
+  },
+  {
    "id": "anten:189031",
    "title": "گل گهر سیرجان – پرسپولیس",
    "comp": "هفته 16 لیگ برتر ایران",
@@ -347,10 +248,10 @@
   },
   {
    "id": "anten:189613",
-   "title": "اسنوکر: مسابقات اسنوکر آزاد اسکاتلند",
-   "comp": "اسنوکر آزاد اسکاتلند",
+   "title": "اسنوکر: اسنوکر ژو یوئلونگ – پانگ جونسو",
+   "comp": "نیمه نهایی اسنوکر آزاد اسکاتلند",
    "img": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/300c9acb-dd23-49a6-b14c-0b3474e5d5ac.png",
-   "alt": "اسنوکر: مسابقات اسنوکر آزاد اسکاتلند — اسنوکر آزاد اسکاتلند",
+   "alt": "اسنوکر: اسنوکر ژو یوئلونگ – پانگ جونسو — نیمه نهایی اسنوکر آزاد اسکاتلند",
    "start": 1797685200000,
    "dur": 120,
    "end": 1797692400,
@@ -466,37 +367,37 @@
    "end_estimated": true
   },
   {
-   "id": "f360:2026121865",
-   "title": "منچسترسیتی – هال سیتی",
+   "id": "f360:2026121872",
+   "title": "بورنموث – کاونتری سیتی",
    "comp": "لیگ برتر انگلیس",
-   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1-%D9%BE%D8%AE%D8%B4-%D8%B2%D9%86%D8%AF%D9%87-%D8%B3%DB%8C%D8%AA%DB%8C-%D9%87%D8%A7%D9%84-%D8%B3%DB%8C%D8%AA%DB%8C.jpg",
-   "alt": "منچسترسیتی – هال سیتی — لیگ برتر انگلیس",
+   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1-%D9%BE%D8%AE%D8%B4-%D8%B2%D9%86%D8%AF%D9%87-%D8%A8%D9%88%D8%B1%D9%86%D9%85%D9%88%D8%AB-%DA%A9%D8%A7%D9%88%D9%86%D8%AA%D8%B1%DB%8C.jpg",
+   "alt": "بورنموث – کاونتری سیتی — لیگ برتر انگلیس",
    "start": 1797692400000,
    "dur": 120,
    "end": 1797699600,
    "src": "f360",
-   "code": 2026121865,
-   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=GJ0bcecb8842EAC",
+   "code": 2026121872,
+   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=wtn5e317EC1EC89",
    "hls": null,
-   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/11/24/25696_6GVNECv.png?width=72&q=100",
-   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/20/24032.png?width=72&q=100",
+   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/20/25054.png?width=72&q=100",
+   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/20/26131.png?width=72&q=100",
    "sportName": "فوتبال",
    "servers": [
     {
      "key": "aparat",
      "label": "سرور آپارات اسپورت",
      "src": "f360",
-     "code": 2026121865,
-     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=GJ0bcecb8842EAC"
+     "code": 2026121872,
+     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=wtn5e317EC1EC89"
     },
     {
      "key": "anten",
      "label": "سرور آنتن",
      "src": "anten",
-     "anten_id": 189010,
+     "anten_id": 189008,
      "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189010/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189010/urlaccess/lq",
+     "urlaccess_hq": "https://api2.anten.ir/programs/189008/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189008/urlaccess/lq",
      "embed": null
     }
    ],
@@ -540,37 +441,37 @@
    "end_estimated": true
   },
   {
-   "id": "f360:2026121872",
-   "title": "بورنموث – کاونتری سیتی",
+   "id": "f360:2026121865",
+   "title": "منچسترسیتی – هال سیتی",
    "comp": "لیگ برتر انگلیس",
-   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1-%D9%BE%D8%AE%D8%B4-%D8%B2%D9%86%D8%AF%D9%87-%D8%A8%D9%88%D8%B1%D9%86%D9%85%D9%88%D8%AB-%DA%A9%D8%A7%D9%88%D9%86%D8%AA%D8%B1%DB%8C.jpg",
-   "alt": "بورنموث – کاونتری سیتی — لیگ برتر انگلیس",
+   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1-%D9%BE%D8%AE%D8%B4-%D8%B2%D9%86%D8%AF%D9%87-%D8%B3%DB%8C%D8%AA%DB%8C-%D9%87%D8%A7%D9%84-%D8%B3%DB%8C%D8%AA%DB%8C.jpg",
+   "alt": "منچسترسیتی – هال سیتی — لیگ برتر انگلیس",
    "start": 1797692400000,
    "dur": 120,
    "end": 1797699600,
    "src": "f360",
-   "code": 2026121872,
-   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=wtn5e317EC1EC89",
+   "code": 2026121865,
+   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=GJ0bcecb8842EAC",
    "hls": null,
-   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/20/25054.png?width=72&q=100",
-   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/20/26131.png?width=72&q=100",
+   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/11/24/25696_6GVNECv.png?width=72&q=100",
+   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/20/24032.png?width=72&q=100",
    "sportName": "فوتبال",
    "servers": [
     {
      "key": "aparat",
      "label": "سرور آپارات اسپورت",
      "src": "f360",
-     "code": 2026121872,
-     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=wtn5e317EC1EC89"
+     "code": 2026121865,
+     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=GJ0bcecb8842EAC"
     },
     {
      "key": "anten",
      "label": "سرور آنتن",
      "src": "anten",
-     "anten_id": 189008,
+     "anten_id": 189010,
      "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189008/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189008/urlaccess/lq",
+     "urlaccess_hq": "https://api2.anten.ir/programs/189010/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189010/urlaccess/lq",
      "embed": null
     }
    ],
@@ -630,33 +531,16 @@
      "src": "f360",
      "code": 2026121870,
      "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=BfpeffadD8F60E8"
-    }
-   ],
-   "end_estimated": true
-  },
-  {
-   "id": "f360:2026121876",
-   "title": "گالاتاسرای – آلانیا اسپور",
-   "comp": "سوپرلیگ ترکیه",
-   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1_%D9%BE%D8%AE%D8%B4_%D8%B2%D9%86%D8%AF%D9%87_%DA%AF%D8%A7%D9%84%D8%A7%D8%AA%D8%A7%D8%B3%D8%B1%D8%A7%DB%8C_%D8%A2%D9%84%D8%A7%D9%86%DB%8C%D8%A7_%D8%A7%D8%B3%D9%BE%D9%88%D8%B1_sYClyxH.jpg",
-   "alt": "گالاتاسرای – آلانیا اسپور — سوپرلیگ ترکیه",
-   "start": 1797696000000,
-   "dur": 120,
-   "end": 1797703200,
-   "src": "f360",
-   "code": 2026121876,
-   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=b1L1988a6FE36AB",
-   "hls": null,
-   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2025/08/11/fifi.png?width=72&q=100",
-   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/20/22635.png?width=72&q=100",
-   "sportName": "فوتبال",
-   "servers": [
+    },
     {
-     "key": "aparat",
-     "label": "سرور آپارات اسپورت",
-     "src": "f360",
-     "code": 2026121876,
-     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=b1L1988a6FE36AB"
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189022,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189022/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189022/urlaccess/lq",
+     "embed": null
     }
    ],
    "end_estimated": true
@@ -684,6 +568,33 @@
      "src": "f360",
      "code": 2026121875,
      "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=iekc0cd7B3A9E99"
+    }
+   ],
+   "end_estimated": true
+  },
+  {
+   "id": "f360:2026121876",
+   "title": "گالاتاسرای – آلانیا اسپور",
+   "comp": "سوپرلیگ ترکیه",
+   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1_%D9%BE%D8%AE%D8%B4_%D8%B2%D9%86%D8%AF%D9%87_%DA%AF%D8%A7%D9%84%D8%A7%D8%AA%D8%A7%D8%B3%D8%B1%D8%A7%DB%8C_%D8%A2%D9%84%D8%A7%D9%86%DB%8C%D8%A7_%D8%A7%D8%B3%D9%BE%D9%88%D8%B1_sYClyxH.jpg",
+   "alt": "گالاتاسرای – آلانیا اسپور — سوپرلیگ ترکیه",
+   "start": 1797696000000,
+   "dur": 120,
+   "end": 1797703200,
+   "src": "f360",
+   "code": 2026121876,
+   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=b1L1988a6FE36AB",
+   "hls": null,
+   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2025/08/11/fifi.png?width=72&q=100",
+   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/20/22635.png?width=72&q=100",
+   "sportName": "فوتبال",
+   "servers": [
+    {
+     "key": "aparat",
+     "label": "سرور آپارات اسپورت",
+     "src": "f360",
+     "code": 2026121876,
+     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=b1L1988a6FE36AB"
     }
    ],
    "end_estimated": true
@@ -819,37 +730,6 @@
    "end_estimated": true
   },
   {
-   "id": "anten:189290",
-   "title": "والیبال: بلچاتوف – چستوخوا",
-   "comp": "هفته 12 لیگ برتر والیبال لهستان",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2023/11/9/A/fd7a6da7-8196-48f9-919b-a53db9810cda.png",
-   "alt": "والیبال: بلچاتوف – چستوخوا — هفته 12 لیگ برتر والیبال لهستان",
-   "start": 1797699600000,
-   "dur": 120,
-   "end": 1797706800,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189290,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189290/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189290/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189290,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189290/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189290/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2021/10/9/C/df91fb99-0033-4648-9385-4f9ad876c953.png",
-   "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2024/9/17/B/269ccc67-8651-4ce8-8a91-b30b43b8fede.png",
-   "sportName": "والیبال"
-  },
-  {
    "id": "f360:2026121859",
    "title": "لیورپول – تاتنهام",
    "comp": "لیگ برتر انگلیس",
@@ -860,12 +740,19 @@
    "end": 1797708600,
    "src": "f360",
    "code": 2026121859,
-   "get_hls_url": null,
+   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=ZM2171b9EB11D02",
    "hls": null,
    "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2024/09/07/3745.png?width=72&q=100",
    "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/11/24/25409_Fk83acI.png?width=72&q=100",
    "sportName": "فوتبال",
    "servers": [
+    {
+     "key": "aparat",
+     "label": "سرور آپارات اسپورت",
+     "src": "f360",
+     "code": 2026121859,
+     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=ZM2171b9EB11D02"
+    },
     {
      "key": "anten",
      "label": "سرور آنتن",
@@ -990,10 +877,10 @@
   },
   {
    "id": "anten:189614",
-   "title": "اسنوکر: مسابقات اسنوکر آزاد اسکاتلند",
-   "comp": "اسنوکر آزاد اسکاتلند",
+   "title": "اسنوکر: اسنوکر جان هیگینز – وو ییزه",
+   "comp": "نیمه نهایی اسنوکر آزاد اسکاتلند",
    "img": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/300c9acb-dd23-49a6-b14c-0b3474e5d5ac.png",
-   "alt": "اسنوکر: مسابقات اسنوکر آزاد اسکاتلند — اسنوکر آزاد اسکاتلند",
+   "alt": "اسنوکر: اسنوکر جان هیگینز – وو ییزه — نیمه نهایی اسنوکر آزاد اسکاتلند",
    "start": 1797706800000,
    "dur": 120,
    "end": 1797714000,
@@ -1307,6 +1194,37 @@
    "sportName": "فوتبال"
   },
   {
+   "id": "anten:189632",
+   "title": "نام اوران کوهسار البرز – شیرانمهر البرز",
+   "comp": "پخش اختصاصی باشگاه",
+   "img": "https://static.r1-edge-v2.s3mer.net/images/2025/4/13/B/3a1aa09a-505b-4589-854c-37a5d4a441e6.jpg",
+   "alt": "نام اوران کوهسار البرز – شیرانمهر البرز — پخش اختصاصی باشگاه",
+   "start": 1797764400000,
+   "dur": 120,
+   "end": 1797771600,
+   "end_estimated": true,
+   "src": "anten",
+   "anten_id": 189632,
+   "embed_stream_id": null,
+   "urlaccess_hq": "https://api2.anten.ir/programs/189632/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/189632/urlaccess/lq",
+   "servers": [
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189632,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189632/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189632/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "hostLogo": null,
+   "guestLogo": null,
+   "sportName": "فوتبال"
+  },
+  {
    "id": "anten:189051",
    "title": "فیورنتینا – بولونیا",
    "comp": "هفته 16 سری آ ایتالیا",
@@ -1369,6 +1287,37 @@
    "sportName": "فوتبال"
   },
   {
+   "id": "anten:189619",
+   "title": "اسنوکر: فینال اسنوکر آزاد اسکاتلند",
+   "comp": "فینال اسنوکر آزاد اسکاتلند",
+   "img": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/300c9acb-dd23-49a6-b14c-0b3474e5d5ac.png",
+   "alt": "اسنوکر: فینال اسنوکر آزاد اسکاتلند — فینال اسنوکر آزاد اسکاتلند",
+   "start": 1797771600000,
+   "dur": 120,
+   "end": 1797778800,
+   "end_estimated": true,
+   "src": "anten",
+   "anten_id": 189619,
+   "embed_stream_id": null,
+   "urlaccess_hq": "https://api2.anten.ir/programs/189619/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/189619/urlaccess/lq",
+   "servers": [
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189619,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189619/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189619/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "hostLogo": null,
+   "guestLogo": null,
+   "sportName": "اسنوکر"
+  },
+  {
    "id": "anten:189610",
    "title": "والیبال: رده بندی والیبال قهرمانی باشگاه های جهان",
    "comp": "رده بندی والیبال قهرمانی باشگاه‌های جهان",
@@ -1398,6 +1347,70 @@
    "hostLogo": null,
    "guestLogo": null,
    "sportName": "والیبال"
+  },
+  {
+   "id": "f360:2026121952",
+   "title": "برایتون – ایپسویچ تاون",
+   "comp": "لیگ برتر انگلیس",
+   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1_%D9%BE%D8%AE%D8%B4_%D8%B2%D9%86%D8%AF%D9%87_%D8%A8%D8%B1%D8%A7%DB%8C%D8%AA%D9%88%D9%86_%D8%A7%DB%8C%D9%BE%D8%B3%D9%88%DB%8C%DA%86_%D8%AA%D8%A7%D9%88%D9%86.jpg",
+   "alt": "برایتون – ایپسویچ تاون — لیگ برتر انگلیس",
+   "start": 1797775200000,
+   "dur": 120,
+   "end": 1797782400,
+   "src": "f360",
+   "code": 2026121952,
+   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=R2p3d4db99D5E54",
+   "hls": null,
+   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/11/24/25738_jGrz81P.png?width=72&q=100",
+   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/20/26071.png?width=72&q=100",
+   "sportName": "فوتبال",
+   "servers": [
+    {
+     "key": "aparat",
+     "label": "سرور آپارات اسپورت",
+     "src": "f360",
+     "code": 2026121952,
+     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=R2p3d4db99D5E54"
+    }
+   ],
+   "end_estimated": true
+  },
+  {
+   "id": "f360:2026121950",
+   "title": "ساندرلند – کریستال پالاس",
+   "comp": "لیگ برتر انگلیس",
+   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1_%D9%BE%D8%AE%D8%B4_%D8%B2%D9%86%D8%AF%D9%87_%D8%B3%D8%A7%D9%86%D8%AF%D8%B1%D9%84%D9%86%D8%AF_%DA%A9%D8%B1%DB%8C%D8%B3%D8%AA%D8%A7%D9%84_%D9%BE%D8%A7%D9%84%D8%A7%D8%B3.jpg",
+   "alt": "ساندرلند – کریستال پالاس — لیگ برتر انگلیس",
+   "start": 1797775200000,
+   "dur": 120,
+   "end": 1797782400,
+   "src": "f360",
+   "code": 2026121950,
+   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=JDC54c8cD3FCB27",
+   "hls": null,
+   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/02/20/26518.png?width=72&q=100",
+   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/11/24/25632_79tMJJ4.png?width=72&q=100",
+   "sportName": "فوتبال",
+   "servers": [
+    {
+     "key": "aparat",
+     "label": "سرور آپارات اسپورت",
+     "src": "f360",
+     "code": 2026121950,
+     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=JDC54c8cD3FCB27"
+    },
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189036,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189036/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189036/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "end_estimated": true
   },
   {
    "id": "anten:189035",
@@ -1431,37 +1444,6 @@
    "sportName": "فوتبال"
   },
   {
-   "id": "anten:189036",
-   "title": "ساندرلند – کریستال پالاس",
-   "comp": "هفته 16 لیگ برتر انگلیس",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2026/8/16/D/ff6384bb-9c83-4d80-ab3f-a01b5cae8f88.jpg",
-   "alt": "ساندرلند – کریستال پالاس — هفته 16 لیگ برتر انگلیس",
-   "start": 1797775200000,
-   "dur": 120,
-   "end": 1797782400,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189036,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189036/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189036/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189036,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189036/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189036/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/eb8c430a-30cc-4565-9a4e-706ab0d2df42.png",
-   "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/95bc713d-6ff9-4249-a46c-b7d79fa1f608.png",
-   "sportName": "فوتبال"
-  },
-  {
    "id": "anten:189052",
    "title": "تورینو – کالیاری",
    "comp": "هفته 16 سری آ ایتالیا",
@@ -1491,6 +1473,33 @@
    "hostLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/b9b7b32b-70bf-4e09-a7e9-8439bb98490b.png",
    "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/512935b6-a418-4728-bb78-a51a04700940.png",
    "sportName": "فوتبال"
+  },
+  {
+   "id": "f360:2026121946",
+   "title": "سلتاویگو – اتلتیکو مادرید",
+   "comp": "لالیگا اسپانیا",
+   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1-%D9%BE%D8%AE%D8%B4-%D8%B2%D9%86%D8%AF%D9%87-%D8%B3%D9%84%D8%AA%D8%A7-%D8%A7%D8%AA%D9%84%D8%AA%DB%8C_mUK7XDk.jpg",
+   "alt": "سلتاویگو – اتلتیکو مادرید — لالیگا اسپانیا",
+   "start": 1797779700000,
+   "dur": 120,
+   "end": 1797786900,
+   "src": "f360",
+   "code": 2026121946,
+   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=Q7j3f79f572CC30",
+   "hls": null,
+   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/11/24/26127_EjW7I9h.png?width=72&q=100",
+   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2024/09/01/atheltico.png?width=72&q=100",
+   "sportName": "فوتبال",
+   "servers": [
+    {
+     "key": "aparat",
+     "label": "سرور آپارات اسپورت",
+     "src": "f360",
+     "code": 2026121946,
+     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=Q7j3f79f572CC30"
+    }
+   ],
+   "end_estimated": true
   },
   {
    "id": "anten:189047",
@@ -1555,21 +1564,29 @@
    "sportName": "فوتبال"
   },
   {
-   "id": "anten:189065",
-   "title": "النصر عربستان – الخلود",
-   "comp": "نیمه نهایی سوپرکاپ عربستان",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2026/8/16/D/ff6384bb-9c83-4d80-ab3f-a01b5cae8f88.jpg",
-   "alt": "النصر عربستان – الخلود — نیمه نهایی سوپرکاپ عربستان",
+   "id": "f360:2026121945",
+   "title": "النصر – الخلود",
+   "comp": "سوپرجام عربستان",
+   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1-%D9%BE%D8%AE%D8%B4-%D8%B2%D9%86%D8%AF%D9%87-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D8%AE%D9%84%D9%88%D8%AF_xBrUWmq.jpg",
+   "alt": "النصر – الخلود — سوپرجام عربستان",
    "start": 1797782400000,
    "dur": 120,
    "end": 1797789600,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189065,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189065/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189065/urlaccess/lq",
+   "src": "f360",
+   "code": 2026121945,
+   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=fiKa24b2D5D1FB5",
+   "hls": null,
+   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/06/02/32646.png?width=72&q=100",
+   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2025/02/25/image_31.png?width=72&q=100",
+   "sportName": "فوتبال",
    "servers": [
+    {
+     "key": "aparat",
+     "label": "سرور آپارات اسپورت",
+     "src": "f360",
+     "code": 2026121945,
+     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=fiKa24b2D5D1FB5"
+    },
     {
      "key": "anten",
      "label": "سرور آنتن",
@@ -1581,9 +1598,7 @@
      "embed": null
     }
    ],
-   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2025/5/20/B/53582e54-1612-4446-99d9-75d09c607e10.png",
-   "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2025/9/14/B/a131537b-c4b3-4fa5-9c7a-6bc079ea4561.png",
-   "sportName": "فوتبال"
+   "end_estimated": true
   },
   {
    "id": "anten:189068",
@@ -1803,6 +1818,37 @@
    "sportName": "فوتبال"
   },
   {
+   "id": "anten:189634",
+   "title": "برجام با اجرای محمدرضا احمدی",
+   "comp": "ویژه برنامه ورزش سه",
+   "img": "https://static.r1-edge-v2.s3mer.net/images/2026/11/28/C/04f0c447-51a0-4f95-9fec-af1bce95b947.jpg",
+   "alt": "برجام با اجرای محمدرضا احمدی — ویژه برنامه ورزش سه",
+   "start": 1797791400000,
+   "dur": 120,
+   "end": 1797798600,
+   "end_estimated": true,
+   "src": "anten",
+   "anten_id": 189634,
+   "embed_stream_id": null,
+   "urlaccess_hq": "https://api2.anten.ir/programs/189634/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/189634/urlaccess/lq",
+   "servers": [
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189634,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189634/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189634/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "hostLogo": null,
+   "guestLogo": null,
+   "sportName": "فوتبال"
+  },
+  {
    "id": "anten:189061",
    "title": "آیندهوون – زوله",
    "comp": "هفته  اردیویسه هلند",
@@ -1834,21 +1880,60 @@
    "sportName": "فوتبال"
   },
   {
-   "id": "anten:189055",
+   "id": "anten:189620",
+   "title": "اسنوکر: فینال اسنوکر آزاد اسکاتلند",
+   "comp": "فینال اسنوکر آزاد اسکاتلند",
+   "img": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/300c9acb-dd23-49a6-b14c-0b3474e5d5ac.png",
+   "alt": "اسنوکر: فینال اسنوکر آزاد اسکاتلند — فینال اسنوکر آزاد اسکاتلند",
+   "start": 1797793200000,
+   "dur": 120,
+   "end": 1797800400,
+   "end_estimated": true,
+   "src": "anten",
+   "anten_id": 189620,
+   "embed_stream_id": null,
+   "urlaccess_hq": "https://api2.anten.ir/programs/189620/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/189620/urlaccess/lq",
+   "servers": [
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189620,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189620/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189620/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "hostLogo": null,
+   "guestLogo": null,
+   "sportName": "اسنوکر"
+  },
+  {
+   "id": "f360:2026121947",
    "title": "آتالانتا – ناپولی",
-   "comp": "هفته 16 سری آ ایتالیا",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2025/2/16/D/a7038be3-0352-46c4-8be1-ac1d19a88068.jpg",
-   "alt": "آتالانتا – ناپولی — هفته 16 سری آ ایتالیا",
+   "comp": "سری آ ایتالیا",
+   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1-%D9%BE%D8%AE%D8%B4-%D8%B2%D9%86%D8%AF%D9%87-%D8%A2%D8%AA%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%A7-%D9%86%D8%A7%D9%BE%D9%88%D9%84%DB%8C_CnaD75t.jpg",
+   "alt": "آتالانتا – ناپولی — سری آ ایتالیا",
    "start": 1797795900000,
    "dur": 120,
    "end": 1797803100,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189055,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189055/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189055/urlaccess/lq",
+   "src": "f360",
+   "code": 2026121947,
+   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=v0oaf86156E87AD",
+   "hls": null,
+   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/11/24/25867_Vck4VLs.png?width=72&q=100",
+   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2024/09/15/SSC_Napoli_2024_deep_blue_navy.png?width=72&q=100",
+   "sportName": "فوتبال",
    "servers": [
+    {
+     "key": "aparat",
+     "label": "سرور آپارات اسپورت",
+     "src": "f360",
+     "code": 2026121947,
+     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=v0oaf86156E87AD"
+    },
     {
      "key": "anten",
      "label": "سرور آنتن",
@@ -1860,9 +1945,34 @@
      "embed": null
     }
    ],
-   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2026/5/25/B/15423afd-5142-47f2-be88-c71504e2b073.png",
-   "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2025/9/21/B/7074a769-bb1c-4539-8c01-88ee95f5fd69.png",
-   "sportName": "فوتبال"
+   "end_estimated": true
+  },
+  {
+   "id": "f360:2026121944",
+   "title": "دپورتیوو آکرونیا – رئال مادرید",
+   "comp": "لالیگا اسپانیا",
+   "img": "https://static.football360.ir/nesta2/media/posts_stream/covers/%DA%A9%D8%A7%D9%88%D8%B1_%D9%BE%D8%AE%D8%B4_%D8%B2%D9%86%D8%AF%D9%87_%D8%AF%D9%BE%D9%88%D8%B1%D8%AA%DB%8C%D9%88%D9%88_%D8%B1%D8%A6%D8%A7%D9%84_%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF.jpg",
+   "alt": "دپورتیوو آکرونیا – رئال مادرید — لالیگا اسپانیا",
+   "start": 1797796800000,
+   "dur": 120,
+   "end": 1797804000,
+   "src": "f360",
+   "code": 2026121944,
+   "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=Arw7ec97EB1E4F6",
+   "hls": null,
+   "hostLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2022/03/24/25648.png?width=72&q=100",
+   "guestLogo": "https://static.football360.ir/nesta2/media/uploads/teams/2021/11/24/25461_Xld7c76.png?width=72&q=100",
+   "sportName": "فوتبال",
+   "servers": [
+    {
+     "key": "aparat",
+     "label": "سرور آپارات اسپورت",
+     "src": "f360",
+     "code": 2026121944,
+     "get_hls_url": "https://www.aparatsport.com/adele/getHls2?stream_id=Arw7ec97EB1E4F6"
+    }
+   ],
+   "end_estimated": true
   },
   {
    "id": "anten:189049",
@@ -1928,10 +2038,10 @@
   },
   {
    "id": "anten:189078",
-   "title": "بسکتبال: سن آنتونیو اسپرز – نیو اورلینز پلیکانز",
+   "title": "بسکتبال: آتلانتا هاکس – اوکلاهاما سیتی تاندر",
    "comp": "بسکتبال NBA",
    "img": "https://static.r1-edge-v2.s3mer.net/images/2026/10/13/B/81e66ca8-1c36-4e1c-8a8c-d8a5608c403b.jpg",
-   "alt": "بسکتبال: سن آنتونیو اسپرز – نیو اورلینز پلیکانز — بسکتبال NBA",
+   "alt": "بسکتبال: آتلانتا هاکس – اوکلاهاما سیتی تاندر — بسکتبال NBA",
    "start": 1797811800000,
    "dur": 120,
    "end": 1797819000,
@@ -1953,8 +2063,8 @@
      "embed": null
     }
    ],
-   "hostLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/9391be43-e80c-4046-8c9c-34004dc92a02.png",
-   "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/717c0cfd-304f-416b-ab1a-78300bb1ce04.png",
+   "hostLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/b5285dd1-186d-4065-9007-bf6c19f05ade.png",
+   "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/7d77f6b4-d432-44ef-90e4-39b0ab91d484.png",
    "sportName": "بسکتبال"
   },
   {
@@ -2051,6 +2161,68 @@
    "sportName": "فوتبال"
   },
   {
+   "id": "anten:189635",
+   "title": "اسنوکر: مسابقات اسنوکر لیگ قهرمانی",
+   "comp": "اسنوکر لیگ قهرمانی",
+   "img": "https://static.r1-edge-v2.s3mer.net/images/2022/12/18/C/e0d69c54-db95-40fd-94a5-410e0f2a9ad2.jpg",
+   "alt": "اسنوکر: مسابقات اسنوکر لیگ قهرمانی — اسنوکر لیگ قهرمانی",
+   "start": 1797850800000,
+   "dur": 120,
+   "end": 1797858000,
+   "end_estimated": true,
+   "src": "anten",
+   "anten_id": 189635,
+   "embed_stream_id": null,
+   "urlaccess_hq": "https://api2.anten.ir/programs/189635/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/189635/urlaccess/lq",
+   "servers": [
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189635,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189635/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189635/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "hostLogo": null,
+   "guestLogo": null,
+   "sportName": "اسنوکر"
+  },
+  {
+   "id": "anten:189636",
+   "title": "اسنوکر: اسنوکر حسین وفایی – جکسون پیج",
+   "comp": "اسنوکر لیگ قهرمانی",
+   "img": "https://static.r1-edge-v2.s3mer.net/images/2022/12/18/C/e0d69c54-db95-40fd-94a5-410e0f2a9ad2.jpg",
+   "alt": "اسنوکر: اسنوکر حسین وفایی – جکسون پیج — اسنوکر لیگ قهرمانی",
+   "start": 1797850800000,
+   "dur": 120,
+   "end": 1797858000,
+   "end_estimated": true,
+   "src": "anten",
+   "anten_id": 189636,
+   "embed_stream_id": null,
+   "urlaccess_hq": "https://api2.anten.ir/programs/189636/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/189636/urlaccess/lq",
+   "servers": [
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189636,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189636/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189636/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "hostLogo": null,
+   "guestLogo": null,
+   "sportName": "اسنوکر"
+  },
+  {
    "id": "anten:189574",
    "title": "والیبال: آینده سازان – مس کرمان",
    "comp": "پخش اختصاصی باشگاه",
@@ -2080,6 +2252,68 @@
    "hostLogo": null,
    "guestLogo": null,
    "sportName": "والیبال"
+  },
+  {
+   "id": "anten:189639",
+   "title": "سایر ورزش ها: مسابقات دارت قهرمانی جهان",
+   "comp": "دارت قهرمانی جهان (PDC)",
+   "img": "https://static.r1-edge-v2.s3mer.net/images/2020/12/26/D/e5337f90-ca77-41b2-bea8-219e54ea08cf.png",
+   "alt": "سایر ورزش ها: مسابقات دارت قهرمانی جهان — دارت قهرمانی جهان (PDC)",
+   "start": 1797856200000,
+   "dur": 120,
+   "end": 1797863400,
+   "end_estimated": true,
+   "src": "anten",
+   "anten_id": 189639,
+   "embed_stream_id": null,
+   "urlaccess_hq": "https://api2.anten.ir/programs/189639/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/189639/urlaccess/lq",
+   "servers": [
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189639,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189639/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189639/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "hostLogo": null,
+   "guestLogo": null,
+   "sportName": "سایر ورزش ها"
+  },
+  {
+   "id": "anten:189638",
+   "title": "اسنوکر: اسنوکر حسین وفایی – دنیل ولز",
+   "comp": "اسنوکر لیگ قهرمانی",
+   "img": "https://static.r1-edge-v2.s3mer.net/images/2022/12/18/C/e0d69c54-db95-40fd-94a5-410e0f2a9ad2.jpg",
+   "alt": "اسنوکر: اسنوکر حسین وفایی – دنیل ولز — اسنوکر لیگ قهرمانی",
+   "start": 1797861600000,
+   "dur": 120,
+   "end": 1797868800,
+   "end_estimated": true,
+   "src": "anten",
+   "anten_id": 189638,
+   "embed_stream_id": null,
+   "urlaccess_hq": "https://api2.anten.ir/programs/189638/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/189638/urlaccess/lq",
+   "servers": [
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189638,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189638/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189638/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "hostLogo": null,
+   "guestLogo": null,
+   "sportName": "اسنوکر"
   },
   {
    "id": "anten:186040",
@@ -2144,6 +2378,37 @@
    "sportName": "فوتبال"
   },
   {
+   "id": "anten:186041",
+   "title": "الاتحاد عربستان – الشباب عربستان",
+   "comp": "معوقه هفته 9 لیگ حرفه ای عربستان",
+   "img": "https://static.r1-edge-v2.s3mer.net/images/2026/10/6/B/42dcd006-89fd-4b4d-a87d-0b9c584c2788.jpg",
+   "alt": "الاتحاد عربستان – الشباب عربستان — معوقه هفته 9 لیگ حرفه ای عربستان",
+   "start": 1797872400000,
+   "dur": 120,
+   "end": 1797879600,
+   "end_estimated": true,
+   "src": "anten",
+   "anten_id": 186041,
+   "embed_stream_id": null,
+   "urlaccess_hq": "https://api2.anten.ir/programs/186041/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/186041/urlaccess/lq",
+   "servers": [
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 186041,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/186041/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/186041/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2023/1/8/C/859c2dd5-6f85-48fc-b5d2-aff45c9cd100.png",
+   "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2023/1/8/C/3cc8bc29-71ed-47ac-8bd4-4575eb2eab12.png",
+   "sportName": "فوتبال"
+  },
+  {
    "id": "anten:189075",
    "title": "ترابزون اسپور – کوجائلی اسپور",
    "comp": "هفته 16 سوپرلیگ ترکیه",
@@ -2175,35 +2440,35 @@
    "sportName": "فوتبال"
   },
   {
-   "id": "anten:186041",
-   "title": "الاتحاد عربستان – الشباب عربستان",
-   "comp": "معوقه هفته 9 لیگ حرفه ای عربستان",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2026/10/6/B/42dcd006-89fd-4b4d-a87d-0b9c584c2788.jpg",
-   "alt": "الاتحاد عربستان – الشباب عربستان — معوقه هفته 9 لیگ حرفه ای عربستان",
-   "start": 1797874200000,
+   "id": "anten:189637",
+   "title": "اسنوکر: اسنوکر حسین وفایی – استن مودی",
+   "comp": "اسنوکر لیگ قهرمانی",
+   "img": "https://static.r1-edge-v2.s3mer.net/images/2022/12/18/C/e0d69c54-db95-40fd-94a5-410e0f2a9ad2.jpg",
+   "alt": "اسنوکر: اسنوکر حسین وفایی – استن مودی — اسنوکر لیگ قهرمانی",
+   "start": 1797876000000,
    "dur": 120,
-   "end": 1797881400,
+   "end": 1797883200,
    "end_estimated": true,
    "src": "anten",
-   "anten_id": 186041,
+   "anten_id": 189637,
    "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/186041/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/186041/urlaccess/lq",
+   "urlaccess_hq": "https://api2.anten.ir/programs/189637/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/189637/urlaccess/lq",
    "servers": [
     {
      "key": "anten",
      "label": "سرور آنتن",
      "src": "anten",
-     "anten_id": 186041,
+     "anten_id": 189637,
      "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/186041/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/186041/urlaccess/lq",
+     "urlaccess_hq": "https://api2.anten.ir/programs/189637/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189637/urlaccess/lq",
      "embed": null
     }
    ],
-   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2023/1/8/C/859c2dd5-6f85-48fc-b5d2-aff45c9cd100.png",
-   "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2023/1/8/C/3cc8bc29-71ed-47ac-8bd4-4575eb2eab12.png",
-   "sportName": "فوتبال"
+   "hostLogo": null,
+   "guestLogo": null,
+   "sportName": "اسنوکر"
   },
   {
    "id": "anten:189071",
@@ -2269,10 +2534,10 @@
   },
   {
    "id": "anten:189294",
-   "title": "بسکتبال: فیلادلفیا سونتی سیکسرز – شارلوت هورنتس",
+   "title": "بسکتبال: کلیولند کاوالیرز – نیویورک نیکس",
    "comp": "بسکتبال NBA",
    "img": "https://static.r1-edge-v2.s3mer.net/images/2026/10/13/B/81e66ca8-1c36-4e1c-8a8c-d8a5608c403b.jpg",
-   "alt": "بسکتبال: فیلادلفیا سونتی سیکسرز – شارلوت هورنتس — بسکتبال NBA",
+   "alt": "بسکتبال: کلیولند کاوالیرز – نیویورک نیکس — بسکتبال NBA",
    "start": 1797898200000,
    "dur": 120,
    "end": 1797905400,
@@ -2294,8 +2559,8 @@
      "embed": null
     }
    ],
-   "hostLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/7489dab8-ccb1-43b5-9cbd-36c814dd09df.png",
-   "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/eb3f694e-2937-4adc-8692-85485220202e.png",
+   "hostLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/7c8ba35a-67e1-49e4-abd0-a6e1c5c1b832.png",
+   "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/ce607912-c30a-4839-8461-cab35378c0be.png",
    "sportName": "بسکتبال"
   },
   {
@@ -2328,6 +2593,37 @@
    "hostLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/f51f614f-160e-4cb5-be4d-9d161d5e618d.png",
    "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/6bf79e32-f2cd-4c1d-acfc-2ca16d2d4350.png",
    "sportName": "بسکتبال"
+  },
+  {
+   "id": "anten:189631",
+   "title": "سایپا – فرد البرز",
+   "comp": "پخش اختصاصی باشگاه",
+   "img": "https://static.r1-edge-v2.s3mer.net/images/c0897685-4852-499e-a9f1-f4f528ac4c29/c0897685-4852-499e-a9f1-f4f528ac4c29.jpeg",
+   "alt": "سایپا – فرد البرز — پخش اختصاصی باشگاه",
+   "start": 1797935100000,
+   "dur": 120,
+   "end": 1797942300,
+   "end_estimated": true,
+   "src": "anten",
+   "anten_id": 189631,
+   "embed_stream_id": null,
+   "urlaccess_hq": "https://api2.anten.ir/programs/189631/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/189631/urlaccess/lq",
+   "servers": [
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189631,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189631/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189631/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2022/11/24/A/17f8087d-3ddf-447d-9414-2f141bd87c8b.png",
+   "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2024/11/3/C/8a199fd0-decd-4317-9292-e43ad5f2c81e.png",
+   "sportName": "فوتبال"
   },
   {
    "id": "anten:189417",
@@ -2392,6 +2688,37 @@
    "sportName": "والیبال"
   },
   {
+   "id": "anten:189633",
+   "title": "هندبال: نیروی زمینی سبزوار – سپاهان اصفهان",
+   "comp": "پخش اختصاصی باشگاه",
+   "img": "https://static.r1-edge-v2.s3mer.net/images/2022/12/10/A/8cf18182-4346-43c7-b68a-e31fdda10bf3.jpg",
+   "alt": "هندبال: نیروی زمینی سبزوار – سپاهان اصفهان — پخش اختصاصی باشگاه",
+   "start": 1797944100000,
+   "dur": 90,
+   "end": 1797949500,
+   "end_estimated": true,
+   "src": "anten",
+   "anten_id": 189633,
+   "embed_stream_id": null,
+   "urlaccess_hq": "https://api2.anten.ir/programs/189633/urlaccess/hq",
+   "urlaccess_lq": "https://api2.anten.ir/programs/189633/urlaccess/lq",
+   "servers": [
+    {
+     "key": "anten",
+     "label": "سرور آنتن",
+     "src": "anten",
+     "anten_id": 189633,
+     "embed_stream_id": null,
+     "urlaccess_hq": "https://api2.anten.ir/programs/189633/urlaccess/hq",
+     "urlaccess_lq": "https://api2.anten.ir/programs/189633/urlaccess/lq",
+     "embed": null
+    }
+   ],
+   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2024/9/17/C/d98bf1f4-fdb0-4092-a7c1-91b6a4f7fe0c.png",
+   "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/8b8c9a06-cade-428d-8db9-59b28136166a.png",
+   "sportName": "هندبال"
+  },
+  {
    "id": "anten:189439",
    "title": "والیبال: اسپور توتو – گبزه",
    "comp": "هفته 12 لیگ برتر والیبال ترکیه",
@@ -2420,254 +2747,6 @@
    ],
    "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2026/2/15/B/d75c7d8f-d384-4004-acb2-3c7295285f99.png",
    "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2025/11/22/C/adcf3a54-144a-4b92-9028-31db77596c4b.png",
-   "sportName": "والیبال"
-  },
-  {
-   "id": "anten:189440",
-   "title": "والیبال: گالاتاسرای – آلتکما",
-   "comp": "هفته 12 لیگ برتر والیبال ترکیه",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2023/9/20/B/48f14274-7b2b-4e4d-a987-e16d019210e9.jpg",
-   "alt": "والیبال: گالاتاسرای – آلتکما — هفته 12 لیگ برتر والیبال ترکیه",
-   "start": 1797946200000,
-   "dur": 120,
-   "end": 1797953400,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189440,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189440/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189440/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189440,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189440/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189440/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/7252b7dd-97c2-438e-b825-62b680e39b00.png",
-   "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2023/4/7/B/ae8f069c-eb10-497e-a350-3dc00db62b97.png",
-   "sportName": "والیبال"
-  },
-  {
-   "id": "anten:189296",
-   "title": "آدانا 01 – آمد اسپورتیف ترکیه",
-   "comp": "جام حذفی ترکیه",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2026/8/16/D/ff6384bb-9c83-4d80-ab3f-a01b5cae8f88.jpg",
-   "alt": "آدانا 01 – آمد اسپورتیف ترکیه — جام حذفی ترکیه",
-   "start": 1797951600000,
-   "dur": 120,
-   "end": 1797958800,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189296,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189296/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189296/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189296,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189296/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189296/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2026/12/12/B/f2dd4546-441e-4be9-96d0-5c8f1f301277.png",
-   "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2026/8/19/B/7310ed7b-0988-4cdb-b03a-f83e465c9b4c.png",
-   "sportName": "فوتبال"
-  },
-  {
-   "id": "anten:189441",
-   "title": "والیبال: هالک بانک – استانبول بلدیه",
-   "comp": "هفته 12 لیگ برتر والیبال ترکیه",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2023/9/20/B/6789e7ff-868a-4fd2-a860-4fbff15b6ed6.jpg",
-   "alt": "والیبال: هالک بانک – استانبول بلدیه — هفته 12 لیگ برتر والیبال ترکیه",
-   "start": 1797955200000,
-   "dur": 120,
-   "end": 1797962400,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189441,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189441/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189441/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189441,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189441/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189441/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2023/3/4/A/65fbe56f-c16e-4c15-95c3-7137d7f6fc11.png",
-   "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2026/10/2/C/ce1fd3a7-e737-4ea8-9426-25b5b5937491.png",
-   "sportName": "والیبال"
-  },
-  {
-   "id": "anten:189436",
-   "title": "والیبال: زاکسا کژله – بلچاتوف",
-   "comp": "هفته 13 لیگ برتر والیبال لهستان",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2023/11/9/A/fd7a6da7-8196-48f9-919b-a53db9810cda.png",
-   "alt": "والیبال: زاکسا کژله – بلچاتوف — هفته 13 لیگ برتر والیبال لهستان",
-   "start": 1797957000000,
-   "dur": 120,
-   "end": 1797964200,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189436,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189436/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189436/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189436,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189436/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189436/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2022/1/29/C/d114d8ab-a37a-42db-8a08-5bf429883f39.png",
-   "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2021/10/9/C/df91fb99-0033-4648-9385-4f9ad876c953.png",
-   "sportName": "والیبال"
-  },
-  {
-   "id": "anten:189434",
-   "title": "بسکتبال: بشیکتاش – فنرباغچه",
-   "comp": "بسکتبال یورولیگ",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2022/4/25/D/2739741f-bdca-4063-a90d-31fde156d071.jpg",
-   "alt": "بسکتبال: بشیکتاش – فنرباغچه — بسکتبال یورولیگ",
-   "start": 1797958800000,
-   "dur": 120,
-   "end": 1797966000,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189434,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189434/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189434/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189434,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189434/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189434/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/fd885822-6920-4ad8-9a88-b02de5281ed9.png",
-   "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/bb79cbfa-ac72-4a7b-a53a-dd13d5aa2d39.png",
-   "sportName": "بسکتبال"
-  },
-  {
-   "id": "anten:189297",
-   "title": "فنرباغچه – ارزینکانسپور",
-   "comp": "جام حذفی ترکیه",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2026/8/16/D/ff6384bb-9c83-4d80-ab3f-a01b5cae8f88.jpg",
-   "alt": "فنرباغچه – ارزینکانسپور — جام حذفی ترکیه",
-   "start": 1797960600000,
-   "dur": 120,
-   "end": 1797967800,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189297,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189297/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189297/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189297,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189297/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189297/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2026/11/1/C/697bb23a-7cd0-4259-a2ce-756462754dd2.png",
-   "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2026/12/12/B/970b58e1-09a7-45c3-8498-d02464fe3dcf.png",
-   "sportName": "فوتبال"
-  },
-  {
-   "id": "anten:189435",
-   "title": "بسکتبال: ویرتوس بولونیا – رئال مادرید",
-   "comp": "بسکتبال یورولیگ",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2022/4/25/D/2739741f-bdca-4063-a90d-31fde156d071.jpg",
-   "alt": "بسکتبال: ویرتوس بولونیا – رئال مادرید — بسکتبال یورولیگ",
-   "start": 1797967800000,
-   "dur": 120,
-   "end": 1797975000,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189435,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189435/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189435/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189435,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189435/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189435/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2022/12/30/B/529fd244-0355-4a3a-bc37-63a963ca6ea3.png",
-   "guestLogo": "https://fstatic.r1-edge-v2.s3mer.net/anten/ProgramImage/ee7104c1-2da0-4389-a3ba-056be08205e9.png",
-   "sportName": "بسکتبال"
-  },
-  {
-   "id": "anten:189437",
-   "title": "والیبال: چلم – سووالکی",
-   "comp": "هفته 13 لیگ برتر والیبال لهستان",
-   "img": "https://static.r1-edge-v2.s3mer.net/images/2023/11/9/A/fd7a6da7-8196-48f9-919b-a53db9810cda.png",
-   "alt": "والیبال: چلم – سووالکی — هفته 13 لیگ برتر والیبال لهستان",
-   "start": 1797967800000,
-   "dur": 120,
-   "end": 1797975000,
-   "end_estimated": true,
-   "src": "anten",
-   "anten_id": 189437,
-   "embed_stream_id": null,
-   "urlaccess_hq": "https://api2.anten.ir/programs/189437/urlaccess/hq",
-   "urlaccess_lq": "https://api2.anten.ir/programs/189437/urlaccess/lq",
-   "servers": [
-    {
-     "key": "anten",
-     "label": "سرور آنتن",
-     "src": "anten",
-     "anten_id": 189437,
-     "embed_stream_id": null,
-     "urlaccess_hq": "https://api2.anten.ir/programs/189437/urlaccess/hq",
-     "urlaccess_lq": "https://api2.anten.ir/programs/189437/urlaccess/lq",
-     "embed": null
-    }
-   ],
-   "hostLogo": "https://static.r1-edge-v2.s3mer.net/images/2025/10/20/B/2c232a22-35c6-4bbb-b412-eb1bb4132f21.png",
-   "guestLogo": "https://static.r1-edge-v2.s3mer.net/images/2024/9/17/B/91428a1c-5a44-4437-910c-71db255e2d63.png",
    "sportName": "والیبال"
   }
  ]
