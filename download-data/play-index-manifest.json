@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 313848,
+ "joined": 314038,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1089,
  "mp4_total": 10727,
@@ -45,12 +45,12 @@
    "play_entries": 15244
   },
   {
-   "bytes": 9793595,
+   "bytes": 9802551,
    "entries": 128,
    "file": "play-index-part-5.json",
    "part": 5,
-   "md5": "db0bead05f62519de7020bf1e3b0603e",
-   "play_entries": 16292
+   "md5": "1c96e50dee089981ca1ee49c47aeedce",
+   "play_entries": 16307
   },
   {
    "bytes": 8315534,
@@ -155,12 +155,12 @@
    "part": "ao"
   },
   {
-   "bytes": 1310504,
+   "bytes": 1313011,
    "entries": 78,
    "file": "mbm/play-index-mbm.json",
    "part": "mbm",
-   "md5": "c06c49acdf64056deea7c13b1d98eb69",
-   "play_entries": 2665
+   "md5": "8a9207e4b3276957a94f30746b25a44c",
+   "play_entries": 2668
   },
   {
    "bytes": 13365743,
@@ -177,12 +177,12 @@
    "part": "srm"
   },
   {
-   "bytes": 1762760,
+   "bytes": 1771223,
    "entries": 86,
    "file": "sm/play-index-sm.json",
    "part": "sm",
-   "md5": "e1fb39f7095d2e4eaab94bf44ad85d9a",
-   "play_entries": 4222
+   "md5": "d4023c688e156b8f2ed71cc0210fbdef",
+   "play_entries": 4240
   },
   {
    "bytes": 659586,
@@ -203,12 +203,12 @@
    "part": "fh"
   },
   {
-   "bytes": 20933070,
+   "bytes": 20998954,
    "entries": 894,
    "file": "rz/play-index-rz.json",
    "part": "rz",
-   "md5": "ed2f5de54fbed8354ed38bbdf8127ff2",
-   "play_entries": 50311
+   "md5": "47912ef6dcaa82d162307dcb7fc56754",
+   "play_entries": 50465
   },
   {
    "bytes": 110614,
@@ -218,6 +218,6 @@
   }
  ],
  "total_entries": 15262,
- "total_play_entries": 319976,
+ "total_play_entries": 320166,
  "unjoined": 3823
 }

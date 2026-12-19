@@ -32890,16 +32890,61 @@
     "season": 1,
     "size_bytes": null,
     "size_text": ""
+   },
+   {
+    "encoder": "Simba",
+    "episode": 11,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Sword%20%26%20Silence/fasl1480/Sword.and.Silence.S01E11.KCW.480p-BaroMovie.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "Simba",
+    "episode": 11,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Sword%20%26%20Silence/fasl1720/Sword.and.Silence.S01E11.KCW.720p-BaroMovie.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "Simba",
+    "episode": 11,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Sword%20%26%20Silence/fasl11080/Sword.and.Silence.S01E11.KCW.1080p-BaroMovie.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "King Mun-mu",
   "tmdb_key": "tv:301354",
   "type": "series",
   "video_mp4": {
-   "is_trailer": false,
+   "is_trailer": true,
    "size_bytes": null,
    "size_text": "",
-   "url": null
+   "url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Sword.and.Silence/S01/Sword.and.Silence.2026.Trailer.mp4"
   },
   "year": 2026
  },
