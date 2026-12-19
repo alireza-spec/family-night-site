@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 313792,
+ "joined": 313796,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1089,
  "mp4_total": 10727,
@@ -15,11 +15,11 @@
    "part": 0
   },
   {
-   "bytes": 9516069,
+   "bytes": 9516406,
    "entries": 2194,
    "file": "play-index-part-1.json",
    "part": 1,
-   "md5": "1485fd173db16bd5901e3a4e431a9ceb",
+   "md5": "3f9bb66618c4267f137e360b690fccf6",
    "play_entries": 14560
   },
   {
@@ -61,11 +61,11 @@
    "play_entries": 13535
   },
   {
-   "bytes": 9012789,
+   "bytes": 9012917,
    "entries": 135,
    "file": "play-index-part-7.json",
    "part": 7,
-   "md5": "52e1e530fddc70ecdb3efb77a446fd8f",
+   "md5": "3e8585755599bb1ad024439a8a3aa390",
    "play_entries": 14540
   },
   {
@@ -163,12 +163,12 @@
    "play_entries": 2665
   },
   {
-   "bytes": 13364035,
+   "bytes": 13365743,
    "entries": 1729,
    "file": "dn/play-index-dn.json",
    "part": "dn",
-   "md5": "f3a1bf9c57d5c98a9b90f3b1c5a5d804",
-   "play_entries": 32163
+   "md5": "9c0d5f9c9091a9f5eb61a928cc87b070",
+   "play_entries": 32167
   },
   {
    "bytes": 355590,
@@ -218,6 +218,6 @@
   }
  ],
  "total_entries": 15262,
- "total_play_entries": 319920,
+ "total_play_entries": 319924,
  "unjoined": 3823
 }
