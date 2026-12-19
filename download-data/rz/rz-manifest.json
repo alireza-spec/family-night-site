@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15688,
- "live_base_head": "bd7095146f4305cb45d0ed6207bc7e5b88805e38 (run 20261218T225713Z)",
- "generated": "2026-12-19 (RezFlix run 20261218T225713Z - 1 new RZ titles (#15688, 3 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
+ "end_num": 15689,
+ "live_base_head": "2885bf3ffeb92d11a0687b611353e1a3ecfd0892 (run 20261218T235903Z)",
+ "generated": "2026-12-19 (RezFlix run 20261218T235903Z - 1 new RZ titles (#15689, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 893,
-  "movies": 230,
+  "total_titles": 894,
+  "movies": 231,
   "series": 663,
-  "total_links": 50249,
+  "total_links": 50252,
   "by_year": {
    "2024": 7,
-   "2026": 152,
+   "2026": 153,
    "2023": 14,
    "2025": 34,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5383,
+   "1080p": 5384,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16276,
+   "480p": 16277,
    "540p": 295,
    "544p": 140,
    "576p": 181,
-   "720p": 23442,
+   "720p": 23443,
    "720p x265": 1256,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -9938,6 +9938,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36569,
    "identity_note": "Identity verified: feed 2005 / TMDB 2005-01-01 The Challenge / OMDb 2005 Kampfansage - Der letzte Schüler (dir Johannes Jaeger) agree. TMDB 10270 / tt0417844, origin DE, votes 19, popularity 1.0347. 3 links (1080p,480p,720p; ZarFilm). Persian: 'اعلام جنگ آخرین شاگرد' (feed description)."
+  },
+  {
+   "title": "Killing Castro",
+   "tmdb": 1213643,
+   "imdb": "tt30057115",
+   "year": 2026,
+   "num": 15689,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36570,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-11 Killing Castro / OMDb 2026 Killing Castro (dir Eif Rivera) agree. TMDB 1213643 / tt30057115, origin US, votes 7, popularity 3.0069. 3 links (1080p,480p,720p; ZarFilm). Persian: 'ترور کاسترو' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10141,7 +10152,8 @@
   "movie:1170608",
   "movie:940009",
   "movie:1536008",
-  "movie:10270"
+  "movie:10270",
+  "movie:1213643"
  ],
  "queued_titles": [
   {
