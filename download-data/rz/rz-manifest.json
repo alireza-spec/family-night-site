@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15687,
- "live_base_head": "0cc03d43f892484a793feaed1a3b8454247cca74 (run 20261218T215656Z)",
- "generated": "2026-12-19 (RezFlix run 20261218T215656Z - 2 new RZ titles (#15686,#15687, 5 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 2)",
+ "end_num": 15688,
+ "live_base_head": "bd7095146f4305cb45d0ed6207bc7e5b88805e38 (run 20261218T225713Z)",
+ "generated": "2026-12-19 (RezFlix run 20261218T225713Z - 1 new RZ titles (#15688, 3 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
  "counts": {
-  "total_titles": 892,
-  "movies": 229,
+  "total_titles": 893,
+  "movies": 230,
   "series": 663,
-  "total_links": 50241,
+  "total_links": 50249,
   "by_year": {
    "2024": 7,
    "2026": 152,
@@ -67,7 +67,7 @@
    "2008": 56,
    "2003": 26,
    "2004": 25,
-   "2005": 41,
+   "2005": 42,
    "2006": 56,
    "2013": 7,
    "2009": 58,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5379,
+   "1080p": 5383,
    "1080p x265": 1,
    "240p": 104,
    "360p": 8,
-   "480p": 16274,
+   "480p": 16276,
    "540p": 295,
    "544p": 140,
    "576p": 181,
-   "720p": 23440,
+   "720p": 23442,
    "720p x265": 1256,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -9813,7 +9813,7 @@
    "imdb": "tt38952225",
    "year": 2026,
    "num": 15645,
-   "links": 3,
+   "links": 4,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36551,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-06 Soul Patrol / OMDb 2026 Soul Patrol (dir J.M. Harper) agree. TMDB 1591604 / tt38952225, origin US, votes 4, popularity 2.6871. 2 links (1080p,720p; YIFY). Persian: 'گشت روح' (feed description)."
@@ -9912,7 +9912,7 @@
    "imdb": "tt18270542",
    "year": 2026,
    "num": 15686,
-   "links": 3,
+   "links": 7,
    "quality": "1080p,720p,720p x265",
    "rezflix_id": 36562,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-02 Ray Gunn / OMDb 2026 Ray Gunn (dir Brad Bird) agree. TMDB 940009 / tt18270542, origin US, votes 28, popularity 19.2637. 3 links (1080p,720p,720p x265; Film2Media). Persian: 'ری گان' (feed description)."
@@ -9927,6 +9927,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36563,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-08-11 Confessions of a Shaman / OMDb 2026 Confessions of a Shaman (dir Natthanon Cholumpi) agree. TMDB 1536008 / tt44632295, origin TH, votes 5, popularity 8.2377. 2 links (1080p,720p; YTS). Persian: 'اعترافات یک شمن' (feed description)."
+  },
+  {
+   "title": "Kampfansage Der letzte Schüler",
+   "tmdb": 10270,
+   "imdb": "tt0417844",
+   "year": 2005,
+   "num": 15688,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36569,
+   "identity_note": "Identity verified: feed 2005 / TMDB 2005-01-01 The Challenge / OMDb 2005 Kampfansage - Der letzte Schüler (dir Johannes Jaeger) agree. TMDB 10270 / tt0417844, origin DE, votes 19, popularity 1.0347. 3 links (1080p,480p,720p; ZarFilm). Persian: 'اعلام جنگ آخرین شاگرد' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10129,7 +10140,8 @@
   "movie:13499",
   "movie:1170608",
   "movie:940009",
-  "movie:1536008"
+  "movie:1536008",
+  "movie:10270"
  ],
  "queued_titles": [
   {
@@ -11744,6 +11756,37 @@
     "1080p": -4,
     "480p": -4,
     "720p": -4
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15645,
+   "title": "Soul Patrol",
+   "imdb": "tt38952225",
+   "links_before": 3,
+   "links_after": 4,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15686,
+   "title": "Ray Gunn",
+   "imdb": "tt18270542",
+   "links_before": 3,
+   "links_after": 7,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 3,
+    "480p": 1,
+    "720p": 1
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
