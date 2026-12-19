@@ -612554,7 +612554,7 @@
    {
     "encoder": "Sermovie",
     "episode": null,
-    "group": "NoSub",
+    "group": "SoftSub",
     "join_tier": 1,
     "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Movies/2026/Ray.Gunn/Web/1080/Ray.Gunn.2026.1080p.WEBRip.x264.AAC5.1-YTS.SoftSub.Sermovie.mkv",
@@ -612564,12 +612564,12 @@
     "season": null,
     "size_bytes": null,
     "size_text": "",
-    "sub_status": "corrected_to_nosub"
+    "sub_status": "unverified"
    },
    {
     "encoder": "Sermovie",
     "episode": null,
-    "group": "NoSub",
+    "group": "SoftSub",
     "join_tier": 1,
     "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Movies/2026/Ray.Gunn/Web/720/Ray.Gunn.2026.720p.WEBRip.x264.AAC-YTS.SoftSub.Sermovie.mkv",
@@ -612579,7 +612579,22 @@
     "season": null,
     "size_bytes": null,
     "size_text": "",
-    "sub_status": "corrected_to_nosub"
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "Simba",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Ray.Gunn.2026.480p.WEB-DL.x264.SoftSub.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "Ray Gunn",
