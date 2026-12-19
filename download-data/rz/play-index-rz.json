@@ -128263,6 +128263,68 @@
   },
   "year": 1982
  },
+ "tt0142234": {
+  "imdb": "tt0142234",
+  "num": 15690,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Dragon.Ball.Z.Bio.Broly.1994.1080p.BluRay.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "1.42 GB",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Dragon.Ball.Z.Bio.Broly.1994.720p.BluRay.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": 701497344,
+    "size_text": "669 MB",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "ZarFilm",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://drive4.google.dlserver8080.info/film/Dragon.Ball.Z.Bio.Broly.1994.480p.BluRay.ZarFilm.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": 337641472,
+    "size_text": "322 MB",
+    "sub_status": "unverified"
+   }
+  ],
+  "title": "Dragon Ball Z Bio Broly",
+  "tmdb_key": "movie:39106",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 1994
+ },
  "tt0142236": {
   "imdb": "tt0142236",
   "num": 15628,
@@ -690752,6 +690814,68 @@
   "title": "Calling All Villains",
   "tmdb_key": "tv:340659",
   "type": "series",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
+ "tt43738410": {
+  "imdb": "tt43738410",
+  "num": 15691,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/film/DNK.2026.Telugu.1080p.WEBDL.HardSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "2.48 GB",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/film/DNK.2026.Telugu.720p.WEBDL.HardSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "1.37 GB",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/film/DNK.2026.Telugu.360p.WEBDL.HardSub.mkv",
+    "playit_url": null,
+    "quality": "360p",
+    "quality_label": "360p",
+    "season": null,
+    "size_bytes": 578813952,
+    "size_text": "552 MB",
+    "sub_status": "unverified"
+   }
+  ],
+  "title": "Donga Naa Koduku",
+  "tmdb_key": "movie:1641520",
+  "type": "movie",
   "video_mp4": {
    "is_trailer": false,
    "size_bytes": null,

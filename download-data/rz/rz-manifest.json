@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15689,
- "live_base_head": "2885bf3ffeb92d11a0687b611353e1a3ecfd0892 (run 20261218T235903Z)",
- "generated": "2026-12-19 (RezFlix run 20261218T235903Z - 1 new RZ titles (#15689, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15691,
+ "live_base_head": "03527adee48a7747c76b98400a4959030253f1cf (run 20261219T005726Z)",
+ "generated": "2026-12-19 (RezFlix run 20261219T005726Z - 2 new RZ titles (#15690,#15691, 6 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 894,
-  "movies": 231,
+  "total_titles": 896,
+  "movies": 233,
   "series": 663,
-  "total_links": 50252,
+  "total_links": 50258,
   "by_year": {
    "2024": 7,
-   "2026": 153,
+   "2026": 154,
    "2023": 14,
    "2025": 34,
    "2014": 4,
@@ -49,7 +49,7 @@
    "1991": 6,
    "1992": 5,
    "1993": 8,
-   "1994": 11,
+   "1994": 12,
    "2020": 12,
    "2007": 55,
    "2017": 8,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5384,
+   "1080p": 5386,
    "1080p x265": 1,
    "240p": 104,
-   "360p": 8,
-   "480p": 16277,
+   "360p": 9,
+   "480p": 16278,
    "540p": 295,
    "544p": 140,
    "576p": 181,
-   "720p": 23443,
+   "720p": 23445,
    "720p x265": 1256,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -9949,6 +9949,28 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36570,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-11 Killing Castro / OMDb 2026 Killing Castro (dir Eif Rivera) agree. TMDB 1213643 / tt30057115, origin US, votes 7, popularity 3.0069. 3 links (1080p,480p,720p; ZarFilm). Persian: 'ترور کاسترو' (feed description)."
+  },
+  {
+   "title": "Dragon Ball Z Bio Broly",
+   "tmdb": 39106,
+   "imdb": "tt0142234",
+   "year": 1994,
+   "num": 15690,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36572,
+   "identity_note": "Identity verified: feed 1994 / TMDB 1994-07-09 Dragon Ball Z: Bio-Broly / OMDb 1994 Dragon Ball Z: Bio-Broly (dir Yoshihiro Ueda) agree. TMDB 39106 / tt0142234, origin JP, votes 585, popularity 4.0663. 3 links (1080p,480p,720p; ZarFilm). Persian: 'رقص اژدها بایو برولی' (feed description)."
+  },
+  {
+   "title": "Donga Naa Koduku",
+   "tmdb": 1641520,
+   "imdb": "tt43738410",
+   "year": 2026,
+   "num": 15691,
+   "links": 3,
+   "quality": "1080p,360p,720p",
+   "rezflix_id": 36574,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-12 DNK / OMDb 2026 Donga Naa Koduku (dir Sreenu Kambala) agree. TMDB 1641520 / tt43738410, origin IN, votes 3, popularity 21.9725. 3 links (1080p,360p,720p; RezFlix). Persian: 'پدرسوخته' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10153,7 +10175,9 @@
   "movie:940009",
   "movie:1536008",
   "movie:10270",
-  "movie:1213643"
+  "movie:1213643",
+  "movie:39106",
+  "movie:1641520"
  ],
  "queued_titles": [
   {
