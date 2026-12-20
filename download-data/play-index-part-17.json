@@ -16801,6 +16801,36 @@
     "season": 3,
     "size_bytes": null,
     "size_text": ""
+   },
+   {
+    "encoder": "Simba",
+    "episode": 172,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Renegade%20Immortal/fasl3720/%5B%40AnimeGateOfficial%5D%20Xian%20Ni%20-%20%28172%29.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 3,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "Simba",
+    "episode": 172,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Renegade%20Immortal/fasl3480/%5B%40AnimeGateOfficial%5D%20Xian%20Ni%20-%20%28172%29.0.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": 3,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "Renegade Immortal",
@@ -100128,6 +100158,36 @@
     "size_bytes": null,
     "size_text": "",
     "sub_status": "unverified"
+   },
+   {
+    "encoder": "Simba",
+    "episode": 9,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/The%20Guangzhou%20Age/fasl1480/The.Guangzhou.Age.2026.S01E09.480p-%5BBaroMoviz.ir%5D.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "Simba",
+    "episode": 9,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/The%20Guangzhou%20Age/fasl1720/The.Guangzhou.Age.2026.S01E09.720p-%5BBaroMoviz.ir%5D.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "The Guangzhou Age",
@@ -136601,5 +136661,52 @@
    "url": null
   },
   "year": 2025
+ },
+ "tt43663820": {
+  "imdb": "tt43663820",
+  "num": 15719,
+  "part": 17,
+  "play": [
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Nowhere.to.Lay.My.Eyes.2026/SUB/Nowhere.to.Lay.My.Eyes.2026.720p.WEB-DL.Farsi.Sub.Film2Media.mkv?v=140850577048",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/Nowhere.to.Lay.My.Eyes.2026/SUB/Nowhere.to.Lay.My.Eyes.2026.480p.WEB-DL.Farsi.Sub.Film2Media.mkv?v=445552265437",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
+   }
+  ],
+  "title": "Nowhere to Lay My Eyes",
+  "tmdb_key": "movie:1728590",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
  }
 }
