@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15727,
- "live_base_head": "d3a5c243a848a8e3a4acfc944006ca4257e89d3b (run 20261220T195721Z)",
- "generated": "2026-12-20 (RezFlix run 20261220T195721Z - 1 new RZ titles (#15727, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15729,
+ "live_base_head": "31e64ffc79d4e75459a7b93b93cff2149dcee0ab (run 20261220T205701Z)",
+ "generated": "2026-12-20 (RezFlix run 20261220T205701Z - 2 new RZ titles (#15728,#15729, 68 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 5)",
  "counts": {
-  "total_titles": 899,
+  "total_titles": 901,
   "movies": 236,
-  "series": 663,
-  "total_links": 50662,
+  "series": 665,
+  "total_links": 50750,
   "by_year": {
    "2024": 7,
    "2026": 156,
@@ -71,7 +71,7 @@
    "2006": 56,
    "2013": 7,
    "2009": 58,
-   "2010": 3,
+   "2010": 5,
    "1957": 1,
    "2022": 14,
    "2016": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5456,
+   "1080p": 5463,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16513,
+   "480p": 16563,
    "540p": 299,
    "544p": 140,
    "576p": 181,
-   "720p": 23537,
+   "720p": 23568,
    "720p x265": 1256,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -7877,7 +7877,7 @@
    "imdb": "tt36475261",
    "year": 2026,
    "num": 15151,
-   "links": 40,
+   "links": 50,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 1080p 10bit x265,WEB-DL 480p,WEB-DL 720p,WEB-DL 720p 10bit x265",
    "rezflix_id": 36303,
    "identity_note": "Check-script resolved: TMDB 288672 / tt36475261, feed 2026, TMDB 2026, OMDb 2026. date 2026-12-03; origin ['GB']; popularity 10.6448, votes 1; TMDB title 'Pride and Prejudice'. No Persian name and no sizes (feed description not fetched) — rows carry size_text '' / size_bytes None. 3 RezFlix links + 1 teaser."
@@ -8405,7 +8405,7 @@
    "imdb": "tt47963072",
    "year": 2026,
    "num": 15402,
-   "links": 19,
+   "links": 20,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36328,
    "identity_note": "AGENT-CORRECTED identity: check script picked TMDB 314647 / tt42498501 — the WRONG work (Japanese GIFT, 2026-04-12, astrophysicist + wheelchair rugby, OMDb Country Japan). Correct work is the KOREAN series TMDB 302987 / tt47963072: ko, KR, first_air_date 2026-12-05, tvN, 12 eps, overview identical to the feed synopsis (baseball coach, Kim Woo Bin, directors Kim Kyu Tae / Ham Seung Hun). IMDb tt47963072 from Wikipedia's 'Gift at IMDb' external link, VERIFIED via OMDb (Title Gift, Year 2026-, Country South Korea, Language Korean, Genre Drama/Fantasy/Sport, Plot verbatim = TMDB overview, Actors Kim Woo-bin/Seo Eun-su/Seo Hyun-woo, Type series). TMDB external_ids for 302987 returns imdb_id null (TMDB lag for a title premiered today) — code is sourced + OMDb-confirmed, not fabricated. First aired TODAY 2026-12-05; origin KR; popularity 5.41, votes 0. 2 NoSub links S01E01 480/720 (BaroMovie); 1 teaser. Persian name موهبت. Persian name موهبت (feed description «نام پارسی»)."
@@ -9318,7 +9318,7 @@
    "imdb": "tt2374683",
    "year": 2011,
    "num": 15520,
-   "links": 126,
+   "links": 130,
    "quality": "480p,720p",
    "rezflix_id": 36428,
    "identity_note": "Identity verified (check script): feed 2011 / TMDB 2011-11-17 Empresses in the Palace / OMDb 2011–2012 Empresses in the Palace (dir N/A) all agree. TMDB 50878 / tt2374683, released 2011-11-17, origin CN, vote_count 82, popularity 24.7126. 100 links (480p,720p; RezFlix). Persian name in the feed description: 'ملکه های قصر' (search row only)."
@@ -9912,7 +9912,7 @@
    "imdb": "tt18270542",
    "year": 2026,
    "num": 15686,
-   "links": 8,
+   "links": 13,
    "quality": "1080p,480p,720p,720p x265",
    "rezflix_id": 36562,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-02 Ray Gunn / OMDb 2026 Ray Gunn (dir Brad Bird) agree. TMDB 940009 / tt18270542, origin US, votes 28, popularity 19.2637. 3 links (1080p,720p,720p x265; Film2Media). Persian: 'ری گان' (feed description)."
@@ -10004,6 +10004,28 @@
    "quality": "CAM 1080p,CAM 480p,CAM 720p",
    "rezflix_id": 36601,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-03 Zero A.D.: The Birth of Christ / OMDb 2026 Zero A.D.: The Birth of Christ (dir Alejandro Monteverde) agree. TMDB 1408207 / tt34491649, origin US, votes 14, popularity 33.7177. 3 links (CAM 1080p,CAM 480p,CAM 720p; RezFlix). Persian: 'صفر میلادی تولد مسیح' (feed description)."
+  },
+  {
+   "title": "Hellcats",
+   "tmdb": 32504,
+   "imdb": "tt1596356",
+   "year": 2010,
+   "num": 15728,
+   "links": 21,
+   "quality": "480p",
+   "rezflix_id": 36564,
+   "identity_note": "Identity verified: feed 2010 / TMDB 2010-09-08 Hellcats / OMDb 2010–2011 Hellcats (dir N/A) agree. TMDB 32504 / tt1596356, origin US, votes 117, popularity 6.2082. 21 links (480p; RezFlix). Persian: 'گربه\\u200cهای جهنمی' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "The Betrayal Knows My Name",
+   "tmdb": 42411,
+   "imdb": "tt4556804",
+   "year": 2010,
+   "num": 15729,
+   "links": 47,
+   "quality": "480p,720p",
+   "rezflix_id": 36565,
+   "identity_note": "Identity verified: feed 2010 / TMDB 2010-04-11 The Betrayal Knows My Name / OMDb 2010 The Betrayal Knows My Name (dir N/A) agree. TMDB 42411 / tt4556804, origin JP, votes 12, popularity 11.7552. 47 links (480p,720p; RezFlix). Persian: 'خیانت نام مرا می\\u200cداند' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -12047,6 +12069,55 @@
    "added_quality": {
     "480p": 3,
     "720p": 3
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15151,
+   "title": "Pride and Prejudice",
+   "imdb": "tt36475261",
+   "links_before": 40,
+   "links_after": 50,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15402,
+   "title": "Gift",
+   "imdb": "tt47963072",
+   "links_before": 19,
+   "links_after": 20,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15520,
+   "title": "Empresses in the Palace",
+   "imdb": "tt2374683",
+   "links_before": 126,
+   "links_after": 130,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15686,
+   "title": "Ray Gunn",
+   "imdb": "tt18270542",
+   "links_before": 8,
+   "links_after": 13,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 7,
+    "480p": 5,
+    "720p": 8
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
