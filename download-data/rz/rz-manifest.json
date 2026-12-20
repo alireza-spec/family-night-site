@@ -3,13 +3,13 @@
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
  "end_num": 15691,
- "live_base_head": "6efb6ce5262f6296e43e1977768c6c593268018c (run 20261219T205714Z)",
- "generated": "2026-12-19 (RezFlix run 20261219T205714Z - 0 new RZ titles (, 0 links); 1 completions (+0, CAM removed 0); trailers below; drift repairs 9)",
+ "live_base_head": "0cf0963949f984ac2bdfcbffa854110b5b93d8d1 (run 20261220T001656Z)",
+ "generated": "2026-12-20 (RezFlix run 20261220T001656Z - 0 new RZ titles (, 0 links); 1 completions (+0, CAM removed 0); trailers below; drift repairs 2)",
  "counts": {
   "total_titles": 896,
   "movies": 233,
   "series": 663,
-  "total_links": 50483,
+  "total_links": 50489,
   "by_year": {
    "2024": 7,
    "2026": 154,
@@ -82,7 +82,7 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5395,
+   "1080p": 5401,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
@@ -9692,7 +9692,7 @@
    "imdb": "tt36109780",
    "year": 2025,
    "num": 15620,
-   "links": 4,
+   "links": 10,
    "quality": "1080p",
    "rezflix_id": 36539,
    "identity_note": "Identity verified: feed 2025 / TMDB 2025-05-07 Kız Babası / OMDb 2025– Kiz Babasi (dir N/A) agree. TMDB 290761 / tt36109780, origin TR, votes 1, popularity 5.6107. 4 links (1080p; RezFlix). Persian: 'پدر دختر' (feed description)."
@@ -10178,7 +10178,15 @@
   "movie:1213643",
   "movie:39106",
   "movie:1641520",
-  "movie:1117898"
+  "movie:1117898",
+  "movie:53657",
+  "movie:1417935",
+  "movie:1451022",
+  "movie:1158149",
+  "movie:1645451",
+  "movie:1638280",
+  "movie:1692527",
+  "movie:1578447"
  ],
  "queued_titles": [
   {
@@ -11917,6 +11925,26 @@
     "1080p": 5,
     "480p": 177,
     "720p": 34
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15620,
+   "title": "Kiz Babasi",
+   "imdb": "tt36109780",
+   "links_before": 4,
+   "links_after": 10,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 6
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
