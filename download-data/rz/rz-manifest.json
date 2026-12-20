@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15726,
- "live_base_head": "f8a6805eb1a77047797a490433cfcac75885d782 (run 20261220T185718Z)",
- "generated": "2026-12-20 (RezFlix run 20261220T185718Z - 1 new RZ titles (#15726, 2 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
+ "end_num": 15727,
+ "live_base_head": "d3a5c243a848a8e3a4acfc944006ca4257e89d3b (run 20261220T195721Z)",
+ "generated": "2026-12-20 (RezFlix run 20261220T195721Z - 1 new RZ titles (#15727, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 898,
-  "movies": 235,
+  "total_titles": 899,
+  "movies": 236,
   "series": 663,
-  "total_links": 50659,
+  "total_links": 50662,
   "by_year": {
    "2024": 7,
-   "2026": 155,
+   "2026": 156,
    "2023": 14,
    "2025": 34,
    "2014": 4,
@@ -98,9 +98,9 @@
    "BluRay 480p Film2Media": 1,
    "BluRay 720p": 1,
    "BluRay 720p YIFY": 1,
-   "CAM 1080p": 120,
-   "CAM 480p": 2,
-   "CAM 720p": 38,
+   "CAM 1080p": 121,
+   "CAM 480p": 3,
+   "CAM 720p": 39,
    "CAM ?": 4,
    "Cam 1080p": 1,
    "HDCAM 1080p": 1,
@@ -9993,6 +9993,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36599,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-10-16 You Can't Leave / OMDb 2026 You Can't Leave (dir Scott Windhauser) agree. TMDB 1760638 / tt42192423, origin US, votes 11, popularity 11.5568. 2 links (1080p,720p; RezFlix). Persian: 'نمی\\u200cتوانی بروی' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Zero A.D.: The Birth of Christ",
+   "tmdb": 1408207,
+   "imdb": "tt34491649",
+   "year": 2026,
+   "num": 15727,
+   "links": 3,
+   "quality": "CAM 1080p,CAM 480p,CAM 720p",
+   "rezflix_id": 36601,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-03 Zero A.D.: The Birth of Christ / OMDb 2026 Zero A.D.: The Birth of Christ (dir Alejandro Monteverde) agree. TMDB 1408207 / tt34491649, origin US, votes 14, popularity 33.7177. 3 links (CAM 1080p,CAM 480p,CAM 720p; RezFlix). Persian: 'صفر میلادی تولد مسیح' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10211,7 +10222,8 @@
   "movie:1578447",
   "movie:44251",
   "movie:1728590",
-  "movie:1760638"
+  "movie:1760638",
+  "movie:1408207"
  ],
  "queued_titles": [
   {
