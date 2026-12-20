@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15729,
- "live_base_head": "31e64ffc79d4e75459a7b93b93cff2149dcee0ab (run 20261220T205701Z)",
- "generated": "2026-12-20 (RezFlix run 20261220T205701Z - 2 new RZ titles (#15728,#15729, 68 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 5)",
+ "end_num": 15730,
+ "live_base_head": "68bd3cd04d521c067ac2e9a83b0c2e9eb22ac0ea (run 20261220T215724Z)",
+ "generated": "2026-12-20 (RezFlix run 20261220T215724Z - 1 new RZ titles (#15730, 2 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 901,
-  "movies": 236,
+  "total_titles": 902,
+  "movies": 237,
   "series": 665,
-  "total_links": 50750,
+  "total_links": 50752,
   "by_year": {
    "2024": 7,
-   "2026": 156,
+   "2026": 157,
    "2023": 14,
    "2025": 34,
    "2014": 4,
@@ -82,7 +82,7 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5463,
+   "1080p": 5464,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
@@ -90,7 +90,7 @@
    "540p": 299,
    "544p": 140,
    "576p": 181,
-   "720p": 23568,
+   "720p": 23569,
    "720p x265": 1256,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -10026,6 +10026,17 @@
    "quality": "480p,720p",
    "rezflix_id": 36565,
    "identity_note": "Identity verified: feed 2010 / TMDB 2010-04-11 The Betrayal Knows My Name / OMDb 2010 The Betrayal Knows My Name (dir N/A) agree. TMDB 42411 / tt4556804, origin JP, votes 12, popularity 11.7552. 47 links (480p,720p; RezFlix). Persian: 'خیانت نام مرا می\\u200cداند' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "What Lies Between Us",
+   "tmdb": 1481651,
+   "imdb": "tt36982237",
+   "year": 2026,
+   "num": 15730,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36602,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-09-24 What Lies Between Us / OMDb 2026 Dobbeltfejl (dir Amalie Næsby Fick) agree. TMDB 1481651 / tt36982237, origin DK, votes 3, popularity 3.154. 2 links (1080p,720p; YIFY). Persian: 'آنچه میان ماست' (feed description)."
   }
  ],
  "trailer_keys_added": [
