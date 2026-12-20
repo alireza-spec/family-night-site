@@ -136554,5 +136554,52 @@
    "url": null
   },
   "year": 2025
+ },
+ "tt31402484": {
+  "imdb": "tt31402484",
+  "num": 15718,
+  "part": 17,
+  "play": [
+   {
+    "encoder": "Sermovie",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "https://dl2.sermoviedown.pw/Movies/2026/El.Sett/Web/1080/El.Sett.2025.1080p.WEBRip.x264.AAC5.1-YTS.Sermovie.mkv",
+    "playit_url": null,
+    "quality": "WEBRip 1080p x264",
+    "quality_label": "webrip 1080p x264",
+    "season": null,
+    "size_bytes": 3191278429,
+    "size_text": "3.0 GB",
+    "sub_status": "queued"
+   },
+   {
+    "encoder": "Sermovie",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "https://dl2.sermoviedown.pw/Movies/2026/El.Sett/Web/720/El.Sett.2025.720p.WEBRip.x264.AAC-YTS.Sermovie.mkv",
+    "playit_url": null,
+    "quality": "WEBRip 720p x264",
+    "quality_label": "webrip 720p x264",
+    "season": null,
+    "size_bytes": 1549949988,
+    "size_text": "1.4 GB",
+    "sub_status": "queued"
+   }
+  ],
+  "title": "El Sett",
+  "tmdb_key": "movie:1246595",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2025
  }
 }
