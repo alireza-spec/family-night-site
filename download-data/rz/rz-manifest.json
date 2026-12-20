@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15720,
- "live_base_head": "0268e4064bfc1dc91309ab0d087db62380061494 (run 20261220T145726Z)",
- "generated": "2026-12-20 (RezFlix run 20261220T145726Z - 1 new RZ titles (#15720, 3 links); 1 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
+ "end_num": 15726,
+ "live_base_head": "f8a6805eb1a77047797a490433cfcac75885d782 (run 20261220T185718Z)",
+ "generated": "2026-12-20 (RezFlix run 20261220T185718Z - 1 new RZ titles (#15726, 2 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
  "counts": {
-  "total_titles": 897,
-  "movies": 234,
+  "total_titles": 898,
+  "movies": 235,
   "series": 663,
-  "total_links": 50651,
+  "total_links": 50659,
   "by_year": {
    "2024": 7,
-   "2026": 154,
+   "2026": 155,
    "2023": 14,
    "2025": 34,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5455,
+   "1080p": 5456,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16510,
+   "480p": 16513,
    "540p": 299,
    "544p": 140,
    "576p": 181,
-   "720p": 23533,
+   "720p": 23537,
    "720p x265": 1256,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -8405,7 +8405,7 @@
    "imdb": "tt47963072",
    "year": 2026,
    "num": 15402,
-   "links": 17,
+   "links": 19,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36328,
    "identity_note": "AGENT-CORRECTED identity: check script picked TMDB 314647 / tt42498501 — the WRONG work (Japanese GIFT, 2026-04-12, astrophysicist + wheelchair rugby, OMDb Country Japan). Correct work is the KOREAN series TMDB 302987 / tt47963072: ko, KR, first_air_date 2026-12-05, tvN, 12 eps, overview identical to the feed synopsis (baseball coach, Kim Woo Bin, directors Kim Kyu Tae / Ham Seung Hun). IMDb tt47963072 from Wikipedia's 'Gift at IMDb' external link, VERIFIED via OMDb (Title Gift, Year 2026-, Country South Korea, Language Korean, Genre Drama/Fantasy/Sport, Plot verbatim = TMDB overview, Actors Kim Woo-bin/Seo Eun-su/Seo Hyun-woo, Type series). TMDB external_ids for 302987 returns imdb_id null (TMDB lag for a title premiered today) — code is sourced + OMDb-confirmed, not fabricated. First aired TODAY 2026-12-05; origin KR; popularity 5.41, votes 0. 2 NoSub links S01E01 480/720 (BaroMovie); 1 teaser. Persian name موهبت. Persian name موهبت (feed description «نام پارسی»)."
@@ -9318,7 +9318,7 @@
    "imdb": "tt2374683",
    "year": 2011,
    "num": 15520,
-   "links": 122,
+   "links": 126,
    "quality": "480p,720p",
    "rezflix_id": 36428,
    "identity_note": "Identity verified (check script): feed 2011 / TMDB 2011-11-17 Empresses in the Palace / OMDb 2011–2012 Empresses in the Palace (dir N/A) all agree. TMDB 50878 / tt2374683, released 2011-11-17, origin CN, vote_count 82, popularity 24.7126. 100 links (480p,720p; RezFlix). Persian name in the feed description: 'ملکه های قصر' (search row only)."
@@ -9982,6 +9982,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36594,
    "identity_note": "Identity verified: feed 1994 / TMDB 1994-03-12 Dragon Ball Z: Broly - Second Coming / OMDb 1994 Dragon Ball Z: Broly - Second Coming (dir Shigeyasu Yamauchi) agree. TMDB 44251 / tt0142239, origin JP, votes 749, popularity 3.4675. 3 links (1080p,480p,720p; ZarFilm). Persian: 'دراگون بال زد: برولی، بازگشت دوباره' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "You Cant Leave",
+   "tmdb": 1760638,
+   "imdb": "tt42192423",
+   "year": 2026,
+   "num": 15726,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36599,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-10-16 You Can't Leave / OMDb 2026 You Can't Leave (dir Scott Windhauser) agree. TMDB 1760638 / tt42192423, origin US, votes 11, popularity 11.5568. 2 links (1080p,720p; RezFlix). Persian: 'نمی\\u200cتوانی بروی' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -10199,7 +10210,8 @@
   "movie:1692527",
   "movie:1578447",
   "movie:44251",
-  "movie:1728590"
+  "movie:1728590",
+  "movie:1760638"
  ],
  "queued_titles": [
   {
@@ -11993,6 +12005,36 @@
     "1080p": 1,
     "480p": 1,
     "720p": 1
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15402,
+   "title": "Gift",
+   "imdb": "tt47963072",
+   "links_before": 17,
+   "links_after": 19,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15520,
+   "title": "Empresses in the Palace",
+   "imdb": "tt2374683",
+   "links_before": 122,
+   "links_after": 126,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "480p": 3,
+    "720p": 3
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
