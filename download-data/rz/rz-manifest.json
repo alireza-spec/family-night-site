@@ -9,7 +9,7 @@
   "total_titles": 905,
   "movies": 239,
   "series": 666,
-  "total_links": 50789,
+  "total_links": 51045,
   "by_year": {
    "2024": 7,
    "2026": 158,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5474,
+   "1080p": 5539,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16573,
-   "540p": 299,
+   "480p": 16673,
+   "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23586,
+   "720p": 23671,
    "720p x265": 1256,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -112,7 +112,8 @@
    "WEB-DL 720p": 143,
    "WEB-DL 720p 10bit x265": 22,
    "WEB-DL 720p x265": 1,
-   "نامشخص": 2586
+   "نامشخص": 2586,
+   "?": 3
   }
  },
  "films": [
@@ -210,7 +211,7 @@
    "imdb": "tt39161219",
    "year": 2026,
    "num": 12664,
-   "links": 6,
+   "links": 10,
    "quality": "1080p,720p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
@@ -6612,7 +6613,7 @@
    "imdb": "tt50164002",
    "year": 2026,
    "num": 13511,
-   "links": 32,
+   "links": 38,
    "quality": " 1080p, 480p, 720p, WEB-DL 1080p, WEB-DL 480p, WEB-DL 720p,540p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36139,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt50164002). Persian name جایگزین (feed)."
@@ -6623,7 +6624,7 @@
    "imdb": "tt38947209",
    "year": 2025,
    "num": 13512,
-   "links": 1,
+   "links": 2,
    "quality": "720p",
    "rezflix_id": 36129,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2025, TMDB 2025, tt38947209). OMDb title 'Wa Lana Fel Khayal Hob' is the romanized original title (TMDB original_title is the Arabic) — identity proven; the RezFlix run queued it on the title-string difference. Persian name عشق خیالی (feed)."
@@ -6777,7 +6778,7 @@
    "imdb": "tt0068093",
    "year": 1972,
    "num": 13909,
-   "links": 66,
+   "links": 180,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36092,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 1972, TMDB 1972, tt0068093). Persian name کونگ فو (feed description, verified vs synopsis). Series: single episodes, NoSub, no per-episode sizes (RZ series precedent)."
@@ -7030,7 +7031,7 @@
    "imdb": "tt36843594",
    "year": 2026,
    "num": 14294,
-   "links": 62,
+   "links": 80,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 1080p 10bit x265,WEB-DL 480p,WEB-DL 720p,WEB-DL 720p 10bit x265",
    "rezflix_id": 36191,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt36843594). Persian name حفاری (feed description). Sizes are RANGES across episodes (480: 142-147 MB, 720: 393-406 MB, 1080: 655-675 MB) — no per-file sizes, size_bytes null. Encoder ValaMovie from filename (-ValaMovie.SoftSub). Trailer tv:290826 is the /tizer/ teaser (trailer slot only)."
@@ -7096,7 +7097,7 @@
    "imdb": "tt42576213",
    "year": 2026,
    "num": 14388,
-   "links": 4,
+   "links": 7,
    "quality": "480p,720p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36202,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt42576213). Persian name کنار گذاشته شده 3 بازی پایانی (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («385 + 728 مگابایت», quality line «480------720», in order): 480p 385 MB, 720p 728 MB. Encoder Simba from filename."
@@ -7173,7 +7174,7 @@
    "imdb": "tt35512499",
    "year": 2026,
    "num": 14427,
-   "links": 10,
+   "links": 12,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36216,
    "identity_note": "Check-script resolved identity: TMDB 1316427 / tt35512499, years feed 2026 / TMDB 2026 / OMDb 2026 (all three agree); TMDB title '7 Dogs', release 2026-05-27; origin EG/SA. Persian name هفت سگ (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («1.10 گیگابایت + 2.27 گیگابایت», quality line «720-----1080», in order): 1080p 2.27 GB, 720p 1.10 GB. Encoder YTS from filename."
@@ -7206,7 +7207,7 @@
    "imdb": "tt30098460",
    "year": 2024,
    "num": 14457,
-   "links": 16,
+   "links": 20,
    "quality": "480p,720p",
    "rezflix_id": 36210,
    "identity_note": "Check-script resolved identity: TMDB 237335 / tt30098460, years feed 2024 / TMDB 2024 / OMDb 2024 (all three agree); TMDB title 'Summer Night', first_air 2024-08-05, 1 season; origin TH. Persian name شب تابستانی (feed description «نام پارسی فیلم»). Feed حجم line «کیفیت 480 (250 مگابایت )» gives one size for one quality across 8 episodes — ambiguous per file, so no size_text/size_bytes (series precedent). Encoder RezFlix from filename."
@@ -8405,7 +8406,7 @@
    "imdb": "tt47963072",
    "year": 2026,
    "num": 15402,
-   "links": 20,
+   "links": 24,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36328,
    "identity_note": "AGENT-CORRECTED identity: check script picked TMDB 314647 / tt42498501 — the WRONG work (Japanese GIFT, 2026-04-12, astrophysicist + wheelchair rugby, OMDb Country Japan). Correct work is the KOREAN series TMDB 302987 / tt47963072: ko, KR, first_air_date 2026-12-05, tvN, 12 eps, overview identical to the feed synopsis (baseball coach, Kim Woo Bin, directors Kim Kyu Tae / Ham Seung Hun). IMDb tt47963072 from Wikipedia's 'Gift at IMDb' external link, VERIFIED via OMDb (Title Gift, Year 2026-, Country South Korea, Language Korean, Genre Drama/Fantasy/Sport, Plot verbatim = TMDB overview, Actors Kim Woo-bin/Seo Eun-su/Seo Hyun-woo, Type series). TMDB external_ids for 302987 returns imdb_id null (TMDB lag for a title premiered today) — code is sourced + OMDb-confirmed, not fabricated. First aired TODAY 2026-12-05; origin KR; popularity 5.41, votes 0. 2 NoSub links S01E01 480/720 (BaroMovie); 1 teaser. Persian name موهبت. Persian name موهبت (feed description «نام پارسی»)."
@@ -8603,7 +8604,7 @@
    "imdb": "tt38277657",
    "year": 2026,
    "num": 15426,
-   "links": 52,
+   "links": 60,
    "quality": "480p,720p",
    "rezflix_id": 36320,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB tv 304083 / tt38277657, first aired 2026-12-03, CN origin, vote_count 1, popularity 10.41. 14 NoSub mkv links S01E01-E07 x 480p/720p (220/350 MB per episode, sizes from the feed حجم lines); 0 teasers. Persian name در لحظه زندگی کن (feed نام پارسی سریال). Section NoSub per the filename-primary rule (no subtitle marker in any filename); the 1Softsub URL folder + 'فصل اول 720 زیرنویس' season title are noted for the subtitle queue, not filename evidence."
@@ -8647,7 +8648,7 @@
    "imdb": "tt4084590",
    "year": 2007,
    "num": 15439,
-   "links": 52,
+   "links": 104,
    "quality": "480p,720p",
    "rezflix_id": 36332,
    "identity_note": "Identity verified (check script): feed 2007 / TMDB 2007 / OMDb 2007 all agree. TMDB tv 22553 / tt4084590 = the 2007 Japanese anime (original_name 'Kaze no Shojo Emily'), 1 season / 26 episodes, JP origin, vote_count 8, popularity 5.4531, first aired 2007-04-07. 52 NoSub mkv links S01E01-E26 x 480p (100 MB/ep) / 720p (165 MB/ep); 0 teasers. Persian name امیلی از ماه نو. Quality from the source season titles (فصل اول 720/480 زیرنویس), corroborated by the URL path folder; filenames carry no quality marker. Section NoSub per the filename-primary rule — filenames carry no subtitle/dub marker (the season titles' 'زیرنویس' + description footer are generic app labels, flagged for the subtitle queue; s1.dlserver1010.info does not answer ffprobe from the VM)."
@@ -8768,7 +8769,7 @@
    "imdb": "tt5905350",
    "year": 2016,
    "num": 15452,
-   "links": 39,
+   "links": 42,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36356,
    "identity_note": "Identity verified (check script): feed 2016 / TMDB 2016-07-08 / OMDb 2016 all agree. TMDB 65954 / tt5905350, first_air 2016-07-08, JP origin, vote_count 55, popularity 6.8844. 39 NoSub mkv (13 eps x 480/720/1080, BluRay SigmaFa). No Persian name in the feed description."
@@ -8779,7 +8780,7 @@
    "imdb": "tt1590931",
    "year": 2010,
    "num": 15453,
-   "links": 36,
+   "links": 72,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36341,
    "identity_note": "Identity verified (check script): feed 2010 / TMDB 2010-01-11 / OMDb 2010 all agree. TMDB 42408 / tt1590931, first_air 2010-01-11, JP origin, vote_count 7, popularity 12.3774. 36 NoSub mkv (12 eps x 480/720/1080, SigmaFa; quality from the URL path segment, filenames carry no quality token; episodes from the 'قسمت N' labels as S01). No Persian name in the feed description."
@@ -9263,7 +9264,7 @@
    "imdb": "tt38973703",
    "year": 2026,
    "num": 15515,
-   "links": 7,
+   "links": 8,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36452,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-11 Proxies / OMDb 2026 En nombre de otro (Spanish original title; TMDB original_title agrees) all agree. TMDB 1623160 / tt38973703, released 2026-12-11, origin ES, vote_count 0, popularity 2.8539. 2 SoftSub mkv (720p/1080p YIFY, Film2Media; sizes 1.1 GB / 2.4 GB). Persian name in the feed description: 'پراکسی\\u200c ها' (search row only)."
