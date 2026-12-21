@@ -9,7 +9,7 @@
   "total_titles": 905,
   "movies": 239,
   "series": 666,
-  "total_links": 51045,
+  "total_links": 51047,
   "by_year": {
    "2024": 7,
    "2026": 158,
@@ -82,7 +82,7 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5539,
+   "1080p": 5540,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
@@ -90,7 +90,7 @@
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23671,
+   "720p": 23672,
    "720p x265": 1256,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -7119,10 +7119,10 @@
    "imdb": "tt48462493",
    "year": 2026,
    "num": 14400,
-   "links": 2,
+   "links": 4,
    "quality": "1080p,720p",
    "rezflix_id": 36208,
-   "identity_note": "IDENTITY CORRECTED: feed title/filenames are PART 3; TMDB 1368568 'Um Tio Quase Perfeito 3' (2026-10-08) + external_ids tt48462493 + OMDb ('Um Tio Quase Perfeito 3', 2026, Brazil, Pedro Antonio) agree. The check script's tmdb 448949 / tt6853930 (2017 original) is WRONG and was NOT used. Persian name یک دایی تقریباً بی‌ نقص (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («872 مگابایت + 1.75 گیگابایت», quality line «720------1080», in order): 1080p 1.75 GB, 720p 872 MB. Encoder YTS from filename."
+   "identity_note": "IDENTITY CORRECTED: feed title/filenames are PART 3; TMDB 1368568 'Um Tio Quase Perfeito 3' (2026-10-08) + external_ids tt48462493 + OMDb ('Um Tio Quase Perfeito 3', 2026, Brazil, Pedro Antonio) agree. The check script's tmdb 448949 / tt6853930 (2017 original) is WRONG and was NOT used. Persian name یک دایی تقریباً بی‌ نقص (feed description «نام پارسی فیلم»). Sizes from the feed حجم line («872 مگابایت + 1.75 گیگابایت», quality line «720------1080», in order): 1080p 1.75 GB, 720p 872 MB. Encoder YTS from filename. +2 CC host-variant links (dlserver9090) merged 2026-12-22 repair (CCloud 36208)."
   },
   {
    "title": "Dulhaniya Le Aaeegi",

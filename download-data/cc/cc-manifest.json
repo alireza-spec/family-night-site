@@ -1,36 +1,19 @@
 {
  "code": "CC",
  "source": "CCloud v2.2.9 API (movie/serie split feeds + seasons; static mkv/mp4; no file sizes in API)",
- "start_num": 15741,
- "end_num": 15741,
+ "start_num": null,
+ "end_num": null,
  "live_base_head": "ed03a049122d99b67fc3e16784941786ef83ac4e (run 20261221T212000Z-rebase4)",
  "generated": "2026-12-21 (CCloud run 20261221T212000Z-rebase4 - 1 new CC titles (#15741, 2 links); 205 completions (+443, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 1,
-  "movies": 1,
+  "total_titles": 0,
+  "movies": 0,
   "series": 0,
-  "total_links": 2,
-  "by_year": {
-   "2017": 1
-  },
-  "by_quality": {
-   "720p": 1,
-   "1080p": 1
-  }
+  "total_links": 0,
+  "by_year": {},
+  "by_quality": {}
  },
- "films": [
-  {
-   "title": "Um Tio Quase Perfeito",
-   "tmdb": 448949,
-   "imdb": "tt6853930",
-   "year": 2017,
-   "num": 15741,
-   "links": 2,
-   "quality": "1080p,720p",
-   "ccloud_id": 36208,
-   "identity_note": "Identity verified: feed 2026 / TMDB 2017-04-20 Um Tio Quase Perfeito / OMDb 2017 Um Tio Quase Perfeito (dir Pedro Antonio). TMDB 448949 / tt6853930, origin BR, votes 76, popularity 0.8395. 2 links (1080p,720p; YTS)."
-  }
- ],
+ "films": [],
  "trailer_keys_added": [
   "tv:311632",
   "tv:292625",
