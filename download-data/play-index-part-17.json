@@ -34095,6 +34095,20 @@
     "size_bytes": null,
     "size_text": "",
     "sub_status": "unverified"
+   },
+   {
+    "encoder": "Simba",
+    "episode": 12,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Ranma/fasl1720/%5B%40AnimeGateOfficial%5D%20Ranma%2012%202024%203rd%20Season%20-%20%2812%29.0.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 3,
+    "size_bytes": null,
+    "size_text": ""
    }
   ],
   "title": "Ranma 1/2",
@@ -142729,6 +142743,65 @@
   ],
   "title": "Udta Teer",
   "tmdb_key": "movie:1375156",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
+ "tt41593304": {
+  "imdb": "tt41593304",
+  "num": 15734,
+  "part": 17,
+  "play": [
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/A.Man.of.His.Time.2026/SUB/A.Man.of.His.Time.2026.1080p.WEB-DL.Farsi.Sub.Film2Media.mkv?v=968599600729",
+    "playit_url": null,
+    "quality": "1080",
+    "quality_label": "1080",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/A.Man.of.His.Time.2026/SUB/A.Man.of.His.Time.2026.720p.WEB-DL.Farsi.Sub.Film2Media.mkv?v=213119380019",
+    "playit_url": null,
+    "quality": "720",
+    "quality_label": "720",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/A.Man.of.His.Time.2026/SUB/A.Man.of.His.Time.2026.480p.WEB-DL.Farsi.Sub.Film2Media.mkv?v=918651229465",
+    "playit_url": null,
+    "quality": "480",
+    "quality_label": "480",
+    "season": null,
+    "size_bytes": null,
+    "size_text": ""
+   }
+  ],
+  "title": "A Man of His Time",
+  "tmdb_key": "movie:1318864",
   "type": "movie",
   "video_mp4": {
    "is_trailer": false,
