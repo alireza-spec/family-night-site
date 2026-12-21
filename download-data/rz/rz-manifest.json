@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15730,
- "live_base_head": "68bd3cd04d521c067ac2e9a83b0c2e9eb22ac0ea (run 20261220T215724Z)",
- "generated": "2026-12-20 (RezFlix run 20261220T215724Z - 1 new RZ titles (#15730, 2 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15736,
+ "live_base_head": "a19c525f07b28f4e2176293d805e10e2e07ad9a4 (run 20261221T125702Z)",
+ "generated": "2026-12-20 (RezFlix run 20261221T125702Z - 2 new RZ titles (#15735,#15736, 6 links); 2 completions (+0, CAM removed 0); trailers below; drift repairs 4)",
  "counts": {
-  "total_titles": 902,
-  "movies": 237,
+  "total_titles": 904,
+  "movies": 239,
   "series": 665,
-  "total_links": 50752,
+  "total_links": 50767,
   "by_year": {
    "2024": 7,
    "2026": 157,
@@ -47,8 +47,8 @@
    "1990": 9,
    "1998": 22,
    "1991": 6,
-   "1992": 5,
-   "1993": 8,
+   "1992": 6,
+   "1993": 9,
    "1994": 13,
    "2020": 12,
    "2007": 55,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5464,
+   "1080p": 5468,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16563,
+   "480p": 16569,
    "540p": 299,
    "544p": 140,
    "576p": 181,
-   "720p": 23569,
+   "720p": 23574,
    "720p x265": 1256,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -8988,7 +8988,7 @@
    "imdb": "tt31614143",
    "year": 2026,
    "num": 15490,
-   "links": 36,
+   "links": 42,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36408,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-10 'The Murder of JonBenét Ramsey' / OMDb 2026 'The Murder of JonBenét Ramsey' all agree. TMDB 270596 / tt31614143, first aired 2026-12-10, origin US, vote_count 1, popularity 9.6862. 6 SoftSub mkv (S01E01+E02 x 480p/720p/1080p WEB-DL, Film2Media) + 1 teaser. Persian name in the feed description: 'قتل جان‌بنت رمزی' (not used in the H3 record — search row carries it)."
@@ -9318,7 +9318,7 @@
    "imdb": "tt2374683",
    "year": 2011,
    "num": 15520,
-   "links": 130,
+   "links": 132,
    "quality": "480p,720p",
    "rezflix_id": 36428,
    "identity_note": "Identity verified (check script): feed 2011 / TMDB 2011-11-17 Empresses in the Palace / OMDb 2011–2012 Empresses in the Palace (dir N/A) all agree. TMDB 50878 / tt2374683, released 2011-11-17, origin CN, vote_count 82, popularity 24.7126. 100 links (480p,720p; RezFlix). Persian name in the feed description: 'ملکه های قصر' (search row only)."
@@ -10033,10 +10033,32 @@
    "imdb": "tt36982237",
    "year": 2026,
    "num": 15730,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 3,
+   "quality": "1080p,480p,720p",
    "rezflix_id": 36602,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-09-24 What Lies Between Us / OMDb 2026 Dobbeltfejl (dir Amalie Næsby Fick) agree. TMDB 1481651 / tt36982237, origin DK, votes 3, popularity 3.154. 2 links (1080p,720p; YIFY). Persian: 'آنچه میان ماست' (feed description)."
+  },
+  {
+   "title": "Dragon Ball Z Super Android 13",
+   "tmdb": 39104,
+   "imdb": "tt0142241",
+   "year": 1992,
+   "num": 15735,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36604,
+   "identity_note": "Identity verified: feed 1992 / TMDB 1992-07-11 Dragon Ball Z: Super Android 13! / OMDb 1992 Dragon Ball Z: Super Android 13! (dir Daisuke Nishio) agree. TMDB 39104 / tt0142241, origin JP, votes 639, popularity 3.2475. 3 links (1080p,480p,720p; ZarFilm). Persian: 'دراگون بال زد: سوپر اندروید 13' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Dragon Ball Z Bojack Unbound",
+   "tmdb": 39105,
+   "imdb": "tt0142238",
+   "year": 1993,
+   "num": 15736,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36605,
+   "identity_note": "Identity verified: feed 1993 / TMDB 1993-07-10 Dragon Ball Z: Bojack Unbound / OMDb 2004 Dragon Ball Z: Bojack Unbound (dir Yoshihiro Ueda) agree. TMDB 39105 / tt0142238, origin JP, votes 660, popularity 3.843. 3 links (1080p,480p,720p; ZarFilm). Persian: 'دراگون بال زد: بوجک رها شده' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -10256,7 +10278,10 @@
   "movie:44251",
   "movie:1728590",
   "movie:1760638",
-  "movie:1408207"
+  "movie:1408207",
+  "movie:39104",
+  "movie:39105",
+  "movie:1375156"
  ],
  "queued_titles": [
   {
@@ -12129,6 +12154,48 @@
     "1080p": 7,
     "480p": 5,
     "720p": 8
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15490,
+   "title": "The Murder of JonBenet Ramsey",
+   "imdb": "tt31614143",
+   "links_before": 36,
+   "links_after": 42,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15520,
+   "title": "Empresses in the Palace",
+   "imdb": "tt2374683",
+   "links_before": 130,
+   "links_after": 132,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15730,
+   "title": "What Lies Between Us",
+   "imdb": "tt36982237",
+   "links_before": 2,
+   "links_after": 3,
+   "added_quality": {
+    "480p": 1
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 2,
+    "480p": 3,
+    "720p": 3
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
