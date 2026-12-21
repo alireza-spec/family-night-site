@@ -125945,7 +125945,8 @@
     "quality_label": "web-dl 1080p 10bit x265",
     "season": 5,
     "size_bytes": 760069227,
-    "size_text": "724.86 MB"
+    "size_text": "724.86 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "PSA",
@@ -125959,7 +125960,8 @@
     "quality_label": "web-dl 720p 10bit x265",
     "season": 5,
     "size_bytes": 134813744,
-    "size_text": "128.57 MB"
+    "size_text": "128.57 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "PSA",
@@ -125973,7 +125975,8 @@
     "quality_label": "web-dl 720p 10bit x265",
     "season": 5,
     "size_bytes": 139257660,
-    "size_text": "132.81 MB"
+    "size_text": "132.81 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "PSA",
@@ -125987,7 +125990,8 @@
     "quality_label": "web-dl 720p 10bit x265",
     "season": 5,
     "size_bytes": 119099053,
-    "size_text": "113.58 MB"
+    "size_text": "113.58 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "PSA",
@@ -126001,7 +126005,8 @@
     "quality_label": "web-dl 720p 10bit x265",
     "season": 5,
     "size_bytes": 193006776,
-    "size_text": "184.07 MB"
+    "size_text": "184.07 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "PSA",
@@ -126015,7 +126020,8 @@
     "quality_label": "web-dl 720p 10bit x265",
     "season": 5,
     "size_bytes": 152406675,
-    "size_text": "145.35 MB"
+    "size_text": "145.35 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "PSA",
@@ -126029,7 +126035,8 @@
     "quality_label": "web-dl 720p 10bit x265",
     "season": 5,
     "size_bytes": 157926602,
-    "size_text": "150.61 MB"
+    "size_text": "150.61 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "PSA",
@@ -126043,7 +126050,8 @@
     "quality_label": "web-dl 720p 10bit x265",
     "season": 5,
     "size_bytes": 263192483,
-    "size_text": "251.00 MB"
+    "size_text": "251.00 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "PSA",
@@ -126057,7 +126065,8 @@
     "quality_label": "web-dl 720p 10bit x265",
     "season": 5,
     "size_bytes": 304977485,
-    "size_text": "290.85 MB"
+    "size_text": "290.85 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -126398,72 +126407,77 @@
    {
     "encoder": "Sermovie",
     "episode": 1,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/The.Bear/S03/1080p.10bit/The.Bear.S03E01.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 1080p 10bit x265",
     "quality_label": "webrip 1080p 10bit x265",
     "season": 3,
     "size_bytes": 431908454,
-    "size_text": "432 MB"
+    "size_text": "432 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 1,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/The.Bear/S03/720p/The.Bear.S03E01.720p.WEB-DL.x264-Pahe.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEB-DL 720p x264",
     "quality_label": "web-dl 720p x264",
     "season": 3,
     "size_bytes": 314992230,
-    "size_text": "315 MB"
+    "size_text": "315 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 1,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/The.Bear/S03/720p.10bit/The.Bear.S03E01.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p 10bit x265",
     "quality_label": "webrip 720p 10bit x265",
     "season": 3,
     "size_bytes": 193252556,
-    "size_text": "193 MB"
+    "size_text": "193 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 2,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/The.Bear/S03/1080p.10bit/The.Bear.S03E02.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 1080p 10bit x265",
     "quality_label": "webrip 1080p 10bit x265",
     "season": 3,
     "size_bytes": 357040128,
-    "size_text": "357 MB"
+    "size_text": "357 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 2,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/The.Bear/S03/720p/The.Bear.S03E02.720p.WEB-DL.x264-Pahe.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEB-DL 720p x264",
     "quality_label": "web-dl 720p x264",
     "season": 3,
     "size_bytes": 210239488,
-    "size_text": "210 MB"
+    "size_text": "210 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
