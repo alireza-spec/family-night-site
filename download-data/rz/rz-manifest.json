@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15736,
- "live_base_head": "a19c525f07b28f4e2176293d805e10e2e07ad9a4 (run 20261221T125702Z)",
- "generated": "2026-12-20 (RezFlix run 20261221T125702Z - 2 new RZ titles (#15735,#15736, 6 links); 2 completions (+0, CAM removed 0); trailers below; drift repairs 4)",
+ "end_num": 15739,
+ "live_base_head": "902d8411ecb8c0538a39b62069438bf25c2bfd82 (manual Fog Island merge 2026-12-21)",
+ "generated": "2026-12-21 (manual Fog Island merge - 1 new RZ titles (#15739, 7 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 4)",
  "counts": {
-  "total_titles": 904,
+  "total_titles": 905,
   "movies": 239,
-  "series": 665,
-  "total_links": 50767,
+  "series": 666,
+  "total_links": 50789,
   "by_year": {
    "2024": 7,
-   "2026": 157,
+   "2026": 158,
    "2023": 14,
    "2025": 34,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5468,
+   "1080p": 5474,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16569,
+   "480p": 16573,
    "540p": 299,
    "544p": 140,
    "576p": 181,
-   "720p": 23574,
+   "720p": 23586,
    "720p x265": 1256,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -9164,7 +9164,7 @@
    "imdb": "tt38807532",
    "year": 2026,
    "num": 15506,
-   "links": 9,
+   "links": 12,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36442,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-14 Batman: Knightfall Part 2: Knightquest / OMDb 2026 Batman Knightfall Part 2: Knightquest all agree. TMDB 1389765 / tt38807532, released 2026-12-14 (OMDb released 08 Dec 2026), origin US, vote_count 0, popularity 10.0791. 3 SoftSub mkv (480p/720p/1080p BluRay Farsi.Sub Film2Media; sizes 333 MB / 922 MB / 1.5 GB). Persian name in the feed description: 'بتمن سقوط شوالیه پارت دوم جست\\u200c و جوی شوالیه' (not used in the H3 record — search row carries it)."
@@ -9505,7 +9505,7 @@
    "imdb": "tt37350966",
    "year": 2026,
    "num": 15585,
-   "links": 6,
+   "links": 15,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36478,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-10-04 The Reluctant Vampire / OMDb 2026– The Reluctant Vampire (dir N/A) all agree. TMDB 292111 / tt37350966, released 2026-10-04, origin GB, vote_count 12, popularity 3.5544. 3 links (1080p,480p,720p; ValaMovie). Persian name in the feed description: 'خون\\u200cآشام بی\\u200cمیل' (search row only)."
@@ -9912,7 +9912,7 @@
    "imdb": "tt18270542",
    "year": 2026,
    "num": 15686,
-   "links": 13,
+   "links": 16,
    "quality": "1080p,480p,720p,720p x265",
    "rezflix_id": 36562,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-02 Ray Gunn / OMDb 2026 Ray Gunn (dir Brad Bird) agree. TMDB 940009 / tt18270542, origin US, votes 28, popularity 19.2637. 3 links (1080p,720p,720p x265; Film2Media). Persian: 'ری گان' (feed description)."
@@ -10059,6 +10059,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36605,
    "identity_note": "Identity verified: feed 1993 / TMDB 1993-07-10 Dragon Ball Z: Bojack Unbound / OMDb 2004 Dragon Ball Z: Bojack Unbound (dir Yoshihiro Ueda) agree. TMDB 39105 / tt0142238, origin JP, votes 660, popularity 3.843. 3 links (1080p,480p,720p; ZarFilm). Persian: 'دراگون بال زد: بوجک رها شده' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Fog Island",
+   "tmdb": 314098,
+   "imdb": null,
+   "year": 2026,
+   "num": 15739,
+   "links": 7,
+   "quality": "720p",
+   "rezflix_id": 36598,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-02-18 Fog Island / OMDb None None (dir None) agree. TMDB 314098 / None, origin SA (TMDB SA; feed+Arabic press: AE — identity unaffected), votes 1, popularity 0.8387. 7 links (720p; 9Movie). Persian: 'جزیره مه' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -12196,6 +12207,46 @@
     "1080p": 2,
     "480p": 3,
     "720p": 3
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15506,
+   "title": "Batman Knightfall Part 2 Knightquest",
+   "imdb": "tt38807532",
+   "links_before": 9,
+   "links_after": 12,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15585,
+   "title": "The Reluctant Vampire",
+   "imdb": "tt37350966",
+   "links_before": 6,
+   "links_after": 15,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15686,
+   "title": "Ray Gunn",
+   "imdb": "tt18270542",
+   "links_before": 13,
+   "links_after": 16,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 6,
+    "480p": 4,
+    "720p": 5
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
