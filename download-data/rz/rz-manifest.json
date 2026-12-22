@@ -2,18 +2,18 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15748,
- "live_base_head": "87b7c4e4d459c574b040c7e7254394b7f93944cc (run 20261222T145729Z)",
- "generated": "2026-12-22 (RezFlix run 20261222T145729Z - 1 new RZ titles (#15748, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15758,
+ "live_base_head": "6318b7bae6d63542696a47f1cadb1c647b512542 (run 20261222T165719Z)",
+ "generated": "2026-12-22 (RezFlix run 20261222T165719Z - 3 new RZ titles (#15756,#15757,#15758, 180 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 1)",
  "counts": {
-  "total_titles": 906,
+  "total_titles": 909,
   "movies": 240,
-  "series": 666,
-  "total_links": 51080,
+  "series": 669,
+  "total_links": 51260,
   "by_year": {
    "2024": 7,
    "2026": 158,
-   "2023": 14,
+   "2023": 15,
    "2025": 34,
    "2014": 4,
    "1955": 2,
@@ -60,8 +60,8 @@
    "2000": 13,
    "2019": 11,
    "2018": 5,
-   "2021": 10,
-   "2011": 4,
+   "2021": 11,
+   "2011": 5,
    "2001": 17,
    "2002": 24,
    "2008": 56,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5541,
+   "1080p": 5543,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16685,
+   "480p": 16777,
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23684,
+   "720p": 23776,
    "720p x265": 1256,
    "?": 3,
    "BluRay 1080p": 1,
@@ -10082,6 +10082,39 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36612,
    "identity_note": "Identity verified: feed 1992 / TMDB 1992-03-07 Dragon Ball Z: The Return of Cooler / OMDb 2002 Dragon Ball Z: The Return of Cooler (dir Daisuke Nishio) agree. TMDB 39103 / tt0142237, origin JP, votes 1131, popularity 3.3866. 3 links (1080p,480p,720p; ZarFilm). Persian: 'دراگون بال زد: بازگشت کولر' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Body of Proof",
+   "tmdb": 32708,
+   "imdb": "tt1587669",
+   "year": 2011,
+   "num": 15756,
+   "links": 84,
+   "quality": "480p,720p",
+   "rezflix_id": 36566,
+   "identity_note": "Identity verified: feed 2011 / TMDB 2011-03-29 Body of Proof / OMDb 2011–2013 Body of Proof (dir N/A) agree. TMDB 32708 / tt1587669, origin US, votes 204, popularity 20.9011. 84 links (480p,720p; RezFlix). Persian: 'بدن مدرک' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "To Ship Someone",
+   "tmdb": 227562,
+   "imdb": "tt36942360",
+   "year": 2023,
+   "num": 15757,
+   "links": 48,
+   "quality": "480p,720p",
+   "rezflix_id": 36603,
+   "identity_note": "Identity verified: feed 2023 / TMDB 2023-05-31 To Ship Someone / OMDb 2023 To Ship Someone (dir N/A) agree. TMDB 227562 / tt36942360, origin CN, votes 10, popularity 4.1673. 48 links (480p,720p; RezFlix). Persian: 'برای زوج شدن با یکی' (feed description)."
+  },
+  {
+   "title": "The Flaming Heart",
+   "tmdb": 128699,
+   "imdb": "tt14344724",
+   "year": 2021,
+   "num": 15758,
+   "links": 48,
+   "quality": "480p,720p",
+   "rezflix_id": 36608,
+   "identity_note": "Identity verified: feed 2021 / TMDB 2021-07-08 The Flaming Heart / OMDb 2021 The Flaming Heart (dir N/A) agree. TMDB 128699 / tt14344724, origin CN, votes 6, popularity 4.0336. 48 links (480p,720p; RezFlix). Persian: 'قلب شعله\\u200cور' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -12292,6 +12325,19 @@
     "480p": 11,
     "720p": 11,
     "WEB-DL 1080p": 2
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 2,
+    "480p": 2,
+    "720p": 2
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
