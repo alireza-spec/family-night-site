@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15739,
- "live_base_head": "ffaab847f085bdbc16bd36d1bcdf860ff415763f (run 20261222T135734Z)",
- "generated": "2026-12-22 (RezFlix run 20261222T135734Z - 0 new RZ titles (, 0 links); 5 completions (+2, CAM removed 0); trailers below; drift repairs 3)",
+ "end_num": 15748,
+ "live_base_head": "87b7c4e4d459c574b040c7e7254394b7f93944cc (run 20261222T145729Z)",
+ "generated": "2026-12-22 (RezFlix run 20261222T145729Z - 1 new RZ titles (#15748, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 905,
-  "movies": 239,
+  "total_titles": 906,
+  "movies": 240,
   "series": 666,
-  "total_links": 51071,
+  "total_links": 51074,
   "by_year": {
    "2024": 7,
    "2026": 158,
@@ -47,7 +47,7 @@
    "1990": 9,
    "1998": 22,
    "1991": 6,
-   "1992": 6,
+   "1992": 7,
    "1993": 9,
    "1994": 13,
    "2020": 12,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5540,
+   "1080p": 5541,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16684,
+   "480p": 16685,
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23683,
+   "720p": 23684,
    "720p x265": 1256,
    "?": 3,
    "BluRay 1080p": 1,
@@ -10071,6 +10071,17 @@
    "quality": "720p",
    "rezflix_id": 36598,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-02-18 Fog Island / OMDb None None (dir None) agree. TMDB 314098 / None, origin SA (TMDB SA; feed+Arabic press: AE — identity unaffected), votes 1, popularity 0.8387. 7 links (720p; 9Movie). Persian: 'جزیره مه' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Dragon Ball Z The Return of Cooler",
+   "tmdb": 39103,
+   "imdb": "tt0142237",
+   "year": 1992,
+   "num": 15748,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36612,
+   "identity_note": "Identity verified: feed 1992 / TMDB 1992-03-07 Dragon Ball Z: The Return of Cooler / OMDb 2002 Dragon Ball Z: The Return of Cooler (dir Daisuke Nishio) agree. TMDB 39103 / tt0142237, origin JP, votes 1131, popularity 3.3866. 3 links (1080p,480p,720p; ZarFilm). Persian: 'دراگون بال زد: بازگشت کولر' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -10294,7 +10305,8 @@
   "movie:39104",
   "movie:39105",
   "movie:1375156",
-  "movie:1655020"
+  "movie:1655020",
+  "movie:39103"
  ],
  "queued_titles": [
   {
