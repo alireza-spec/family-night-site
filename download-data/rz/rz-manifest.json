@@ -3,13 +3,13 @@
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
  "end_num": 15739,
- "live_base_head": "902d8411ecb8c0538a39b62069438bf25c2bfd82 (manual Fog Island merge 2026-12-21)",
- "generated": "2026-12-21 (manual Fog Island merge - 1 new RZ titles (#15739, 7 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 4)",
+ "live_base_head": "ffaab847f085bdbc16bd36d1bcdf860ff415763f (run 20261222T135734Z)",
+ "generated": "2026-12-22 (RezFlix run 20261222T135734Z - 0 new RZ titles (, 0 links); 5 completions (+2, CAM removed 0); trailers below; drift repairs 3)",
  "counts": {
   "total_titles": 905,
   "movies": 239,
   "series": 666,
-  "total_links": 51047,
+  "total_links": 51071,
   "by_year": {
    "2024": 7,
    "2026": 158,
@@ -86,12 +86,13 @@
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16673,
+   "480p": 16684,
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23672,
+   "720p": 23683,
    "720p x265": 1256,
+   "?": 3,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
    "BluRay 480p": 1,
@@ -105,15 +106,14 @@
    "Cam 1080p": 1,
    "HDCAM 1080p": 1,
    "HDCAM 720p": 1,
-   "WEB-DL 1080p": 142,
+   "WEB-DL 1080p": 144,
    "WEB-DL 1080p 10bit x265": 20,
    "WEB-DL 1080p x265": 2,
    "WEB-DL 480p": 74,
    "WEB-DL 720p": 143,
    "WEB-DL 720p 10bit x265": 22,
    "WEB-DL 720p x265": 1,
-   "نامشخص": 2586,
-   "?": 3
+   "نامشخص": 2586
   }
  },
  "films": [
@@ -6613,7 +6613,7 @@
    "imdb": "tt50164002",
    "year": 2026,
    "num": 13511,
-   "links": 38,
+   "links": 44,
    "quality": " 1080p, 480p, 720p, WEB-DL 1080p, WEB-DL 480p, WEB-DL 720p,540p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36139,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt50164002). Persian name جایگزین (feed)."
@@ -9319,7 +9319,7 @@
    "imdb": "tt2374683",
    "year": 2011,
    "num": 15520,
-   "links": 132,
+   "links": 150,
    "quality": "480p,720p",
    "rezflix_id": 36428,
    "identity_note": "Identity verified (check script): feed 2011 / TMDB 2011-11-17 Empresses in the Palace / OMDb 2011–2012 Empresses in the Palace (dir N/A) all agree. TMDB 50878 / tt2374683, released 2011-11-17, origin CN, vote_count 82, popularity 24.7126. 100 links (480p,720p; RezFlix). Persian name in the feed description: 'ملکه های قصر' (search row only)."
@@ -10293,7 +10293,8 @@
   "movie:1408207",
   "movie:39104",
   "movie:39105",
-  "movie:1375156"
+  "movie:1375156",
+  "movie:1655020"
  ],
  "queued_titles": [
   {
@@ -12248,6 +12249,37 @@
     "1080p": 6,
     "480p": 4,
     "720p": 5
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 13511,
+   "title": "The Substitute",
+   "imdb": "tt50164002",
+   "links_before": 38,
+   "links_after": 44,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15520,
+   "title": "Empresses in the Palace",
+   "imdb": "tt2374683",
+   "links_before": 132,
+   "links_after": 150,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "480p": 11,
+    "720p": 11,
+    "WEB-DL 1080p": 2
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
