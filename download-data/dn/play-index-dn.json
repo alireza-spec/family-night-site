@@ -30517,104 +30517,6 @@
     "season": 1,
     "size_bytes": null,
     "size_text": ""
-   },
-   {
-    "encoder": "Simba",
-    "episode": 9,
-    "group": "SoftSub",
-    "join_tier": 1,
-    "play_type": "hardsub",
-    "play_url": "http://drive4.google.dlserver8080.info/tv/Asiye/fasl1720/Asiye%20E09%20HardSub%20720p%20.mp4",
-    "playit_url": null,
-    "quality": "720p",
-    "quality_label": "720p",
-    "season": 1,
-    "size_bytes": null,
-    "size_text": ""
-   },
-   {
-    "encoder": "Simba",
-    "episode": 10,
-    "group": "SoftSub",
-    "join_tier": 1,
-    "play_type": "hardsub",
-    "play_url": "http://drive4.google.dlserver8080.info/tv/Asiye/fasl1720/Asiye%20E10%20HardSub%20720p%20.mp4",
-    "playit_url": null,
-    "quality": "720p",
-    "quality_label": "720p",
-    "season": 1,
-    "size_bytes": null,
-    "size_text": ""
-   },
-   {
-    "encoder": "Simba",
-    "episode": 10,
-    "group": "SoftSub",
-    "join_tier": 1,
-    "play_type": "hardsub",
-    "play_url": "http://drive4.google.dlserver8080.info/tv/Asiye/fasl1480/Asiye%20E10%20HardSub%20480p%20.mp4",
-    "playit_url": null,
-    "quality": "480p",
-    "quality_label": "480p",
-    "season": 1,
-    "size_bytes": null,
-    "size_text": ""
-   },
-   {
-    "encoder": "Simba",
-    "episode": 11,
-    "group": "SoftSub",
-    "join_tier": 1,
-    "play_type": "hardsub",
-    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/tv2/Asiye/fasl1720/Asiye%20E11%20HardSub%20720p%20.mp4",
-    "playit_url": null,
-    "quality": "720p",
-    "quality_label": "720p",
-    "season": 1,
-    "size_bytes": null,
-    "size_text": ""
-   },
-   {
-    "encoder": "Simba",
-    "episode": 11,
-    "group": "SoftSub",
-    "join_tier": 1,
-    "play_type": "hardsub",
-    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/tv2/Asiye/fasl1480/Asiye%20E11%20HardSub%20480p%20.mp4",
-    "playit_url": null,
-    "quality": "480p",
-    "quality_label": "480p",
-    "season": 1,
-    "size_bytes": null,
-    "size_text": ""
-   },
-   {
-    "encoder": "Simba",
-    "episode": 12,
-    "group": "SoftSub",
-    "join_tier": 1,
-    "play_type": "hardsub",
-    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/tv2/Asiye/fasl1720/Asiye%20E12%20HardSub%20720p%20.mp4",
-    "playit_url": null,
-    "quality": "720p",
-    "quality_label": "720p",
-    "season": 1,
-    "size_bytes": null,
-    "size_text": ""
-   },
-   {
-    "encoder": "Simba",
-    "episode": 12,
-    "group": "SoftSub",
-    "join_tier": 1,
-    "play_type": "hardsub",
-    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/tv2/Asiye/fasl1480/Asiye%20E12%20HardSub%20480p%20.mp4",
-    "playit_url": null,
-    "quality": "480p",
-    "quality_label": "480p",
-    "season": 1,
-    "size_bytes": null,
-    "size_text": ""
    }
   ],
   "title": "Asiye",
@@ -269005,7 +268907,8 @@
     "quality_label": "1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -269019,7 +268922,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -269033,7 +268937,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -269047,7 +268952,8 @@
     "quality_label": "1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -269061,7 +268967,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -269075,7 +268982,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -269089,7 +268997,8 @@
     "quality_label": "1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -269103,7 +269012,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -269117,49 +269027,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
-   },
-   {
-    "encoder": "Film2Media",
-    "episode": 8,
-    "group": "Dubbed",
-    "join_tier": 1,
-    "play_type": "dubbled",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/The.Countess.Of.Monte.Cristo.Farsi/The.Countess.Of.Monte.Cristo.S01E08.1080p.WEB-DL.Farsi.Dubbed.Film2Media.mkv?v=727889692551",
-    "playit_url": null,
-    "quality": "WEB-DL 1080p",
-    "quality_label": "web-dl 1080p",
-    "season": 1,
-    "size_bytes": null,
-    "size_text": ""
-   },
-   {
-    "encoder": "Film2Media",
-    "episode": 8,
-    "group": "Dubbed",
-    "join_tier": 1,
-    "play_type": "dubbled",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/The.Countess.Of.Monte.Cristo.Farsi/The.Countess.Of.Monte.Cristo.S01E08.720p.WEB-DL.Farsi.Dubbed.Film2Media.mkv?v=599489661496",
-    "playit_url": null,
-    "quality": "WEB-DL 720p",
-    "quality_label": "web-dl 720p",
-    "season": 1,
-    "size_bytes": null,
-    "size_text": ""
-   },
-   {
-    "encoder": "Film2Media",
-    "episode": 8,
-    "group": "Dubbed",
-    "join_tier": 1,
-    "play_type": "dubbled",
-    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/The.Countess.Of.Monte.Cristo.Farsi/The.Countess.Of.Monte.Cristo.S01E08.480p.WEB-DL.Farsi.Dubbed.Film2Media.mkv?v=463705391575",
-    "playit_url": null,
-    "quality": "WEB-DL 480p",
-    "quality_label": "web-dl 480p",
-    "season": 1,
-    "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "The Countess of Monte Cristo",
