@@ -1616,7 +1616,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -1630,7 +1631,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -2929,7 +2931,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -2943,7 +2946,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -2957,7 +2961,8 @@
     "quality_label": "1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "A New Way for Sanctification",
@@ -8091,30 +8096,32 @@
    {
     "encoder": "Sermovie",
     "episode": null,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Movies/2026/Steps/Web/1080/Steps.2026.1080p.WEB-DL.x264.YIFY.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "1080p",
     "quality_label": "1080p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": null,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Movies/2026/Steps/Web/720/Steps.2026.720p.WEB-DL.x264.YIFY.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "720p",
     "quality_label": "720p",
     "season": null,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Film2Media",
@@ -53282,7 +53289,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -53296,7 +53304,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -53310,7 +53319,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -53324,7 +53334,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -53338,7 +53349,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -53352,7 +53364,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -53366,7 +53379,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -53380,7 +53394,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -53394,7 +53409,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -53408,7 +53424,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
