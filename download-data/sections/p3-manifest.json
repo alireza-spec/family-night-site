@@ -1,0 +1,376 @@
+{
+ "generated_at": "2026-12-22T01:12:21Z",
+ "shards": 16,
+ "detail_titles": 20652,
+ "synopsis_nonempty": 21520,
+ "synopsis_fa": 21491,
+ "synopsis_en_fallback": 0,
+ "keywords_titles": 20652,
+ "keywords_empty_known": 3106,
+ "credits_titles": 19806,
+ "credits_empty_known": 110,
+ "episode_series": 64,
+ "season_records": 14,
+ "playmap_series": 1372,
+ "files": {
+  "p3-syn-00.json": {
+   "bytes": 652099,
+   "md5": "f04a22889970c77210383ce88ca634cf",
+   "entries": 1328
+  },
+  "p3-syn-01.json": {
+   "bytes": 660534,
+   "md5": "bd901a8abac210b4e849b9aac6a2b428",
+   "entries": 1366
+  },
+  "p3-syn-02.json": {
+   "bytes": 620858,
+   "md5": "f5d68736658e170c80294de000d4a26b",
+   "entries": 1300
+  },
+  "p3-syn-03.json": {
+   "bytes": 650829,
+   "md5": "d7fad3f1a64011a76b93fe2b310ea623",
+   "entries": 1346
+  },
+  "p3-syn-04.json": {
+   "bytes": 640989,
+   "md5": "d3ce5e63d07711a738e41da2bf0f3669",
+   "entries": 1345
+  },
+  "p3-syn-05.json": {
+   "bytes": 648186,
+   "md5": "e5573172da697879366b1d5a1a107725",
+   "entries": 1320
+  },
+  "p3-syn-06.json": {
+   "bytes": 654924,
+   "md5": "56cfb56ad219cea290136b047fa85dd2",
+   "entries": 1368
+  },
+  "p3-syn-07.json": {
+   "bytes": 629344,
+   "md5": "00ccb14c9aaeda9fd55a7622415a4513",
+   "entries": 1317
+  },
+  "p3-syn-08.json": {
+   "bytes": 653718,
+   "md5": "aebd2acf2a91b3a41486787bd50c6ee9",
+   "entries": 1345
+  },
+  "p3-syn-09.json": {
+   "bytes": 653978,
+   "md5": "326b88f7aa9ef527bc00c790dcafcdeb",
+   "entries": 1330
+  },
+  "p3-syn-10.json": {
+   "bytes": 636977,
+   "md5": "7cfe118c33020ad36c7215d811e0604f",
+   "entries": 1312
+  },
+  "p3-syn-11.json": {
+   "bytes": 662858,
+   "md5": "8fd806d249f398819921d81c66cddd52",
+   "entries": 1390
+  },
+  "p3-syn-12.json": {
+   "bytes": 685582,
+   "md5": "cb4b6ca529e7a687c95b8ff8fc4b2e02",
+   "entries": 1431
+  },
+  "p3-syn-13.json": {
+   "bytes": 635743,
+   "md5": "11d30b93ec8baa5129e81dc778c57277",
+   "entries": 1331
+  },
+  "p3-syn-14.json": {
+   "bytes": 678251,
+   "md5": "03e8beba77d9307645f7cd27ff2158a8",
+   "entries": 1378
+  },
+  "p3-syn-15.json": {
+   "bytes": 626422,
+   "md5": "78dc0f683e43f751f83496bb40708d58",
+   "entries": 1313
+  },
+  "p3-kw-00.json": {
+   "bytes": 263308,
+   "md5": "d6f8f90959593afcd2e4238c61478b33",
+   "entries": 1258
+  },
+  "p3-kw-01.json": {
+   "bytes": 265336,
+   "md5": "984b611adc12353d5f6b381974c762a0",
+   "entries": 1317
+  },
+  "p3-kw-02.json": {
+   "bytes": 247597,
+   "md5": "a84bd00a63741fa5e4d2c964ab79f703",
+   "entries": 1244
+  },
+  "p3-kw-03.json": {
+   "bytes": 269736,
+   "md5": "885fb049f03544aef4ddda01cf4e12ff",
+   "entries": 1312
+  },
+  "p3-kw-04.json": {
+   "bytes": 259085,
+   "md5": "6e2126f271df2c017fb80cd412af990f",
+   "entries": 1306
+  },
+  "p3-kw-05.json": {
+   "bytes": 276118,
+   "md5": "cedc330a38de001d98f106034277b7a0",
+   "entries": 1284
+  },
+  "p3-kw-06.json": {
+   "bytes": 257853,
+   "md5": "6fc2c7689817d176e9863d50a410ffbe",
+   "entries": 1300
+  },
+  "p3-kw-07.json": {
+   "bytes": 254210,
+   "md5": "6563a087fcb015c42e3617fccf350586",
+   "entries": 1271
+  },
+  "p3-kw-08.json": {
+   "bytes": 260247,
+   "md5": "1151f2d896ba996177845e30f6591140",
+   "entries": 1296
+  },
+  "p3-kw-09.json": {
+   "bytes": 255802,
+   "md5": "03ef2d158dd859b684938712e6950374",
+   "entries": 1252
+  },
+  "p3-kw-10.json": {
+   "bytes": 258819,
+   "md5": "daa37802d44d9b43b1912dc957cfbaf1",
+   "entries": 1266
+  },
+  "p3-kw-11.json": {
+   "bytes": 272140,
+   "md5": "fa7cc90a8e7685d82d3d897e38208175",
+   "entries": 1327
+  },
+  "p3-kw-12.json": {
+   "bytes": 289296,
+   "md5": "c0ebc9be47243f605c42dcf75ed9303b",
+   "entries": 1387
+  },
+  "p3-kw-13.json": {
+   "bytes": 265377,
+   "md5": "42254fa17b2ae3212c6d748dc9e2aa10",
+   "entries": 1279
+  },
+  "p3-kw-14.json": {
+   "bytes": 254906,
+   "md5": "110fb451677f0e679a8dbef483f2f6bf",
+   "entries": 1310
+  },
+  "p3-kw-15.json": {
+   "bytes": 248462,
+   "md5": "ea4baed08996d157b4b8dcb6b46fd166",
+   "entries": 1243
+  },
+  "p3-cr-00.json": {
+   "bytes": 1304661,
+   "md5": "5a41dd59e79878637849708294b91416",
+   "entries": 1208
+  },
+  "p3-cr-01.json": {
+   "bytes": 1361068,
+   "md5": "258da943c2451235fabbb783c83df46d",
+   "entries": 1264
+  },
+  "p3-cr-02.json": {
+   "bytes": 1278913,
+   "md5": "f1385e6c6aff481f9c1aaf6f095a42a9",
+   "entries": 1198
+  },
+  "p3-cr-03.json": {
+   "bytes": 1368324,
+   "md5": "898bb98e2d2a043aca2fb9550abc6ade",
+   "entries": 1265
+  },
+  "p3-cr-04.json": {
+   "bytes": 1333052,
+   "md5": "a8ed94965b079d4bca649882b5301067",
+   "entries": 1255
+  },
+  "p3-cr-05.json": {
+   "bytes": 1340152,
+   "md5": "f04bab02ba8e47e56c0aa2665be14f1e",
+   "entries": 1231
+  },
+  "p3-cr-06.json": {
+   "bytes": 1342699,
+   "md5": "d55e9be31df8aa8f2eead954fa3163b7",
+   "entries": 1263
+  },
+  "p3-cr-07.json": {
+   "bytes": 1294294,
+   "md5": "da0896d058f10d512ca5797fc01eaa16",
+   "entries": 1212
+  },
+  "p3-cr-08.json": {
+   "bytes": 1312768,
+   "md5": "27f4288cfc2ab428fc3219253e42ebd3",
+   "entries": 1227
+  },
+  "p3-cr-09.json": {
+   "bytes": 1297651,
+   "md5": "632988ac5b9735bf2790943e5eebb5eb",
+   "entries": 1200
+  },
+  "p3-cr-10.json": {
+   "bytes": 1307929,
+   "md5": "6543744c840c72e9edbef839ad501c62",
+   "entries": 1211
+  },
+  "p3-cr-11.json": {
+   "bytes": 1370223,
+   "md5": "bee60a45020ed9cbab98a7a90334da3a",
+   "entries": 1279
+  },
+  "p3-cr-12.json": {
+   "bytes": 1417555,
+   "md5": "bd758aec93a3003c8e6bb2fd390c7902",
+   "entries": 1323
+  },
+  "p3-cr-13.json": {
+   "bytes": 1334071,
+   "md5": "d9cfaf2f0837ee3ef2caaa43b6234d52",
+   "entries": 1230
+  },
+  "p3-cr-14.json": {
+   "bytes": 1334112,
+   "md5": "d2f36388616e9fc1ef6644d9225b4618",
+   "entries": 1247
+  },
+  "p3-cr-15.json": {
+   "bytes": 1274368,
+   "md5": "6452966820220a488f824ecbb38688ae",
+   "entries": 1193
+  },
+  "p3-ep-00.json": {
+   "bytes": 3532,
+   "md5": "340c28ddfef6ae670e98b069f80bbb92",
+   "entries": 7
+  },
+  "p3-ep-01.json": {
+   "bytes": 3525,
+   "md5": "fe82bbc19dec611cc946d42eb3e88a52",
+   "entries": 4
+  },
+  "p3-ep-02.json": {
+   "bytes": 1500,
+   "md5": "c2bf7adb4dea25a5800d2b47e34bf824",
+   "entries": 5
+  },
+  "p3-ep-03.json": {
+   "bytes": 4218,
+   "md5": "8b54559c5f083272d74d40c5ddf2437e",
+   "entries": 4
+  },
+  "p3-ep-04.json": {
+   "bytes": 21993,
+   "md5": "1c5b7471a17cfdbd8c69ebbcd85b47bc",
+   "entries": 4
+  },
+  "p3-ep-05.json": {
+   "bytes": 11784,
+   "md5": "7a804e074459dfa894267193c1b0ead5",
+   "entries": 3
+  },
+  "p3-ep-06.json": {
+   "bytes": 8485,
+   "md5": "6962b6b91228e578d01974a7f5838311",
+   "entries": 8
+  },
+  "p3-ep-07.json": {
+   "bytes": 2,
+   "md5": "99914b932bd37a50b983c5e7c90ae93b",
+   "entries": 0
+  },
+  "p3-ep-08.json": {
+   "bytes": 436,
+   "md5": "5a2c2f91b3a00f79f75062c881a76ab4",
+   "entries": 1
+  },
+  "p3-ep-09.json": {
+   "bytes": 308,
+   "md5": "0377dc3e68a0178bcbdc925f4bad261b",
+   "entries": 1
+  },
+  "p3-ep-10.json": {
+   "bytes": 27196,
+   "md5": "9440a4f74779dc0b19113dbdd1c70abe",
+   "entries": 7
+  },
+  "p3-ep-11.json": {
+   "bytes": 7655,
+   "md5": "bc0f4bb603446dfef8b455cd6512ba39",
+   "entries": 3
+  },
+  "p3-ep-12.json": {
+   "bytes": 24474,
+   "md5": "860ab1f9fd954299f65fac33cf070e89",
+   "entries": 4
+  },
+  "p3-ep-13.json": {
+   "bytes": 810,
+   "md5": "cc4b7eb9d2d6173231111761bb85db61",
+   "entries": 3
+  },
+  "p3-ep-14.json": {
+   "bytes": 2850,
+   "md5": "a767a2ab6ccdc0513c879ff44202b499",
+   "entries": 5
+  },
+  "p3-ep-15.json": {
+   "bytes": 4564,
+   "md5": "18fa306d8c071f04456c60c04c5a2498",
+   "entries": 5
+  }
+ },
+ "bulk_syn_gap": {
+  "results": 5962,
+  "dash": 29
+ },
+ "daily_scan_20261215": {
+  "repaired_base": 21075,
+  "new_keys": 109,
+  "note": "repaired texts preserved; today bake alone would revert 5677"
+ },
+ "daily_scan_20261216": {
+  "repaired_base": 21184,
+  "new_keys": 28,
+  "note": "repaired texts preserved; today bake alone would revert 5677"
+ },
+ "daily_scan_20261217": {
+  "repaired_base": 21212,
+  "new_keys": 42,
+  "note": "repaired texts preserved; today bake alone would revert 5677"
+ },
+ "daily_scan_20261219": {
+  "repaired_base": 21254,
+  "new_keys": 113,
+  "note": "repaired texts preserved; today bake alone would revert 5679"
+ },
+ "daily_scan_20261220": {
+  "repaired_base": 21367,
+  "new_keys": 62,
+  "note": "live texts preserved; bake alone would revert 5679"
+ },
+ "daily_scan_20261221": {
+  "repaired_base": 21429,
+  "new_keys": 60,
+  "note": "live texts preserved; bake alone would revert 5680"
+ },
+ "daily_scan_20261222": {
+  "repaired_base": 21489,
+  "new_keys": 31,
+  "note": "live texts preserved; bake alone would revert 5681"
+ }
+}
