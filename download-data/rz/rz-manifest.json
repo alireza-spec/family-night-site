@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15764,
- "live_base_head": "711a255829334436d00708ab77aee9a407312db3 (run 20261223T122005Z)",
- "generated": "2026-12-23 (RezFlix run 20261223T122005Z - 1 new RZ titles (#15764, 16 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15768,
+ "live_base_head": "2f65a62390910b66bdde7343c9dbc43d4e33f5b6 (run 20261223T165729Z)",
+ "generated": "2026-12-23 (RezFlix run 20261223T165729Z - 4 new RZ titles (#15765,#15766,#15767,#15768, 11 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 2)",
  "counts": {
-  "total_titles": 913,
-  "movies": 240,
+  "total_titles": 917,
+  "movies": 244,
   "series": 673,
-  "total_links": 51398,
+  "total_links": 51411,
   "by_year": {
    "2024": 8,
-   "2026": 159,
+   "2026": 162,
    "2023": 15,
    "2025": 34,
    "2014": 4,
@@ -46,7 +46,7 @@
    "1989": 5,
    "1990": 9,
    "1998": 22,
-   "1991": 6,
+   "1991": 7,
    "1992": 7,
    "1993": 9,
    "1994": 13,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5575,
+   "1080p": 5579,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16812,
+   "480p": 16816,
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23841,
+   "720p": 23846,
    "720p x265": 1256,
    "?": 3,
    "BluRay 1080p": 1,
@@ -9319,7 +9319,7 @@
    "imdb": "tt2374683",
    "year": 2011,
    "num": 15520,
-   "links": 150,
+   "links": 152,
    "quality": "480p,720p",
    "rezflix_id": 36428,
    "identity_note": "Identity verified (check script): feed 2011 / TMDB 2011-11-17 Empresses in the Palace / OMDb 2011–2012 Empresses in the Palace (dir N/A) all agree. TMDB 50878 / tt2374683, released 2011-11-17, origin CN, vote_count 82, popularity 24.7126. 100 links (480p,720p; RezFlix). Persian name in the feed description: 'ملکه های قصر' (search row only)."
@@ -10159,6 +10159,50 @@
    "quality": "480p,720p",
    "rezflix_id": 36592,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-17 Hide and See! / OMDb 2026 Sonra Gözler Görür (dir N/A) agree. TMDB 320759 / tt39973316, origin TR, votes 7, popularity 32.5076. 16 links (480p,720p; RezFlix). Persian: 'بعد چشم\\u200cها می\\u200cبینند' (feed description)."
+  },
+  {
+   "title": "Dragon Ball Z Coolers Revenge",
+   "tmdb": 24752,
+   "imdb": "tt1125254",
+   "year": 1991,
+   "num": 15765,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36630,
+   "identity_note": "Identity verified: feed 1991 / TMDB 1991-07-20 Dragon Ball Z: Cooler's Revenge / OMDb 2002 Dragon Ball Z: Cooler's Revenge (dir Mitsuo Hashimoto) agree. TMDB 24752 / tt1125254, origin JP, votes 773, popularity 3.4787. 3 links (1080p,480p,720p; ZarFilm). Persian: 'دراگون بال زد: انتقام کولر' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Melcow Pondicherry",
+   "tmdb": 1434462,
+   "imdb": "tt41296534",
+   "year": 2026,
+   "num": 15766,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36631,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-13 Melcow Pondicherry / OMDb 2026 Melcow Pondicherry (dir Nikhil Mohan) agree. TMDB 1434462 / tt41296534, origin IN, votes 3, popularity 3.8266. 3 links (1080p,480p,720p; RezFlix). Persian: 'ملکو پوندیچری' (feed description)."
+  },
+  {
+   "title": "Adult Supervision",
+   "tmdb": 1461432,
+   "imdb": "tt36462731",
+   "year": 2026,
+   "num": 15767,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36632,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-10-09 Adult Supervision / OMDb 2026 Arkipelag (dir Alex Schulman) agree. TMDB 1461432 / tt36462731, origin SE, votes 2, popularity 1.7566. 3 links (1080p,480p,720p; RezFlix). Persian: 'مجمع الجزایر بلوغ' (feed description)."
+  },
+  {
+   "title": "Ministry of Love",
+   "tmdb": 1092934,
+   "imdb": "tt37543981",
+   "year": 2026,
+   "num": 15768,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36633,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-18 Ministry of Love / OMDb 2026 Il ministero dell'amore (dir Giacomo Ciarrapico, Luca Vendruscolo) agree. TMDB 1092934 / tt37543981, origin IT, votes 21, popularity 5.8765. 2 links (1080p,720p; RezFlix). Persian: 'وزارت عشق' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10384,7 +10428,10 @@
   "movie:1375156",
   "movie:1655020",
   "movie:39103",
-  "movie:1457866"
+  "movie:1457866",
+  "movie:24752",
+  "movie:1434462",
+  "movie:1461432"
  ],
  "queued_titles": [
   {
@@ -12460,6 +12507,27 @@
     "CAM 1080p": 1,
     "CAM 480p": 1,
     "CAM 720p": 1
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15520,
+   "title": "Empresses in the Palace",
+   "imdb": "tt2374683",
+   "links_before": 150,
+   "links_after": 152,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "480p": 1,
+    "720p": 1
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
