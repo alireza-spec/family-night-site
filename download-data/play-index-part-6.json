@@ -18441,7 +18441,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315364608,
-    "size_text": "315 MB"
+    "size_text": "315 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18455,7 +18456,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315655318,
-    "size_text": "316 MB"
+    "size_text": "316 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18469,7 +18471,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315379613,
-    "size_text": "315 MB"
+    "size_text": "315 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18483,7 +18486,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315266072,
-    "size_text": "315 MB"
+    "size_text": "315 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18497,7 +18501,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315543051,
-    "size_text": "316 MB"
+    "size_text": "316 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18511,7 +18516,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315538357,
-    "size_text": "316 MB"
+    "size_text": "316 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18525,7 +18531,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315521381,
-    "size_text": "316 MB"
+    "size_text": "316 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18539,7 +18546,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315095354,
-    "size_text": "315 MB"
+    "size_text": "315 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18553,7 +18561,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315744026,
-    "size_text": "316 MB"
+    "size_text": "316 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18567,7 +18576,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315423537,
-    "size_text": "315 MB"
+    "size_text": "315 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18581,7 +18591,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315495480,
-    "size_text": "315 MB"
+    "size_text": "315 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18595,7 +18606,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315485113,
-    "size_text": "315 MB"
+    "size_text": "315 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18609,7 +18621,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315261825,
-    "size_text": "315 MB"
+    "size_text": "315 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18623,7 +18636,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315406908,
-    "size_text": "315 MB"
+    "size_text": "315 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18637,7 +18651,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315511348,
-    "size_text": "316 MB"
+    "size_text": "316 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18651,7 +18666,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315633467,
-    "size_text": "316 MB"
+    "size_text": "316 MB",
+    "sub_status": "queued"
    },
    {
     "encoder": "MoboMovies",
@@ -18665,7 +18681,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 315579401,
-    "size_text": "316 MB"
+    "size_text": "316 MB",
+    "sub_status": "queued"
    }
   ],
   "title": "Pretty Little Liars",
@@ -107099,16 +107116,17 @@
    {
     "encoder": "Sermovie",
     "episode": 10,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Family.Guy/S22/1080p/Family.Guy.S22E10.1080p.x265.WEB-DL.HEVC-RMT.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEB-DL 1080p x265",
     "quality_label": "web-dl 1080p x265",
     "season": 22,
     "size_bytes": 198914867,
-    "size_text": "199 MB"
+    "size_text": "199 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",

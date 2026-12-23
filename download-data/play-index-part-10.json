@@ -44265,7 +44265,8 @@
     "quality_label": "web-dl 1080p",
     "season": 1,
     "size_bytes": 964947527,
-    "size_text": "920.25 MB"
+    "size_text": "920.25 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -44280,7 +44281,8 @@
     "quality_label": "web-dl 1080p",
     "season": 1,
     "size_bytes": 898280722,
-    "size_text": "856.67 MB"
+    "size_text": "856.67 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -44295,7 +44297,8 @@
     "quality_label": "web-dl 1080p",
     "season": 1,
     "size_bytes": 947680145,
-    "size_text": "903.78 MB"
+    "size_text": "903.78 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -44310,7 +44313,8 @@
     "quality_label": "web-dl 1080p",
     "season": 1,
     "size_bytes": 944657888,
-    "size_text": "900.90 MB"
+    "size_text": "900.90 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -44325,7 +44329,8 @@
     "quality_label": "web-dl 1080p",
     "season": 1,
     "size_bytes": 1101178619,
-    "size_text": "1.03 GB"
+    "size_text": "1.03 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -44340,7 +44345,8 @@
     "quality_label": "web-dl 1080p",
     "season": 1,
     "size_bytes": 895095078,
-    "size_text": "853.63 MB"
+    "size_text": "853.63 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "BMB",
@@ -44355,7 +44361,8 @@
     "quality_label": "web-dl 1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -44505,7 +44512,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 446798758,
-    "size_text": "426.10 MB"
+    "size_text": "426.10 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -44520,7 +44528,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 387189990,
-    "size_text": "369.25 MB"
+    "size_text": "369.25 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -44535,7 +44544,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": 432191118,
-    "size_text": "412.17 MB"
+    "size_text": "412.17 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -99294,114 +99304,122 @@
    {
     "encoder": "Sermovie",
     "episode": 1,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Clarkson's.Farm/S3/Clarksons.Farm.S03E01.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 3,
     "size_bytes": 318137958,
-    "size_text": "318 MB"
+    "size_text": "318 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 2,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Clarkson's.Farm/S3/Clarksons.Farm.S03E02.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 3,
     "size_bytes": 393740288,
-    "size_text": "394 MB"
+    "size_text": "394 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 3,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Clarkson's.Farm/S3/Clarksons.Farm.S03E03.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 3,
     "size_bytes": 392901427,
-    "size_text": "393 MB"
+    "size_text": "393 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 4,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Clarkson's.Farm/S3/Clarksons.Farm.S03E04.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 3,
     "size_bytes": 333971456,
-    "size_text": "334 MB"
+    "size_text": "334 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 5,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Clarkson's.Farm/S3/Clarksons.Farm.S03E05.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 3,
     "size_bytes": 371195904,
-    "size_text": "371 MB"
+    "size_text": "371 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 6,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Clarkson's.Farm/S3/Clarksons.Farm.S03E06.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 3,
     "size_bytes": 366582169,
-    "size_text": "367 MB"
+    "size_text": "367 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 7,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Clarkson's.Farm/S3/Clarksons.Farm.S03E07.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 3,
     "size_bytes": 344247500,
-    "size_text": "344 MB"
+    "size_text": "344 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 8,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Clarkson's.Farm/S3/Clarksons.Farm.S03E08.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 3,
     "size_bytes": 417333248,
-    "size_text": "417 MB"
+    "size_text": "417 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
