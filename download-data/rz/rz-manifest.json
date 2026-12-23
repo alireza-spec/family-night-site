@@ -3,13 +3,13 @@
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
  "end_num": 15763,
- "live_base_head": "f783b606c4461aedcd8f7aa40d27a1274096e7f9 (run 20261222T235715Z)",
- "generated": "2026-12-23 (RezFlix run 20261222T235715Z - 3 new RZ titles (#15761,#15762,#15763, 108 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
+ "live_base_head": "7154d1ca854e4836d06e2ac1331052155c27d601 (run 20261223T105725Z)",
+ "generated": "2026-12-23 (RezFlix run 20261223T105725Z - 0 new RZ titles (, 0 links); 1 completions (+1, CAM removed 3); trailers below; drift repairs 4)",
  "counts": {
   "total_titles": 912,
   "movies": 240,
   "series": 672,
-  "total_links": 51374,
+  "total_links": 51382,
   "by_year": {
    "2024": 8,
    "2026": 158,
@@ -86,11 +86,11 @@
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16803,
+   "480p": 16804,
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23832,
+   "720p": 23833,
    "720p x265": 1256,
    "?": 3,
    "BluRay 1080p": 1,
@@ -99,18 +99,18 @@
    "BluRay 480p Film2Media": 1,
    "BluRay 720p": 1,
    "BluRay 720p YIFY": 1,
-   "CAM 1080p": 121,
-   "CAM 480p": 3,
-   "CAM 720p": 39,
+   "CAM 1080p": 122,
+   "CAM 480p": 4,
+   "CAM 720p": 40,
    "CAM ?": 4,
    "Cam 1080p": 1,
    "HDCAM 1080p": 1,
    "HDCAM 720p": 1,
-   "WEB-DL 1080p": 144,
+   "WEB-DL 1080p": 145,
    "WEB-DL 1080p 10bit x265": 20,
    "WEB-DL 1080p x265": 2,
-   "WEB-DL 480p": 74,
-   "WEB-DL 720p": 143,
+   "WEB-DL 480p": 75,
+   "WEB-DL 720p": 144,
    "WEB-DL 720p 10bit x265": 22,
    "WEB-DL 720p x265": 1,
    "نامشخص": 2586
@@ -7779,7 +7779,7 @@
    "imdb": "tt45737169",
    "year": 2026,
    "num": 15068,
-   "links": 12,
+   "links": 14,
    "quality": "1080p,480p,540p,720p",
    "rezflix_id": 36279,
    "identity_note": "Check-script resolved: TMDB 340591 / tt45737169, years feed 2026 / TMDB 2026, OMDb SILENT — user-approved merge on TMDB+IMDb agreement (Cicekci Kiz precedent; user order 2026-12-02 14:49). first_air_date 2026-12-01; origin TR; popularity 2.32, votes 0. 2 HardSub links S01E01 480/720. Sizes from the feed حجم lines (480: 604 MB, 720: 1.1 GB). No teaser. Encoder RezFlix (no encoder token in filename). Season 1 has 3 episodes (TMDB); feed carries S01E01 only. Persian name تابستان بی‌ آب (feed description «نام پارسی»)."
@@ -8714,8 +8714,8 @@
    "imdb": "tt39386269",
    "year": 2026,
    "num": 15447,
-   "links": 2,
-   "quality": "1080p,720p",
+   "links": 5,
+   "quality": "1080p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36373,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB 1629109 / tt39386269, release 2026-12-03, CA origin, vote_count 7, popularity 8.90. 2 SoftSub mkv 720p 853 MB + 1080p 1.7 GB (YTS) (sizes from the feed volume line); 1 teaser -> trailer key movie:1629109. Persian name شب نامقدس (feed Persian name)."
   },
@@ -9781,7 +9781,7 @@
    "imdb": "tt31378509",
    "year": 2026,
    "num": 15631,
-   "links": 3,
+   "links": 6,
    "quality": "CAM 1080p,CAM 480p,CAM 720p",
    "rezflix_id": 36548,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-15 Dune: Part Three / OMDb 2026 Dune: Part Three (dir Denis Villeneuve) agree. TMDB 1170608 / tt31378509, origin US, votes 170, popularity 358.3777. 3 links (CAM 1080p,CAM 480p,CAM 720p; RezFlix). Persian: 'تل ماسه قسمت سوم' (feed description)."
@@ -10372,7 +10372,8 @@
   "movie:39105",
   "movie:1375156",
   "movie:1655020",
-  "movie:39103"
+  "movie:39103",
+  "movie:1457866"
  ],
  "queued_titles": [
   {
@@ -12402,6 +12403,52 @@
     "1080p": 2,
     "480p": 2,
     "720p": 2
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15068,
+   "title": "Susuz Yaz",
+   "imdb": "tt45737169",
+   "links_before": 12,
+   "links_after": 14,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15447,
+   "title": "Unholy Night",
+   "imdb": "tt39386269",
+   "links_before": 2,
+   "links_after": 5,
+   "added_quality": {
+    "WEB-DL 1080p": 1,
+    "WEB-DL 480p": 1,
+    "WEB-DL 720p": 1
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15631,
+   "title": "Dune: Part Three",
+   "imdb": "tt31378509",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "480p": 1,
+    "720p": 1,
+    "CAM 1080p": 1,
+    "CAM 480p": 1,
+    "CAM 720p": 1
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
