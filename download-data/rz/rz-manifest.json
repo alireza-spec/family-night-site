@@ -9,7 +9,7 @@
   "total_titles": 917,
   "movies": 244,
   "series": 673,
-  "total_links": 51411,
+  "total_links": 51433,
   "by_year": {
    "2024": 8,
    "2026": 162,
@@ -2873,7 +2873,7 @@
    "imdb": "tt0466352",
    "year": 2001,
    "num": 13152,
-   "links": 275,
+   "links": 295,
    "quality": "1080p,480p,720p,نامشخص",
    "rezflix_id": 15902,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2001, tmdb 27845, tt0466352). Persian name ‌ شاهزاده تنیس. Quality «نامشخص» (unknown — real size/quality to be corrected later; exact URLs + SxxExx mapping in the batch build report)."
@@ -7999,7 +7999,7 @@
    "imdb": "tt39107065",
    "year": 2026,
    "num": 15162,
-   "links": 3,
+   "links": 5,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36312,
    "identity_note": "Check-script resolved: TMDB 1591961 / tt39107065, years feed 2026 / TMDB 2026 / OMDb 2026; release 2026-12-03; origin JP; popularity 17.07, votes 2. 3 SoftSub RezFlix links 480/720/1080. Sizes POSITION-mapped (labels permuted vs filenames: 1080p file 641 MB, 480p file 793 MB, 720p file 1.4 GB). No teaser. Encoder RezFlix (SS filenames). Persian name دوست‌ دختر فمینیست دیوانه من (feed description «نام پارسی»)."
@@ -12669,5 +12669,17 @@
    "To Your Island #15517 +3 F2M Dubbed"
   ],
   "note": "F2M encode completions into rz part + play index; films links + counts.total_links updated in-commit"
+ },
+ "sources_check_2026_12_23_2126": {
+  "live_base_head": "6f8fdc8b6492e45faf7a5d16e971e6473dbb5238",
+  "completions": [
+   "The Prince of Tennis #13152 +20 SM SoftSub",
+   "My Crazy Feminist Girlfriend #15162 +2 F2M SoftSub Pahe",
+   "Ministry of Love #15768 +0 SM (RezFlix-merged title, SM encodes completion)",
+   "Adult Supervision #15767 +0 SM (RezFlix-merged title, SM encodes completion)",
+   "Melcow Pondicherry #15766 +0 SM (RezFlix-merged title, SM encodes completion)",
+   "Dragon Ball Z: Cooler's Revenge #15765 +0 SM (RezFlix-merged title, SM encodes completion)"
+  ],
+  "note": "encode completions into rz part + play index; films links + counts.total_links updated in-commit; rebased on RezFlix 6f8fdc8b"
  }
 }
