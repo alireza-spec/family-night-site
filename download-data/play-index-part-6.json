@@ -39100,7 +39100,7 @@
     "season": 2,
     "size_bytes": 499091393,
     "size_text": "475.97 MB",
-    "sub_status": "queued"
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -39115,7 +39115,7 @@
     "season": 2,
     "size_bytes": 526719801,
     "size_text": "502.32 MB",
-    "sub_status": "queued"
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -39130,7 +39130,7 @@
     "season": 2,
     "size_bytes": 528549812,
     "size_text": "504.06 MB",
-    "sub_status": "queued"
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -39145,7 +39145,7 @@
     "season": 2,
     "size_bytes": 510971820,
     "size_text": "487.30 MB",
-    "sub_status": "queued"
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -39160,7 +39160,7 @@
     "season": 2,
     "size_bytes": 518874402,
     "size_text": "494.84 MB",
-    "sub_status": "queued"
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -39175,7 +39175,7 @@
     "season": 2,
     "size_bytes": 549438830,
     "size_text": "523.99 MB",
-    "sub_status": "queued"
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -39278,7 +39278,7 @@
     "season": 2,
     "size_bytes": 316738843,
     "size_text": "302.07 MB",
-    "sub_status": "queued"
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -107131,156 +107131,167 @@
    {
     "encoder": "Sermovie",
     "episode": 10,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Family.Guy/S22/720p/Family.Guy.S22E10.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 22,
     "size_bytes": 68367155,
-    "size_text": "68 MB"
+    "size_text": "68 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 11,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Family.Guy/S22/1080p/Family.Guy.S22E11.1080p.x265.WEB-DL.HEVC-RMT.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEB-DL 1080p x265",
     "quality_label": "web-dl 1080p x265",
     "season": 22,
     "size_bytes": 179935641,
-    "size_text": "180 MB"
+    "size_text": "180 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 11,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Family.Guy/S22/720p/Family.Guy.S22E11.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 22,
     "size_bytes": 59663974,
-    "size_text": "60 MB"
+    "size_text": "60 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 12,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Family.Guy/S22/1080p/Family.Guy.S22E12.1080p.x265.WEB-DL.HEVC-RMT.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEB-DL 1080p x265",
     "quality_label": "web-dl 1080p x265",
     "season": 22,
     "size_bytes": 236244172,
-    "size_text": "236 MB"
+    "size_text": "236 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 12,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Family.Guy/S22/720p/Family.Guy.S22E12.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 22,
     "size_bytes": 78748057,
-    "size_text": "79 MB"
+    "size_text": "79 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 13,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Family.Guy/S22/1080p/Family.Guy.S22E13.1080p.x265.WEB-DL.HEVC-RMT.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEB-DL 1080p x265",
     "quality_label": "web-dl 1080p x265",
     "season": 22,
     "size_bytes": 155608678,
-    "size_text": "156 MB"
+    "size_text": "156 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 13,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Family.Guy/S22/720p/Family.Guy.S22E13.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 22,
     "size_bytes": 66479718,
-    "size_text": "66 MB"
+    "size_text": "66 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 14,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Family.Guy/S22/1080p/Family.Guy.S22E14.1080p.x265.WEB-DL.HEVC-RMT.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEB-DL 1080p x265",
     "quality_label": "web-dl 1080p x265",
     "season": 22,
     "size_bytes": 138936320,
-    "size_text": "139 MB"
+    "size_text": "139 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 14,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Family.Guy/S22/720p/Family.Guy.S22E14.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 22,
     "size_bytes": 56937676,
-    "size_text": "57 MB"
+    "size_text": "57 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 15,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Family.Guy/S22/1080p/Family.Guy.S22E15.1080p.x265.WEB-DL.HEVC-RMT.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEB-DL 1080p x265",
     "quality_label": "web-dl 1080p x265",
     "season": 22,
     "size_bytes": 129289420,
-    "size_text": "129 MB"
+    "size_text": "129 MB",
+    "sub_status": "verified_none"
    },
    {
     "encoder": "Sermovie",
     "episode": 15,
-    "group": "SoftSub",
+    "group": "NoSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "none",
     "play_url": "https://dl2.sermoviedown.pw/Series/2024/Family.Guy/S22/720p/Family.Guy.S22E15.720p.WEBRip.2CH.x265.HEVC-PSA.SoftSub.Sermovie.mkv",
     "playit_url": null,
     "quality": "WEBRip 720p x265",
     "quality_label": "webrip 720p x265",
     "season": 22,
     "size_bytes": 55050240,
-    "size_text": "55 MB"
+    "size_text": "55 MB",
+    "sub_status": "verified_none"
    }
   ],
   "title": "Family Guy",

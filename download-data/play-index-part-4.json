@@ -9696,7 +9696,8 @@
     "quality_label": "web-dl 1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -9710,7 +9711,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -9724,7 +9726,8 @@
     "quality_label": "web-dl 480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -15814,7 +15817,8 @@
     "quality_label": "web-dl 1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -15828,7 +15832,8 @@
     "quality_label": "web-dl 480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -15842,7 +15847,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "KiDnap GAME",
@@ -113050,7 +113056,8 @@
     "quality_label": "web-dl 1080p",
     "season": 7,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -113064,7 +113071,8 @@
     "quality_label": "web-dl 480p",
     "season": 7,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -113078,7 +113086,8 @@
     "quality_label": "web-dl 720p",
     "season": 7,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -113191,6 +113200,20 @@
     "quality": "WEB-DL 540p",
     "quality_label": "web-dl 540p",
     "season": 7,
+    "size_bytes": null,
+    "size_text": ""
+   },
+   {
+    "encoder": "Simba",
+    "episode": 137,
+    "group": "Dubbed",
+    "join_tier": 1,
+    "play_type": "dubbled",
+    "play_url": "http://drive4.google.dlserver8080.info/tv/Teskilat/fasl5720duble/Teskilat.S05E37.720p.WEB-DL.Farsi.Dubbed.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
     "size_bytes": null,
     "size_text": ""
    }
@@ -233166,7 +233189,8 @@
     "season": 1,
     "size_bytes": 144174895,
     "size_text": "137.50 MB",
-    "sub_url": "/download-data/subs/Family.Register.S01E01.480p.WEB-DL.Farsi.Sub.Film2Media.srt"
+    "sub_url": "/download-data/subs/Family.Register.S01E01.480p.WEB-DL.Farsi.Sub.Film2Media.srt",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
