@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T01:12:21Z",
+ "generated_at": "2026-12-23T02:56:20Z",
  "shards": 16,
  "detail_titles": 20652,
- "synopsis_nonempty": 21520,
- "synopsis_fa": 21491,
+ "synopsis_nonempty": 21560,
+ "synopsis_fa": 21531,
  "synopsis_en_fallback": 0,
  "keywords_titles": 20652,
  "keywords_empty_known": 3106,
@@ -14,84 +14,84 @@
  "playmap_series": 1372,
  "files": {
   "p3-syn-00.json": {
-   "bytes": 652099,
-   "md5": "f04a22889970c77210383ce88ca634cf",
-   "entries": 1328
-  },
-  "p3-syn-01.json": {
-   "bytes": 660534,
-   "md5": "bd901a8abac210b4e849b9aac6a2b428",
-   "entries": 1366
-  },
-  "p3-syn-02.json": {
-   "bytes": 620858,
-   "md5": "f5d68736658e170c80294de000d4a26b",
-   "entries": 1300
-  },
-  "p3-syn-03.json": {
-   "bytes": 650829,
-   "md5": "d7fad3f1a64011a76b93fe2b310ea623",
-   "entries": 1346
-  },
-  "p3-syn-04.json": {
-   "bytes": 640989,
-   "md5": "d3ce5e63d07711a738e41da2bf0f3669",
-   "entries": 1345
-  },
-  "p3-syn-05.json": {
-   "bytes": 648186,
-   "md5": "e5573172da697879366b1d5a1a107725",
-   "entries": 1320
-  },
-  "p3-syn-06.json": {
-   "bytes": 654924,
-   "md5": "56cfb56ad219cea290136b047fa85dd2",
-   "entries": 1368
-  },
-  "p3-syn-07.json": {
-   "bytes": 629344,
-   "md5": "00ccb14c9aaeda9fd55a7622415a4513",
-   "entries": 1317
-  },
-  "p3-syn-08.json": {
-   "bytes": 653718,
-   "md5": "aebd2acf2a91b3a41486787bd50c6ee9",
-   "entries": 1345
-  },
-  "p3-syn-09.json": {
-   "bytes": 653978,
-   "md5": "326b88f7aa9ef527bc00c790dcafcdeb",
+   "bytes": 653089,
+   "md5": "910f42bac0bf948c987c3f810fab4174",
    "entries": 1330
   },
-  "p3-syn-10.json": {
-   "bytes": 636977,
-   "md5": "7cfe118c33020ad36c7215d811e0604f",
-   "entries": 1312
+  "p3-syn-01.json": {
+   "bytes": 662482,
+   "md5": "206c0e2367da26dd7c53c33e1a20db28",
+   "entries": 1369
   },
-  "p3-syn-11.json": {
-   "bytes": 662858,
-   "md5": "8fd806d249f398819921d81c66cddd52",
-   "entries": 1390
+  "p3-syn-02.json": {
+   "bytes": 621106,
+   "md5": "001006e3f54d03b98571f7b2efd0f33b",
+   "entries": 1301
   },
-  "p3-syn-12.json": {
-   "bytes": 685582,
-   "md5": "cb4b6ca529e7a687c95b8ff8fc4b2e02",
-   "entries": 1431
+  "p3-syn-03.json": {
+   "bytes": 652118,
+   "md5": "c757138aa937f38e8b97d86cd958e1ab",
+   "entries": 1348
   },
-  "p3-syn-13.json": {
-   "bytes": 635743,
-   "md5": "11d30b93ec8baa5129e81dc778c57277",
+  "p3-syn-04.json": {
+   "bytes": 642220,
+   "md5": "9d2ad221b108e3f2f1f0b5bce88f77cc",
+   "entries": 1347
+  },
+  "p3-syn-05.json": {
+   "bytes": 651544,
+   "md5": "445d52906087619c063bcc98d77f2b2a",
+   "entries": 1326
+  },
+  "p3-syn-06.json": {
+   "bytes": 658807,
+   "md5": "3cceaa346b466604ec14117d754b9304",
+   "entries": 1375
+  },
+  "p3-syn-07.json": {
+   "bytes": 630097,
+   "md5": "9951ce95c3e1f05fad026faf872d8310",
+   "entries": 1318
+  },
+  "p3-syn-08.json": {
+   "bytes": 654054,
+   "md5": "9beb23eb55335778e8cdfc5f78521f85",
+   "entries": 1346
+  },
+  "p3-syn-09.json": {
+   "bytes": 654858,
+   "md5": "26e4526bdbbba8c2da26ba86dbe082ab",
    "entries": 1331
   },
+  "p3-syn-10.json": {
+   "bytes": 637661,
+   "md5": "d0defcc126915fe2598c8430e9bc0ab9",
+   "entries": 1313
+  },
+  "p3-syn-11.json": {
+   "bytes": 663179,
+   "md5": "322ccd57afb93151a8a1c4b1cbc911a3",
+   "entries": 1391
+  },
+  "p3-syn-12.json": {
+   "bytes": 687576,
+   "md5": "e456a003e2182d10f1f5c8be8f6ee5f0",
+   "entries": 1436
+  },
+  "p3-syn-13.json": {
+   "bytes": 636499,
+   "md5": "615b3ef9831f659f5c6df8f43b891855",
+   "entries": 1333
+  },
   "p3-syn-14.json": {
-   "bytes": 678251,
-   "md5": "03e8beba77d9307645f7cd27ff2158a8",
-   "entries": 1378
+   "bytes": 678984,
+   "md5": "c6372f8f348c5c248d89988e36ccec74",
+   "entries": 1380
   },
   "p3-syn-15.json": {
-   "bytes": 626422,
-   "md5": "78dc0f683e43f751f83496bb40708d58",
-   "entries": 1313
+   "bytes": 627383,
+   "md5": "5754c89b78c2e191daf6e3a1983d22fe",
+   "entries": 1316
   },
   "p3-kw-00.json": {
    "bytes": 263308,
@@ -372,5 +372,10 @@
   "repaired_base": 21489,
   "new_keys": 31,
   "note": "live texts preserved; bake alone would revert 5681"
+ },
+ "daily_scan_20261223": {
+  "repaired_base": 21530,
+  "new_keys": 30,
+  "note": "live texts preserved; bake alone would revert 5691"
  }
 }
