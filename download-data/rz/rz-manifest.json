@@ -2,16 +2,16 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15758,
- "live_base_head": "6318b7bae6d63542696a47f1cadb1c647b512542 (run 20261222T165719Z)",
- "generated": "2026-12-22 (RezFlix run 20261222T165719Z - 3 new RZ titles (#15756,#15757,#15758, 180 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 1)",
+ "end_num": 15763,
+ "live_base_head": "f783b606c4461aedcd8f7aa40d27a1274096e7f9 (run 20261222T235715Z)",
+ "generated": "2026-12-23 (RezFlix run 20261222T235715Z - 3 new RZ titles (#15761,#15762,#15763, 108 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
  "counts": {
-  "total_titles": 909,
+  "total_titles": 912,
   "movies": 240,
-  "series": 669,
-  "total_links": 51260,
+  "series": 672,
+  "total_links": 51374,
   "by_year": {
-   "2024": 7,
+   "2024": 8,
    "2026": 158,
    "2023": 15,
    "2025": 34,
@@ -61,7 +61,7 @@
    "2019": 11,
    "2018": 5,
    "2021": 11,
-   "2011": 5,
+   "2011": 6,
    "2001": 17,
    "2002": 24,
    "2008": 56,
@@ -73,7 +73,7 @@
    "2009": 58,
    "2010": 5,
    "1957": 1,
-   "2022": 14,
+   "2022": 15,
    "2016": 4,
    "2012": 2,
    "1916": 1,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5543,
+   "1080p": 5575,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16777,
+   "480p": 16803,
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23776,
+   "720p": 23832,
    "720p x265": 1256,
    "?": 3,
    "BluRay 1080p": 1,
@@ -6800,7 +6800,7 @@
    "imdb": "tt35769369",
    "year": 2025,
    "num": 13911,
-   "links": 69,
+   "links": 72,
    "quality": "1080p,480p,720p",
    "rezflix_id": 30986,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2025, TMDB 2025, tt35769369). Persian name چیتوسه توی بطری رامونه است (feed description, verified vs synopsis). Series: single episodes, SoftSub, no per-episode sizes (RZ series precedent). RezFlix «فصل دوم» is cour 2 of TMDB S1: mapped to S01E14–E20 (13+7=20 aired-to-date, last_air 2026-11-17). S2 E02/E06 720p file sits in a 480 folder (uploader misfile; sources listed 480/720/1080 in order in all 20 episodes; host size check impossible from VM). TMDB YouTube trailer ahnbKqceZ-A (Official Trailer [Subtitled]) — site serves via the YouTube fallback; NOT added to dn-trailer-index (direct-mp4 only)."
@@ -6822,7 +6822,7 @@
    "imdb": "tt39390769",
    "year": 2026,
    "num": 13913,
-   "links": 30,
+   "links": 33,
    "quality": "1080p,480p,720p",
    "rezflix_id": 35382,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2026, TMDB 2026, tt39390769). Persian name دارک ماشین انیمیشن (feed description, verified vs synopsis). Series: single episodes, SoftSub, no per-episode sizes (RZ series precedent). TMDB /videos: none — no trailer anywhere."
@@ -10115,6 +10115,39 @@
    "quality": "480p,720p",
    "rezflix_id": 36608,
    "identity_note": "Identity verified: feed 2021 / TMDB 2021-07-08 The Flaming Heart / OMDb 2021 The Flaming Heart (dir N/A) agree. TMDB 128699 / tt14344724, origin CN, votes 6, popularity 4.0336. 48 links (480p,720p; RezFlix). Persian: 'قلب شعله\\u200cور' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "ThunderCats",
+   "tmdb": 38165,
+   "imdb": "tt1666278",
+   "year": 2011,
+   "num": 15761,
+   "links": 25,
+   "quality": "720p",
+   "rezflix_id": 36567,
+   "identity_note": "Identity verified: feed 2011 / TMDB 2011-07-29 ThunderCats / OMDb 2011–2012 ThunderCats (dir N/A) agree. TMDB 38165 / tt1666278, origin US, votes 271, popularity 13.0894. 25 links (720p; RezFlix). Persian: 'گربه\\u200cهای برق\\u200cآسا' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "A Spy Among Friends",
+   "tmdb": 138624,
+   "imdb": "tt15565872",
+   "year": 2022,
+   "num": 15762,
+   "links": 12,
+   "quality": "1080p,720p",
+   "rezflix_id": 36576,
+   "identity_note": "Identity verified: feed 2022 / TMDB 2022-12-08 A Spy Among Friends / OMDb 2022 A Spy Among Friends (dir N/A) agree. TMDB 138624 / tt15565872, origin GB, votes 88, popularity 4.5926. 12 links (1080p,720p; RezFlix). Persian: 'جاسوس در میان دوستان' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "The Golden Wug",
+   "tmdb": 256526,
+   "imdb": "tt32657252",
+   "year": 2024,
+   "num": 15763,
+   "links": 71,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36619,
+   "identity_note": "Identity verified: feed 2024 / TMDB 2024-06-10 The Golden Wug / OMDb 2024– The Golden Wug (dir N/A) agree. TMDB 256526 / tt32657252, origin CN, votes 2, popularity 3.8187. 71 links (1080p,480p,720p; RezFlix). Persian: 'حشره طلایی' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -12327,6 +12360,37 @@
     "WEB-DL 1080p": 2
    },
    "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 2,
+    "480p": 2,
+    "720p": 2
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 13911,
+   "title": "Chitose Is in the Ramune Bottle",
+   "imdb": "tt35769369",
+   "links_before": 69,
+   "links_after": 72,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 13913,
+   "title": "Dark Machine the Animation",
+   "imdb": "tt39390769",
+   "links_before": 30,
+   "links_after": 33,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
   },
   {
    "num": null,
