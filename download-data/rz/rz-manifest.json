@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15773,
- "live_base_head": "cf652877ddab10f2178d313a8a8ed6da296c9f96 (run 20261224T095708Z)",
- "generated": "2026-12-24 (RezFlix run 20261224T095708Z - 2 new RZ titles (#15772,#15773, 104 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 1)",
+ "end_num": 15779,
+ "live_base_head": "01f1010b25e883de9589c87d5d56a9e29d9ad147 (run 20261224T125709Z)",
+ "generated": "2026-12-24 (RezFlix run 20261224T125709Z - 3 new RZ titles (#15777,#15778,#15779, 7 links); 1 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 919,
-  "movies": 244,
+  "total_titles": 922,
+  "movies": 247,
   "series": 675,
-  "total_links": 51552,
+  "total_links": 51559,
   "by_year": {
    "2024": 9,
-   "2026": 162,
+   "2026": 163,
    "2023": 15,
    "2025": 34,
    "2014": 4,
@@ -62,7 +62,7 @@
    "2018": 5,
    "2021": 11,
    "2011": 7,
-   "2001": 17,
+   "2001": 18,
    "2002": 24,
    "2008": 56,
    "2003": 26,
@@ -71,7 +71,7 @@
    "2006": 56,
    "2013": 7,
    "2009": 58,
-   "2010": 5,
+   "2010": 6,
    "1957": 1,
    "2022": 15,
    "2016": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5586,
+   "1080p": 5589,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16885,
+   "480p": 16886,
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23887,
+   "720p": 23890,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -10225,6 +10225,39 @@
    "quality": "480p,720p",
    "rezflix_id": 36624,
    "identity_note": "Identity verified: feed 2024 / TMDB 2024-07-22 Never Enough / OMDb 2024– Never Enough (dir N/A) agree. TMDB 259638 / tt21159584, origin TH, votes 0, popularity 3.2555. 44 links (480p,720p; RezFlix). Persian: 'اصلا کافی نیست' (feed description)."
+  },
+  {
+   "title": "Iris",
+   "tmdb": 11889,
+   "imdb": "tt0280778",
+   "year": 2001,
+   "num": 15777,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36642,
+   "identity_note": "Identity verified: feed 2001 / TMDB 2001-12-14 Iris / OMDb 2001 Iris (dir Richard Eyre) agree. TMDB 11889 / tt0280778, origin US/GB, votes 227, popularity 2.309. 2 links (1080p,720p; YIFY). Persian: 'آیریس' (feed description)."
+  },
+  {
+   "title": "Iris The Movie",
+   "tmdb": 53656,
+   "imdb": "tt1555024",
+   "year": 2010,
+   "num": 15778,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36643,
+   "identity_note": "Identity verified: feed 2010 / TMDB 2010-03-21 Iris: The Movie / OMDb 2010 Iris: The Movie (dir Kyoo-tae Kim, Yun-ho Yang) agree. TMDB 53656 / tt1555024, origin KR, votes 50, popularity 1.3871. 3 links (1080p,480p,720p; RezFlix). Persian: 'آیریس: فیلم سینمایی' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "George Michael The Faith Tour",
+   "tmdb": 1649403,
+   "imdb": "tt40564737",
+   "year": 2026,
+   "num": 15779,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36645,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-04 George Michael: The Faith Tour / OMDb 2026 George Michael: The Faith Tour (dir David Austin, Andrew Morahan) agree. TMDB 1649403 / tt40564737, origin GB, votes 8, popularity 5.2853. 2 links (1080p,720p; YTS). Persian: 'تور «فیث» جورج مایکل' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -10453,7 +10486,9 @@
   "movie:1457866",
   "movie:24752",
   "movie:1434462",
-  "movie:1461432"
+  "movie:1461432",
+  "movie:11889",
+  "movie:53656"
  ],
  "queued_titles": [
   {
