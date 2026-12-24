@@ -9,7 +9,7 @@
   "total_titles": 919,
   "movies": 244,
   "series": 675,
-  "total_links": 51543,
+  "total_links": 51552,
   "by_year": {
    "2024": 9,
    "2026": 162,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5583,
+   "1080p": 5586,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16882,
+   "480p": 16885,
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23884,
+   "720p": 23887,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -9506,7 +9506,7 @@
    "imdb": "tt37350966",
    "year": 2026,
    "num": 15585,
-   "links": 15,
+   "links": 18,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36478,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-10-04 The Reluctant Vampire / OMDb 2026– The Reluctant Vampire (dir N/A) all agree. TMDB 292111 / tt37350966, released 2026-10-04, origin GB, vote_count 12, popularity 3.5544. 3 links (1080p,480p,720p; ValaMovie). Persian name in the feed description: 'خون\\u200cآشام بی\\u200cمیل' (search row only)."
@@ -9803,7 +9803,7 @@
    "imdb": "tt29007226",
    "year": 2023,
    "num": 15644,
-   "links": 51,
+   "links": 57,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36540,
    "identity_note": "Identity verified: feed 2023 / TMDB 2023-07-19 The First Order / OMDb 2023– The First Order (dir N/A) agree. TMDB 230246 / tt29007226, origin CN, votes 8, popularity 4.5861. 51 links (1080p,480p,720p; RezFlix). Persian: 'اولین مأموریت' (feed description)."
@@ -12723,5 +12723,13 @@
    "Empress of Flames #15591 +6 F2M Dubbed S01E03/E04 480/720/1080"
   ],
   "note": "encode completion into rz part + play index; films links + counts.total_links updated in-commit"
+ },
+ "sources_check_2026_12_24_1426": {
+  "live_base_head": "a0e8b4ccd74cedc77468c69b6fa0dfa424befc41",
+  "completions": [
+   "The Reluctant Vampire #15585 +3 SM SoftSub S01E06 480/720/1080",
+   "The First Order #15644 +6 SM SoftSub S02E02/E03 480/720/1080"
+  ],
+  "note": "encode completions into rz part + play index; films links + counts total/by_quality updated in-commit"
  }
 }
