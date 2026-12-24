@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15782,
- "live_base_head": "9cb7a6203914cc2c6fb83be29839acfc4e2843b8 (run 20261224T135730Z)",
- "generated": "2026-12-24 (RezFlix run 20261224T135730Z - 3 new RZ titles (#15780,#15781,#15782, 142 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15786,
+ "live_base_head": "a12ae70f265bfc81b42b91c919d5afe15812db6d (run 20261224T205800Z)",
+ "generated": "2026-12-24 (RezFlix run 20261224T205800Z - 1 new RZ titles (#15786, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 925,
-  "movies": 247,
+  "total_titles": 926,
+  "movies": 248,
   "series": 678,
-  "total_links": 51701,
+  "total_links": 51704,
   "by_year": {
    "2024": 9,
    "2026": 163,
    "2023": 16,
-   "2025": 34,
+   "2025": 35,
    "2014": 4,
    "1955": 2,
    "1960": 3,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5627,
+   "1080p": 5628,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16938,
+   "480p": 16939,
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23942,
+   "720p": 23943,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -10291,6 +10291,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36629,
    "identity_note": "Identity verified: feed 2003 / TMDB 2003-10-04 Planetes / OMDb 2003–2004 Planetes (dir N/A) agree. TMDB 34102 / tt0816398, origin JP, votes 95, popularity 12.7853. 78 links (1080p,480p,720p; RezFlix). Persian: 'سیارات' (feed description)."
+  },
+  {
+   "title": "Tristes Tropiques",
+   "tmdb": 1317410,
+   "imdb": "tt33317763",
+   "year": 2025,
+   "num": 15786,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36649,
+   "identity_note": "Identity verified: feed 2025 / TMDB 2026-11-25 Tristes Tropiques / OMDb 2025 Tristes Tropiques (dir N/A) agree. TMDB 1317410 / tt33317763, origin KR, votes 5, popularity 6.4386. 3 links (1080p,480p,720p; RezFlix). Persian: 'مناطق گرمسیری غمگین' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
