@@ -9,7 +9,7 @@
   "total_titles": 917,
   "movies": 244,
   "series": 673,
-  "total_links": 51433,
+  "total_links": 51439,
   "by_year": {
    "2024": 8,
    "2026": 162,
@@ -9550,7 +9550,7 @@
    "imdb": "tt39749939",
    "year": 2026,
    "num": 15591,
-   "links": 24,
+   "links": 30,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36496,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-03 Empress of Flames / OMDb 2026– Empress of Flames (dir N/A) all agree. TMDB 334379 / tt39749939, released 2026-12-03, origin TH, vote_count 6, popularity 12.0272. 6 links (1080p,480p,720p; Film2Media). Persian name in the feed description: 'ملکه\\u200cی شعله\\u200cها' (search row only)."
@@ -12681,5 +12681,12 @@
    "Dragon Ball Z: Cooler's Revenge #15765 +0 SM (RezFlix-merged title, SM encodes completion)"
   ],
   "note": "encode completions into rz part + play index; films links + counts.total_links updated in-commit; rebased on RezFlix 6f8fdc8b"
+ },
+ "sources_check_2026_12_24_0526": {
+  "live_base_head": "b607636223f3c59ebdde425b5a900c1e0f5a9a09",
+  "completions": [
+   "Empress of Flames #15591 +6 F2M Dubbed S01E03/E04 480/720/1080"
+  ],
+  "note": "encode completion into rz part + play index; films links + counts.total_links updated in-commit"
  }
 }
