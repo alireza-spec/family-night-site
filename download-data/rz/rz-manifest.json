@@ -2,16 +2,16 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15768,
- "live_base_head": "2f65a62390910b66bdde7343c9dbc43d4e33f5b6 (run 20261223T165729Z)",
- "generated": "2026-12-23 (RezFlix run 20261223T165729Z - 4 new RZ titles (#15765,#15766,#15767,#15768, 11 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 2)",
+ "end_num": 15773,
+ "live_base_head": "cf652877ddab10f2178d313a8a8ed6da296c9f96 (run 20261224T095708Z)",
+ "generated": "2026-12-24 (RezFlix run 20261224T095708Z - 2 new RZ titles (#15772,#15773, 104 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 1)",
  "counts": {
-  "total_titles": 917,
+  "total_titles": 919,
   "movies": 244,
-  "series": 673,
-  "total_links": 51439,
+  "series": 675,
+  "total_links": 51543,
   "by_year": {
-   "2024": 8,
+   "2024": 9,
    "2026": 162,
    "2023": 15,
    "2025": 34,
@@ -61,7 +61,7 @@
    "2019": 11,
    "2018": 5,
    "2021": 11,
-   "2011": 6,
+   "2011": 7,
    "2001": 17,
    "2002": 24,
    "2008": 56,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5579,
+   "1080p": 5583,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16816,
+   "480p": 16882,
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23846,
-   "720p x265": 1256,
+   "720p": 23884,
+   "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
    "BluRay 1080p YIFY": 1,
@@ -10203,6 +10203,28 @@
    "quality": "1080p,720p",
    "rezflix_id": 36633,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-18 Ministry of Love / OMDb 2026 Il ministero dell'amore (dir Giacomo Ciarrapico, Luca Vendruscolo) agree. TMDB 1092934 / tt37543981, origin IT, votes 21, popularity 5.8765. 2 links (1080p,720p; RezFlix). Persian: 'وزارت عشق' (feed description)."
+  },
+  {
+   "title": "YuruYuri",
+   "tmdb": 52891,
+   "imdb": "tt2785038",
+   "year": 2011,
+   "num": 15772,
+   "links": 60,
+   "quality": "480p,720p,720p x265",
+   "rezflix_id": 36623,
+   "identity_note": "Identity verified: feed 2011 / TMDB 2011-07-05 YuruYuri: Happy Go Lily / OMDb 2011–2019 Happy Go Lily (dir N/A) agree. TMDB 52891 / tt2785038, origin JP, votes 138, popularity 14.5848. 60 links (480p,720p,720p x265; RezFlix). Persian: 'یورو یوری' (feed description)."
+  },
+  {
+   "title": "Never Enough",
+   "tmdb": 259638,
+   "imdb": "tt21159584",
+   "year": 2024,
+   "num": 15773,
+   "links": 44,
+   "quality": "480p,720p",
+   "rezflix_id": 36624,
+   "identity_note": "Identity verified: feed 2024 / TMDB 2024-07-22 Never Enough / OMDb 2024– Never Enough (dir N/A) agree. TMDB 259638 / tt21159584, origin TH, votes 0, popularity 3.2555. 44 links (480p,720p; RezFlix). Persian: 'اصلا کافی نیست' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -12528,6 +12550,19 @@
    "added_quality": {
     "480p": 1,
     "720p": 1
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 4,
+    "480p": 20,
+    "720p": 4
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
