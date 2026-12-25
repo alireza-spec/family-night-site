@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15786,
- "live_base_head": "a12ae70f265bfc81b42b91c919d5afe15812db6d (run 20261224T205800Z)",
- "generated": "2026-12-24 (RezFlix run 20261224T205800Z - 1 new RZ titles (#15786, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15791,
+ "live_base_head": "943e5f96fb0bc4afb9cfd8395296f5cae8e94045 (run 20261225T005721Z)",
+ "generated": "2026-12-25 (RezFlix run 20261225T005721Z - 1 new RZ titles (#15791, 3 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 2)",
  "counts": {
-  "total_titles": 926,
-  "movies": 248,
+  "total_titles": 927,
+  "movies": 249,
   "series": 678,
-  "total_links": 51704,
+  "total_links": 51709,
   "by_year": {
    "2024": 9,
-   "2026": 163,
+   "2026": 164,
    "2023": 16,
    "2025": 35,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5628,
+   "1080p": 5629,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16939,
+   "480p": 16941,
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23943,
+   "720p": 23945,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -9825,7 +9825,7 @@
    "imdb": "tt50355411",
    "year": 2026,
    "num": 15646,
-   "links": 4,
+   "links": 6,
    "quality": "1080p,480p,540p,720p",
    "rezflix_id": 36553,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-17 Sunny Days / OMDb 2026– Günesli Günler (dir N/A) agree. TMDB 345187 / tt50355411, origin TR, votes 1, popularity 1.8422. 2 links (480p,720p; RezFlix). Persian: 'روزهای آفتابی' (feed description)."
@@ -10302,6 +10302,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36649,
    "identity_note": "Identity verified: feed 2025 / TMDB 2026-11-25 Tristes Tropiques / OMDb 2025 Tristes Tropiques (dir N/A) agree. TMDB 1317410 / tt33317763, origin KR, votes 5, popularity 6.4386. 3 links (1080p,480p,720p; RezFlix). Persian: 'مناطق گرمسیری غمگین' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Trauma or Monsters All",
+   "tmdb": 1525810,
+   "imdb": "tt37808582",
+   "year": 2026,
+   "num": 15791,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36659,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-04 Trauma or, Monsters All / OMDb 2026 Trauma or, Monsters All (dir Larry Fessenden) agree. TMDB 1525810 / tt37808582, origin US, votes 2, popularity 2.895. 3 links (1080p,480p,720p; RezFlix). Persian: 'تروما یا همه هیولاییم' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -10532,7 +10543,8 @@
   "movie:1434462",
   "movie:1461432",
   "movie:11889",
-  "movie:53656"
+  "movie:53656",
+  "movie:1525810"
  ],
  "queued_titles": [
   {
@@ -12642,6 +12654,27 @@
     "1080p": 4,
     "480p": 20,
     "720p": 4
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15646,
+   "title": "Gunesli Gunler",
+   "imdb": "tt50355411",
+   "links_before": 4,
+   "links_after": 6,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "480p": 1,
+    "720p": 1
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }

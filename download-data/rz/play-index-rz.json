@@ -694425,6 +694425,68 @@
   },
   "year": 2026
  },
+ "tt37808582": {
+  "imdb": "tt37808582",
+  "num": 15791,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/film1/Trauma.or.Monsters.All.2026.1080p.WEB-DL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "2.26 GB",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/film1/Trauma.or.Monsters.All.2026.720p.WEB-DL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": null,
+    "size_bytes": 948961280,
+    "size_text": "905 MB",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "none",
+    "play_url": "http://peer.tci.cdn.146.dlserver9090.info/film1/Trauma.or.Monsters.All.2026.480p.WEB-DL.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": 463470592,
+    "size_text": "442 MB",
+    "sub_status": "unverified"
+   }
+  ],
+  "title": "Trauma or Monsters All",
+  "tmdb_key": "movie:1525810",
+  "type": "movie",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
  "tt37809949": {
   "imdb": "tt37809949",
   "num": 14401,
