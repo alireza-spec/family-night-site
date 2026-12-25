@@ -3,8 +3,8 @@
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
  "end_num": 15813,
- "live_base_head": "7f9d63c5bbe9c8be40252a6130853bc0a29d6881 (run 20261225T085725Z)",
- "generated": "2026-12-25 (RezFlix run 20261225T085725Z - 1 new RZ titles (#15813, 21 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 2)",
+ "live_base_head": "26b6ca098fa8b0cc57b4ca30dcbc24f514526a1b (run 20261225T115752Z)",
+ "generated": "2026-12-25 (RezFlix run 20261225T085725Z - 0 new RZ titles (, 0 links); 1 completions (+3, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
   "total_titles": 934,
   "movies": 255,
@@ -10627,7 +10627,8 @@
   "movie:1459062",
   "movie:1280784",
   "movie:1645368",
-  "movie:1525109"
+  "movie:1525109",
+  "tv:224377"
  ],
  "queued_titles": [
   {
