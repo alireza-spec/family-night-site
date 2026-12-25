@@ -798,11 +798,12 @@ box-shadow:0 0 26px rgba(229,169,60,.28),inset 0 0 14px rgba(0,0,0,.65);animatio
 .detail-head .orig{direction:ltr;text-align:right;font-family:var(--display);color:var(--pearl);font-size:.85rem;letter-spacing:.5px}
 .detail-meta{display:flex;gap:1rem;flex-wrap:wrap;margin:.7rem 0;color:var(--pearl2);font-size:.88rem;align-items:center}
 .detail-meta .star{color:var(--gold2);font-weight:800;font-family:var(--display)}
-/* FN-RTMC: Rotten Tomatoes + Metacritic scores beside the IMDb star */
-.detail-meta .rtmc{display:inline-flex;gap:.9rem;align-items:center}
-.detail-meta .rtmc:empty{display:none}
-.detail-meta .rtmc .sc{display:inline-flex;gap:.32rem;align-items:center;font-weight:800;font-family:var(--display);color:var(--pearl)}
-.detail-meta .rtmc svg{display:block;flex:none}
+/* FN-RTMC: Rotten Tomatoes + Metacritic on their own line under the IMDb row */
+.rtmc-line{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;justify-content:flex-end;margin:-.3rem 0 .7rem;font-size:.88rem;color:var(--pearl)}
+.rtmc-line:empty{display:none}
+.rtmc-line .sc{display:inline-flex;gap:.35rem;align-items:center;font-weight:800;font-family:var(--display);color:var(--pearl2)}
+.rtmc-line .sep{font-weight:400}
+.rtmc-line svg{display:block;flex:none}
 .detail-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.2rem 0 1.6rem}
 .detail-actions .btn{min-height:2.9rem}
 .sec{margin:1.8rem 0}
@@ -2952,7 +2953,9 @@ function fnTop250Load() {
   }
   return _fnTop250P;
 }
-/* FN-RTMC v1: Rotten Tomatoes + Metacritic scores for archive works,
+/* FN-RTMC v2: Rotten Tomatoes + Metacritic scores for archive works,
+   on their own line under the IMDb row: Rotten: N% | Metacritic: N
+   (separator only when both exist; a single score stands alone),
    joined strictly by IMDb code from the baked sections file. A work
    without a score shows nothing for it — never a fake or zero value.
    Icons are inline SVG (no external asset, works without VPN):
@@ -2986,12 +2989,12 @@ function fnRtMcRender(key) {
     if (!d || cur !== el) return;
     var s = d[key];
     if (!s || typeof s !== 'object') return;
-    var out = '';
+    var parts = [];
     if (typeof s.rt === 'number' && s.rt >= 1 && s.rt <= 100)
-      out += '<span class="sc" role="img" aria-label="امتیاز راتن تومیتوز ' + s.rt + ' درصد" title="امتیاز راتن تومیتوز">' + fnRtIcon(s.rt) + s.rt + '%</span>';
+      parts.push('<span class="sc" role="img" aria-label="امتیاز راتن تومیتوز ' + s.rt + ' درصد" title="امتیاز راتن تومیتوز">' + fnRtIcon(s.rt) + 'Rotten: ' + s.rt + '%</span>');
     if (typeof s.metacritic === 'number' && s.metacritic >= 1 && s.metacritic <= 100)
-      out += '<span class="sc" role="img" aria-label="امتیاز متاکریتیک ' + s.metacritic + '" title="امتیاز متاکریتیک">' + fnMcIcon(s.metacritic) + s.metacritic + '</span>';
-    if (out) el.innerHTML = out;
+      parts.push('<span class="sc" role="img" aria-label="امتیاز متاکریتیک ' + s.metacritic + '" title="امتیاز متاکریتیک">' + fnMcIcon(s.metacritic) + 'Metacritic: ' + s.metacritic + '</span>');
+    if (parts.length) el.innerHTML = parts.join('<span class="sep" aria-hidden="true">|</span>');
   }).catch(function () {});
 }
 function fnTop250Items(which) { /* 'tm' -> movies, 'ts' -> tv; rank order as stored */
@@ -9326,10 +9329,11 @@ function buildDetailSheet(o) {
     + '<button class="xbtn" data-close-detail aria-label="بستن"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>'
     + '<div class="sheet-body"><div class="detail-head"><div class="poster">' + (o.poster ? '<img src="' + IMG(o.poster, 'w342') + '" alt="' + esc(o.title) + '" onerror="fnImgFail(this)" data-fn-watch>' : '<div class="noimg"><span class="fn-mark">FN</span><span class="fn-title">' + esc(o.title) + '</span></div>') + '</div>'
     + '<div><h1>' + esc(o.title) + '</h1>' + nameLines.join('')
-    + '<div class="detail-meta"><span class="star" id="d-rating">★ ' + (o.vote ? Number(o.vote).toFixed(1) : '—') + '</span>' + '<span class="rtmc" id="d-rtmc" dir="ltr"></span>'
+    + '<div class="detail-meta"><span class="star" id="d-rating">★ ' + (o.vote ? Number(o.vote).toFixed(1) : '—') + '</span>'
     + (o.year ? '<button class="chip chipbtn" data-year-chip="' + esc(o.year) + '" title="مشاهده آثار سال ' + esc(o.year) + '" style="min-height:2rem;padding:.15rem .7rem"><span class="num">' + esc(o.year) + '</span></button>' : '') + (o.runtime ? '<span>' + esc(o.runtime) + '</span>' : '')
     + (o.cert ? '<button class="chip chipbtn" data-cert-chip="' + esc(o.cert) + '" title="رده سنی ' + esc(o.cert) + ' — مشاهده آثار با همین رده سنی" style="min-height:2rem;padding:.15rem .7rem">رده سنی <span class="num">' + esc(o.cert) + '</span></button>' : '')
     + '<span>' + (o.type === 'tv' ? 'سریال' : 'فیلم') + '</span></div>'
+    + '<div class="rtmc-line" id="d-rtmc" dir="ltr"></div>'
     + '<div class="iconrow">'
     + '<button class="iconaction fav favheart' + (inFav(o.type, o.id) ? ' on' : '') + '" data-favheart="' + wlKey(o.type, o.id) + '" aria-pressed="' + (inFav(o.type, o.id) ? 'true' : 'false') + '" aria-label="علاقه‌مندی" title="علاقه‌مندی">' + favHeartInner(inFav(o.type, o.id)) + '<span>علاقه‌مندی</span></button>'
     + '<button class="iconaction wl' + (inWl(o.type, o.id) ? ' on' : '') + '" data-wl="' + wlKey(o.type, o.id) + '" data-wlicon="1" aria-pressed="' + (inWl(o.type, o.id) ? 'true' : 'false') + '" aria-label="واچ‌لیست" title="واچ‌لیست">' + wlIconInner(inWl(o.type, o.id)) + '<span>واچ‌لیست</span></button>'
@@ -20992,7 +20996,7 @@ function dlaFiltered() {
    a deploy keeps the old JS in memory; max-age=0 only revalidates on
    document load). Bump on every shell change; the next phone report
    must quote this value. */
-window.FN_SHELL_VERSION = 'r22-20261225';
+window.FN_SHELL_VERSION = 'r23-20261225';
 /* FN-R15: stamp the footer/About version HERE too — the boot snippet
    runs before this definition executes, so it read 'unknown'. */
 try { var _sv3 = document.querySelector('#fn-shell-ver'); if (_sv3) _sv3.textContent = window.FN_SHELL_VERSION; var _sv4 = document.querySelector('#fn-shell-ver2'); if (_sv4) _sv4.textContent = window.FN_SHELL_VERSION; } catch (e) {}
