@@ -2991,9 +2991,9 @@ function fnRtMcRender(key) {
     if (!s || typeof s !== 'object') return;
     var parts = [];
     if (typeof s.rt === 'number' && s.rt >= 1 && s.rt <= 100)
-      parts.push('<span class="sc" role="img" aria-label="امتیاز راتن تومیتوز ' + s.rt + ' درصد" title="امتیاز راتن تومیتوز">' + fnRtIcon(s.rt) + 'Rotten: ' + s.rt + '%</span>');
+      parts.push('<span class="sc" role="img" aria-label="امتیاز راتن تومیتوز ' + s.rt + ' درصد" title="امتیاز راتن تومیتوز">' + fnRtIcon(s.rt) + 'Rotten: ' + s.rt + '%' + (typeof s.rt_votes === 'number' && s.rt_votes > 0 ? ' (' + s.rt_votes.toLocaleString('en-US') + ')' : '') + '</span>');
     if (typeof s.metacritic === 'number' && s.metacritic >= 1 && s.metacritic <= 100)
-      parts.push('<span class="sc" role="img" aria-label="امتیاز متاکریتیک ' + s.metacritic + '" title="امتیاز متاکریتیک">' + fnMcIcon(s.metacritic) + 'Metacritic: ' + s.metacritic + '</span>');
+      parts.push('<span class="sc" role="img" aria-label="امتیاز متاکریتیک ' + s.metacritic + '" title="امتیاز متاکریتیک">' + fnMcIcon(s.metacritic) + 'Metacritic: ' + s.metacritic + (typeof s.metacritic_votes === 'number' && s.metacritic_votes > 0 ? ' (' + s.metacritic_votes.toLocaleString('en-US') + ')' : '') + '</span>');
     if (parts.length) el.innerHTML = parts.join('<span class="sep" aria-hidden="true">|</span>');
   }).catch(function () {});
 }
@@ -21005,7 +21005,7 @@ function dlaFiltered() {
    a deploy keeps the old JS in memory; max-age=0 only revalidates on
    document load). Bump on every shell change; the next phone report
    must quote this value. */
-window.FN_SHELL_VERSION = 'r24-20261225';
+window.FN_SHELL_VERSION = 'r25-20261225';
 /* FN-R15: stamp the footer/About version HERE too — the boot snippet
    runs before this definition executes, so it read 'unknown'. */
 try { var _sv3 = document.querySelector('#fn-shell-ver'); if (_sv3) _sv3.textContent = window.FN_SHELL_VERSION; var _sv4 = document.querySelector('#fn-shell-ver2'); if (_sv4) _sv4.textContent = window.FN_SHELL_VERSION; } catch (e) {}
