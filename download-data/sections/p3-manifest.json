@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T02:18:48Z",
+ "generated_at": "2026-12-25T02:16:01Z",
  "shards": 16,
  "detail_titles": 20652,
- "synopsis_nonempty": 21582,
- "synopsis_fa": 21553,
+ "synopsis_nonempty": 21626,
+ "synopsis_fa": 21597,
  "synopsis_en_fallback": 0,
  "keywords_titles": 20652,
  "keywords_empty_known": 3106,
@@ -14,39 +14,39 @@
  "playmap_series": 1372,
  "files": {
   "p3-syn-00.json": {
-   "bytes": 655661,
-   "md5": "e297cfdc8d7383b850153ea20a16426c",
-   "entries": 1334
+   "bytes": 657190,
+   "md5": "04078c652e8b7c0fb155de14047ab948",
+   "entries": 1338
   },
   "p3-syn-01.json": {
-   "bytes": 662482,
-   "md5": "206c0e2367da26dd7c53c33e1a20db28",
-   "entries": 1369
+   "bytes": 665046,
+   "md5": "53931c4cc0e998a8d0f19263888ddd86",
+   "entries": 1375
   },
   "p3-syn-02.json": {
-   "bytes": 621399,
-   "md5": "c38073975c704ffed119f3ca55cefbb0",
-   "entries": 1302
+   "bytes": 621878,
+   "md5": "7986a6894dbbc534a1c027abbea3926b",
+   "entries": 1303
   },
   "p3-syn-03.json": {
-   "bytes": 652118,
-   "md5": "c757138aa937f38e8b97d86cd958e1ab",
-   "entries": 1348
+   "bytes": 654224,
+   "md5": "41db99e8d833324a3fe56453e74c4031",
+   "entries": 1350
   },
   "p3-syn-04.json": {
-   "bytes": 642220,
-   "md5": "9d2ad221b108e3f2f1f0b5bce88f77cc",
-   "entries": 1347
+   "bytes": 642865,
+   "md5": "91df188ccb22760fbed2f3ba279d06ae",
+   "entries": 1349
   },
   "p3-syn-05.json": {
-   "bytes": 651544,
-   "md5": "445d52906087619c063bcc98d77f2b2a",
-   "entries": 1326
+   "bytes": 652672,
+   "md5": "50dc20996001d16cc87d0f26afa82ee2",
+   "entries": 1329
   },
   "p3-syn-06.json": {
-   "bytes": 659731,
-   "md5": "906f05f58c9ccb6481c7607fa1ee75d2",
-   "entries": 1377
+   "bytes": 663742,
+   "md5": "7bdddac6f06130e7fc1683472e29a334",
+   "entries": 1383
   },
   "p3-syn-07.json": {
    "bytes": 631197,
@@ -54,9 +54,9 @@
    "entries": 1320
   },
   "p3-syn-08.json": {
-   "bytes": 656491,
-   "md5": "aa310adfeb35a1e2bd34c6298a2cacd3",
-   "entries": 1349
+   "bytes": 657933,
+   "md5": "b107525f1e22e142d77747ea5604e540",
+   "entries": 1352
   },
   "p3-syn-09.json": {
    "bytes": 654858,
@@ -64,34 +64,34 @@
    "entries": 1331
   },
   "p3-syn-10.json": {
-   "bytes": 637661,
-   "md5": "d0defcc126915fe2598c8430e9bc0ab9",
-   "entries": 1313
+   "bytes": 638474,
+   "md5": "8d5d04de619895e417ec4c50bcd2457c",
+   "entries": 1315
   },
   "p3-syn-11.json": {
-   "bytes": 664085,
-   "md5": "3f4335f2f02f33dcb3e3c0321f91f4b8",
-   "entries": 1393
+   "bytes": 666593,
+   "md5": "28d7d16daac105854f96a64441902549",
+   "entries": 1395
   },
   "p3-syn-12.json": {
-   "bytes": 687799,
-   "md5": "bbafef1e5c59871e140111d561ea3d80",
-   "entries": 1437
+   "bytes": 693199,
+   "md5": "6d908e24301d3422b0e21c95f6c593ef",
+   "entries": 1443
   },
   "p3-syn-13.json": {
-   "bytes": 637818,
-   "md5": "1b55c40ebb5fd670ed85a0fbe2c99f12",
-   "entries": 1337
+   "bytes": 638886,
+   "md5": "a0e0e88e2240fad7fd15871f2e88c07d",
+   "entries": 1338
   },
   "p3-syn-14.json": {
-   "bytes": 679679,
-   "md5": "84e233727bf34af7774f2f628cca7cda",
-   "entries": 1383
+   "bytes": 680508,
+   "md5": "a25854cd98bb6629eabc75f3367ad76e",
+   "entries": 1386
   },
   "p3-syn-15.json": {
-   "bytes": 627383,
-   "md5": "5754c89b78c2e191daf6e3a1983d22fe",
-   "entries": 1316
+   "bytes": 628385,
+   "md5": "9f9a4652e80a43d8c9a225023682ef0c",
+   "entries": 1318
   },
   "p3-kw-00.json": {
    "bytes": 263308,
@@ -382,5 +382,10 @@
   "repaired_base": 21564,
   "new_keys": 18,
   "note": "live texts preserved; bake alone would revert 5697"
+ },
+ "daily_scan_20261225": {
+  "repaired_base": 21584,
+  "new_keys": 42,
+  "note": "live texts preserved; bake alone would revert 5701"
  }
 }
