@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15813,
- "live_base_head": "09dd5f82f5e14a620eb5c68f8719f8e3679dd524 (run 20261225T135733Z)",
- "generated": "2026-12-25 (RezFlix run 20261225T135733Z - 0 new RZ titles (, 0 links); 1 completions (+0, CAM removed 0); trailers below; drift repairs 2)",
+ "end_num": 15821,
+ "live_base_head": "9ef2a256387b75418ad6e5f5200ecb3904e68573 (run 20261225T175705Z)",
+ "generated": "2026-12-25 (RezFlix run 20261225T175705Z - 2 new RZ titles (#15820,#15821, 5 links); 1 completions (+0, CAM removed 0); trailers below; drift repairs 5)",
  "counts": {
-  "total_titles": 934,
-  "movies": 255,
-  "series": 679,
-  "total_links": 51750,
+  "total_titles": 936,
+  "movies": 256,
+  "series": 680,
+  "total_links": 52037,
   "by_year": {
    "2024": 10,
-   "2026": 166,
+   "2026": 168,
    "2023": 16,
    "2025": 37,
    "2014": 4,
@@ -82,15 +82,15 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5636,
+   "1080p": 5725,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 16947,
-   "540p": 302,
+   "480p": 17036,
+   "540p": 303,
    "544p": 140,
    "576p": 181,
-   "720p": 23973,
+   "720p": 24081,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -2994,7 +2994,7 @@
    "imdb": "tt0278866",
    "year": 2002,
    "num": 13163,
-   "links": 137,
+   "links": 394,
    "quality": "720p",
    "rezflix_id": 28511,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2002, tmdb 2345, tt0278866). Persian name (none found)."
@@ -7779,7 +7779,7 @@
    "imdb": "tt45737169",
    "year": 2026,
    "num": 15068,
-   "links": 14,
+   "links": 20,
    "quality": "1080p,480p,540p,720p",
    "rezflix_id": 36279,
    "identity_note": "Check-script resolved: TMDB 340591 / tt45737169, years feed 2026 / TMDB 2026, OMDb SILENT — user-approved merge on TMDB+IMDb agreement (Cicekci Kiz precedent; user order 2026-12-02 14:49). first_air_date 2026-12-01; origin TR; popularity 2.32, votes 0. 2 HardSub links S01E01 480/720. Sizes from the feed حجم lines (480: 604 MB, 720: 1.1 GB). No teaser. Encoder RezFlix (no encoder token in filename). Season 1 has 3 episodes (TMDB); feed carries S01E01 only. Persian name تابستان بی‌ آب (feed description «نام پارسی»)."
@@ -8450,7 +8450,7 @@
    "imdb": null,
    "year": 2026,
    "num": 15408,
-   "links": 15,
+   "links": 18,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36329,
    "identity_note": "Identity verified (Simba leg 0326): TMDB tv 261305 'Dao of the Bizarre Immortal', original_name Huo Wang (U+706B U+65FA), first air 2026-12-05, CN, Tencent Video, 18 eps planned, 1 season, genres Animation/Drama/Sci-Fi & Fantasy/Action & Adventure, vote 8.667 (3 votes), popularity 1.26. Overview hero Li Huowang matches Simba exactly. NO IMDb id exists (TMDB external_ids imdb_id null) — merged TMDB-only per user order 2026-12-06 (the identity decision), never fabricated. 9 SoftSub mkv S01E01-E03 x 480/720/1080 ([@AnimeGateOfficial], s1.dlserver1010.info); Simba shows no sizes and the host did not answer VM Range probes (000) — sizes not captured (series rows carry no sizes by precedent). Persian name Huo Wang (Simba)."
@@ -9847,7 +9847,7 @@
    "imdb": "tt11247108",
    "year": 2021,
    "num": 15671,
-   "links": 20,
+   "links": 36,
    "quality": "480p,720p",
    "rezflix_id": 36518,
    "identity_note": "Identity verified: feed 2021 / TMDB 2021-05-28 He's Into Her / OMDb 2021– He's Into Her (dir N/A) agree. TMDB 102735 / tt11247108, origin PH, votes 10, popularity 6.1143. 20 links (480p,720p; RezFlix). Persian: 'بهش علاقمنده' (feed description)."
@@ -10390,6 +10390,28 @@
    "quality": "720p",
    "rezflix_id": 36639,
    "identity_note": "Identity verified: feed 2012 / TMDB 2012-09-25 Vegas / OMDb 2012–2013 Vegas (dir N/A) agree. TMDB 44457 / tt2262383, origin US, votes 64, popularity 7.6989. 21 links (720p; RezFlix). Persian: 'وگاس' (feed description)."
+  },
+  {
+   "title": "On Your Ground",
+   "tmdb": 302986,
+   "imdb": "tt44981510",
+   "year": 2026,
+   "num": 15820,
+   "links": 2,
+   "quality": "480p,720p",
+   "rezflix_id": 36677,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-25 On Your Ground / OMDb 2026– Your Ground (dir N/A) agree. TMDB 302986 / tt44981510, origin KR, votes 0, popularity 4.7551. 2 links (480p,720p; RezFlix). Persian: 'در زمین تو' (feed description)."
+  },
+  {
+   "title": "All Wishes Come True",
+   "tmdb": 1633056,
+   "imdb": "tt43515101",
+   "year": 2026,
+   "num": 15821,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36679,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-07-10 All Wishes Come True! / OMDb 2026 All Wishes Come True! (dir Zhengyang Mu) agree. TMDB 1633056 / tt43515101, origin CN, votes 43, popularity 7.9693. 3 links (1080p,480p,720p; ZarFilm). Persian: 'همه آرزوها برآورده می\\u200cشوند' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -10629,7 +10651,10 @@
   "movie:1645368",
   "movie:1525109",
   "tv:224377",
-  "tv:329315"
+  "tv:329315",
+  "tv:302986",
+  "movie:1584125",
+  "movie:1633056"
  ],
  "queued_titles": [
   {
@@ -12801,6 +12826,56 @@
    "added_quality": {
     "1080p": 1,
     "720p": 1
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 13163,
+   "title": "Kim Possible",
+   "imdb": "tt0278866",
+   "links_before": 137,
+   "links_after": 394,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15068,
+   "title": "Susuz Yaz",
+   "imdb": "tt45737169",
+   "links_before": 14,
+   "links_after": 20,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15408,
+   "title": "Huo Wang",
+   "imdb": null,
+   "links_before": 15,
+   "links_after": 18,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15671,
+   "title": "He's Into Her",
+   "imdb": "tt11247108",
+   "links_before": 20,
+   "links_after": 36,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 88,
+    "480p": 87,
+    "540p": 1,
+    "720p": 106
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
