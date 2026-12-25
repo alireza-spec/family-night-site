@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15821,
- "live_base_head": "9ef2a256387b75418ad6e5f5200ecb3904e68573 (run 20261225T175705Z)",
- "generated": "2026-12-25 (RezFlix run 20261225T175705Z - 2 new RZ titles (#15820,#15821, 5 links); 1 completions (+0, CAM removed 0); trailers below; drift repairs 5)",
+ "end_num": 15825,
+ "live_base_head": "282963bb17ffedbcc8672418cf3e9a1185e462d3 (run 20261225T205724Z)",
+ "generated": "2026-12-26 (RezFlix run 20261225T205724Z - 3 new RZ titles (#15823,#15824,#15825, 9 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
  "counts": {
-  "total_titles": 936,
-  "movies": 256,
+  "total_titles": 939,
+  "movies": 259,
   "series": 680,
-  "total_links": 52037,
+  "total_links": 52050,
   "by_year": {
    "2024": 10,
-   "2026": 168,
+   "2026": 171,
    "2023": 16,
    "2025": 37,
    "2014": 4,
@@ -82,15 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5725,
+   "1080p": 5729,
    "1080p x265": 1,
+   "2160p": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 17036,
+   "480p": 17040,
    "540p": 303,
    "544p": 140,
    "576p": 181,
-   "720p": 24081,
+   "720p": 24085,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -9913,8 +9914,8 @@
    "imdb": "tt18270542",
    "year": 2026,
    "num": 15686,
-   "links": 16,
-   "quality": "1080p,480p,720p,720p x265",
+   "links": 17,
+   "quality": "1080p,2160p,480p,720p,720p x265",
    "rezflix_id": 36562,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-02 Ray Gunn / OMDb 2026 Ray Gunn (dir Brad Bird) agree. TMDB 940009 / tt18270542, origin US, votes 28, popularity 19.2637. 3 links (1080p,720p,720p x265; Film2Media). Persian: 'ری گان' (feed description)."
   },
@@ -10397,7 +10398,7 @@
    "imdb": "tt44981510",
    "year": 2026,
    "num": 15820,
-   "links": 2,
+   "links": 5,
    "quality": "480p,720p",
    "rezflix_id": 36677,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-25 On Your Ground / OMDb 2026– Your Ground (dir N/A) agree. TMDB 302986 / tt44981510, origin KR, votes 0, popularity 4.7551. 2 links (480p,720p; RezFlix). Persian: 'در زمین تو' (feed description)."
@@ -10412,6 +10413,39 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36679,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-07-10 All Wishes Come True! / OMDb 2026 All Wishes Come True! (dir Zhengyang Mu) agree. TMDB 1633056 / tt43515101, origin CN, votes 43, popularity 7.9693. 3 links (1080p,480p,720p; ZarFilm). Persian: 'همه آرزوها برآورده می\\u200cشوند' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "The Curse",
+   "tmdb": 1395839,
+   "imdb": "tt38348232",
+   "year": 2026,
+   "num": 15823,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36685,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-01-16 The Curse / OMDb 2025 The Curse (dir Kenichi Ugana) agree. TMDB 1395839 / tt38348232, origin TW/JP, votes 2, popularity 2.8428. 3 links (1080p,480p,720p; RezFlix). Persian: 'نفرین' (feed description)."
+  },
+  {
+   "title": "New Jersey Devil",
+   "tmdb": 1520453,
+   "imdb": "tt34125607",
+   "year": 2026,
+   "num": 15824,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36690,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-02-02 New Jersey Devil / OMDb 2026 New Jersey Devil (dir Ryan Callaway) agree. TMDB 1520453 / tt34125607, origin US, votes 1, popularity 1.1155. 3 links (1080p,480p,720p; RezFlix). Persian: 'شیطان نیوجرسی' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Fresh Meat",
+   "tmdb": 1737740,
+   "imdb": "tt46665146",
+   "year": 2026,
+   "num": 15825,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36691,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-10-12 Fresh Meat / OMDb 2026 Fresh Meat (dir James A. Janisse) agree. TMDB 1737740 / tt46665146, origin US, votes 4, popularity 3.5538. 3 links (1080p,480p,720p; RezFlix). Persian: 'گوشت تازه' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10654,7 +10688,9 @@
   "tv:329315",
   "tv:302986",
   "movie:1584125",
-  "movie:1633056"
+  "movie:1633056",
+  "movie:1395839",
+  "movie:1520453"
  ],
  "queued_titles": [
   {
@@ -12876,6 +12912,39 @@
     "480p": 87,
     "540p": 1,
     "720p": 106
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15686,
+   "title": "Ray Gunn",
+   "imdb": "tt18270542",
+   "links_before": 16,
+   "links_after": 17,
+   "added_quality": {
+    "2160p": 1
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15820,
+   "title": "On Your Ground",
+   "imdb": "tt44981510",
+   "links_before": 2,
+   "links_after": 5,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 1,
+    "480p": 1,
+    "720p": 1
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
