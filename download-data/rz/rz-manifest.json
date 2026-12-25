@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15825,
- "live_base_head": "282963bb17ffedbcc8672418cf3e9a1185e462d3 (run 20261225T205724Z)",
- "generated": "2026-12-26 (RezFlix run 20261225T205724Z - 3 new RZ titles (#15823,#15824,#15825, 9 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
+ "end_num": 15833,
+ "live_base_head": "0d824fcd04ea9015ea5ab335f508e41e18922ed0 (run 20261225T215708Z)",
+ "generated": "2026-12-26 (RezFlix run 20261225T215708Z - 8 new RZ titles (#15826,#15827,#15828,#15829,#15830,#15831,#15832,#15833, 23 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 939,
-  "movies": 259,
+  "total_titles": 947,
+  "movies": 267,
   "series": 680,
-  "total_links": 52050,
+  "total_links": 52073,
   "by_year": {
-   "2024": 10,
-   "2026": 171,
+   "2024": 12,
+   "2026": 177,
    "2023": 16,
    "2025": 37,
    "2014": 4,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5729,
+   "1080p": 5737,
    "1080p x265": 1,
    "2160p": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 17040,
+   "480p": 17047,
    "540p": 303,
    "544p": 140,
    "576p": 181,
-   "720p": 24085,
+   "720p": 24093,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -10446,6 +10446,94 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36691,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-10-12 Fresh Meat / OMDb 2026 Fresh Meat (dir James A. Janisse) agree. TMDB 1737740 / tt46665146, origin US, votes 4, popularity 3.5538. 3 links (1080p,480p,720p; RezFlix). Persian: 'گوشت تازه' (feed description)."
+  },
+  {
+   "title": "Mr Wonderful",
+   "tmdb": 1511753,
+   "imdb": "tt8738634",
+   "year": 2026,
+   "num": 15826,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36681,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-02-17 Mr. Wonderful / OMDb 2026 Mr. Wonderful (dir Mark David) agree. TMDB 1511753 / tt8738634, origin US, votes 1, popularity 1.2869. 3 links (1080p,480p,720p; RezFlix). Persian: 'آقای شگفت\\u200cانگیز' (feed description)."
+  },
+  {
+   "title": "Dont Leave the Kids Alone",
+   "tmdb": 1339274,
+   "imdb": "tt27871792",
+   "year": 2026,
+   "num": 15827,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36682,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-05-14 Don't Leave the Kids Alone / OMDb 2026 Don't Leave the Kids Alone (dir Emilio Portes) agree. TMDB 1339274 / tt27871792, origin MX, votes 169, popularity 1.232. 3 links (1080p,480p,720p; RezFlix). Persian: 'بچه\\u200cها را تنها نگذار' (feed description)."
+  },
+  {
+   "title": "Lenore",
+   "tmdb": 1503486,
+   "imdb": "tt11597938",
+   "year": 2026,
+   "num": 15828,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36683,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-01-23 Lenore / OMDb 2026 Lenore (dir David Ward) agree. TMDB 1503486 / tt11597938, origin AU, votes 2, popularity 2.3409. 3 links (1080p,480p,720p; RezFlix). Persian: 'لنور' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Minotaur",
+   "tmdb": 848700,
+   "imdb": "tt37118301",
+   "year": 2026,
+   "num": 15829,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36684,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-10-14 Minotaur / OMDb 2026 Minotaur (dir Andrey Zvyagintsev) agree. TMDB 848700 / tt37118301, origin FR, votes 81, popularity 9.7946. 3 links (1080p,480p,720p; RezFlix). Persian: 'مینوتور' (feed description)."
+  },
+  {
+   "title": "Into the Mortal World",
+   "tmdb": 1303336,
+   "imdb": "tt32591517",
+   "year": 2024,
+   "num": 15830,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36686,
+   "identity_note": "Identity verified: feed 2024 / TMDB 2024-07-06 Into The Mortal World / OMDb 2024 Into the Mortal World (dir Ding Zhong) agree. TMDB 1303336 / tt32591517, origin CN, votes 16, popularity 2.2258. 2 links (1080p,720p; YTS). Persian: 'به دنیای فانی' (feed description)."
+  },
+  {
+   "title": "Dad I Want to Talk",
+   "tmdb": 1699756,
+   "imdb": "tt42903440",
+   "year": 2026,
+   "num": 15831,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36687,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-08-20 Dad, I Want to Talk... / OMDb 2026 Ayah, Aku Mau Cerita (dir Danial Rifki) agree. TMDB 1699756 / tt42903440, origin ID, votes 2, popularity 4.0872. 3 links (1080p,480p,720p; RezFlix). Persian: 'بابا می\\u200cخوام یه چیزی بهت بگم' (feed description)."
+  },
+  {
+   "title": "The Last Slap",
+   "tmdb": 1558049,
+   "imdb": "tt38813823",
+   "year": 2026,
+   "num": 15832,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36688,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-01-08 The Last Slap / OMDb 2026 Ultimo schiaffo (dir Matteo Oleotto) agree. TMDB 1558049 / tt38813823, origin IT/SI, votes 11, popularity 2.6476. 3 links (1080p,480p,720p; RezFlix). Persian: 'آخرین سیلی' (feed description)."
+  },
+  {
+   "title": "The French Italian",
+   "tmdb": 1046965,
+   "imdb": "tt22475596",
+   "year": 2024,
+   "num": 15833,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36689,
+   "identity_note": "Identity verified: feed 2024 / TMDB 2024-06-06 The French Italian / OMDb 2024 The French Italian (dir Rachel Wolther) agree. TMDB 1046965 / tt22475596, origin US, votes 1, popularity 0.8604. 3 links (1080p,480p,720p; RezFlix). Persian: 'فرانسوی ایتالیایی' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10690,7 +10778,14 @@
   "movie:1584125",
   "movie:1633056",
   "movie:1395839",
-  "movie:1520453"
+  "movie:1520453",
+  "movie:1511753",
+  "movie:1339274",
+  "movie:1503486",
+  "movie:848700",
+  "movie:1699756",
+  "movie:1558049",
+  "movie:1046965"
  ],
  "queued_titles": [
   {
