@@ -3,13 +3,13 @@
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
  "end_num": 15813,
- "live_base_head": "26b6ca098fa8b0cc57b4ca30dcbc24f514526a1b (run 20261225T115752Z)",
- "generated": "2026-12-25 (RezFlix run 20261225T085725Z - 0 new RZ titles (, 0 links); 1 completions (+3, CAM removed 0); trailers below; no manifest drift)",
+ "live_base_head": "09dd5f82f5e14a620eb5c68f8719f8e3679dd524 (run 20261225T135733Z)",
+ "generated": "2026-12-25 (RezFlix run 20261225T135733Z - 0 new RZ titles (, 0 links); 1 completions (+0, CAM removed 0); trailers below; drift repairs 2)",
  "counts": {
   "total_titles": 934,
   "movies": 255,
   "series": 679,
-  "total_links": 51748,
+  "total_links": 51750,
   "by_year": {
    "2024": 10,
    "2026": 166,
@@ -82,7 +82,7 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5635,
+   "1080p": 5636,
    "1080p x265": 1,
    "240p": 104,
    "360p": 9,
@@ -90,7 +90,7 @@
    "540p": 302,
    "544p": 140,
    "576p": 181,
-   "720p": 23972,
+   "720p": 23973,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -8615,7 +8615,7 @@
    "imdb": "tt38781281",
    "year": 2026,
    "num": 15427,
-   "links": 14,
+   "links": 16,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36358,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB tv 305487 / tt38781281, first aired 2026-11-13, ES origin, vote_count 6, popularity 6.5258. 6 SoftSub mkv links S01E01-E02 x 480p/720p/1080p (sizes are ranges across episodes per the feed حجم lines, so size_bytes null); 0 teasers. Persian name هزارتوی پروانه ها (feed نام پارسی سریال). Section SoftSub per the filename-primary rule (filenames carry '.SoftSub.')."
@@ -10628,7 +10628,8 @@
   "movie:1280784",
   "movie:1645368",
   "movie:1525109",
-  "tv:224377"
+  "tv:224377",
+  "tv:329315"
  ],
  "queued_titles": [
   {
@@ -12779,6 +12780,27 @@
    "links_after": null,
    "added_quality": {
     "480p": 1
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15427,
+   "title": "El laberinto de las mariposas",
+   "imdb": "tt38781281",
+   "links_before": 14,
+   "links_after": 16,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 1,
+    "720p": 1
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
