@@ -128759,6 +128759,68 @@
   },
   "year": 2025
  },
+ "tt36119015": {
+  "imdb": "tt36119015",
+  "num": 15838,
+  "part": 17,
+  "play": [
+   {
+    "encoder": "Simba",
+    "episode": 1,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/tv2/Adultery/fasl1480/Adultery.S01E01.480p.WEB-DL.ValaMovie.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "Simba",
+    "episode": 1,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/tv2/Adultery/fasl1720/Adultery.S01E01.720p.WEB-DL.ValaMovie.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "Simba",
+    "episode": 1,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/tv2/Adultery/fasl11080/Adultery.S01E01.1080p.WEB-DL.ValaMovie.SoftSub.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
+   }
+  ],
+  "title": "Adultery",
+  "tmdb_key": "tv:338641",
+  "type": "tv",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
  "tt36435943": {
   "imdb": "tt36435943",
   "num": 15749,
@@ -135698,6 +135760,21 @@
     "season": null,
     "size_bytes": null,
     "size_text": "1 GB",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "Simba",
+    "episode": null,
+    "group": "SoftSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/new%20film/Mission.Cross.2.2026.480p.NF.WEB-DL.SS.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": null,
+    "size_bytes": null,
+    "size_text": "",
     "sub_status": "unverified"
    }
   ],
@@ -158168,6 +158245,34 @@
     "season": 1,
     "size_bytes": null,
     "size_text": ""
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": 2,
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Karakuyu/Karakuyu.S01E02.HardSub.540p.WEB-DL.Farsi.Sub.Film2Media.mkv",
+    "playit_url": null,
+    "quality": "540p",
+    "quality_label": "540p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "575 MB"
+   },
+   {
+    "encoder": "Film2Media",
+    "episode": 2,
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Series/Karakuyu/Karakuyu.S01E02.HardSub.1080p.WEB-DL.Farsi.Sub.Film2Media.mkv",
+    "playit_url": null,
+    "quality": "1080p",
+    "quality_label": "1080p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "1.72 GB"
    }
   ],
   "title": "Ferda",
