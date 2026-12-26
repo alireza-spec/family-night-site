@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15839,
- "live_base_head": "a43f25b61faab3c17a639f75164d6d5ce28c9934 (run 20261226T145854Z)",
- "generated": "2026-12-26 (RezFlix run 20261226T145854Z - 1 new RZ titles (#15839, 3 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 6)",
+ "end_num": 15843,
+ "live_base_head": "267f2736ca90a352cd1d7428600958016a700f4b (run 20261226T165729Z)",
+ "generated": "2026-12-26 (RezFlix run 20261226T165729Z - 1 new RZ titles (#15843, 28 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 949,
+  "total_titles": 950,
   "movies": 269,
-  "series": 680,
-  "total_links": 52092,
+  "series": 681,
+  "total_links": 52120,
   "by_year": {
    "2024": 12,
    "2026": 178,
    "2023": 16,
-   "2025": 38,
+   "2025": 39,
    "2014": 4,
    "1955": 2,
    "1960": 3,
@@ -82,7 +82,7 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5743,
+   "1080p": 5757,
    "1080p x265": 1,
    "2160p": 1,
    "240p": 104,
@@ -91,7 +91,7 @@
    "540p": 303,
    "544p": 140,
    "576p": 181,
-   "720p": 24100,
+   "720p": 24114,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -10556,6 +10556,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36696,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-18 After the Silence / OMDb 2026 After the Silence (dir Michael Marantz) agree. TMDB 1393964 / tt32637236, origin US, votes 8, popularity 11.1013. 3 links (1080p,480p,720p; RezFlix). Persian: 'پس از سکوت' (feed description)."
+  },
+  {
+   "title": "Iskusstvo soblazna",
+   "tmdb": 289229,
+   "imdb": "tt33298638",
+   "year": 2025,
+   "num": 15843,
+   "links": 28,
+   "quality": "1080p,720p",
+   "rezflix_id": 36674,
+   "identity_note": "Identity verified: feed 2025 / TMDB 2025-04-18 Art of Seduction / OMDb 2025–2026 Iskusstvo soblazna (dir N/A) agree. TMDB 289229 / tt33298638, origin RU, votes 1, popularity 2.4063. 28 links (1080p,720p; RezFlix). Persian: 'هنر اغواگری' (feed description)."
   }
  ],
  "trailer_keys_added": [
