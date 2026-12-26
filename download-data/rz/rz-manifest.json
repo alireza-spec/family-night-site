@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15836,
- "live_base_head": "99b1a2d663efdc84c045cce5193e28b9b1ea6c7d (run 20261226T045731Z)",
- "generated": "2026-12-26 (RezFlix run 20261226T045731Z - 1 new RZ titles (#15836, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15839,
+ "live_base_head": "a43f25b61faab3c17a639f75164d6d5ce28c9934 (run 20261226T145854Z)",
+ "generated": "2026-12-26 (RezFlix run 20261226T145854Z - 1 new RZ titles (#15839, 3 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 6)",
  "counts": {
-  "total_titles": 948,
-  "movies": 268,
+  "total_titles": 949,
+  "movies": 269,
   "series": 680,
-  "total_links": 52076,
+  "total_links": 52092,
   "by_year": {
    "2024": 12,
-   "2026": 177,
+   "2026": 178,
    "2023": 16,
    "2025": 38,
    "2014": 4,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5738,
+   "1080p": 5743,
    "1080p x265": 1,
    "2160p": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 17048,
+   "480p": 17053,
    "540p": 303,
    "544p": 140,
    "576p": 181,
-   "720p": 24094,
+   "720p": 24100,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -212,7 +212,7 @@
    "imdb": "tt39161219",
    "year": 2026,
    "num": 12664,
-   "links": 10,
+   "links": 16,
    "quality": "1080p,720p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
@@ -2082,7 +2082,7 @@
    "imdb": "tt0131179",
    "year": 1996,
    "num": 13039,
-   "links": 1201,
+   "links": 1202,
    "quality": "480p,720p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
@@ -8616,7 +8616,7 @@
    "imdb": "tt38781281",
    "year": 2026,
    "num": 15427,
-   "links": 16,
+   "links": 18,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36358,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB tv 305487 / tt38781281, first aired 2026-11-13, ES origin, vote_count 6, popularity 6.5258. 6 SoftSub mkv links S01E01-E02 x 480p/720p/1080p (sizes are ranges across episodes per the feed حجم lines, so size_bytes null); 0 teasers. Persian name هزارتوی پروانه ها (feed نام پارسی سریال). Section SoftSub per the filename-primary rule (filenames carry '.SoftSub.')."
@@ -10343,7 +10343,7 @@
    "imdb": "tt37813097",
    "year": 2025,
    "num": 15794,
-   "links": 3,
+   "links": 5,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36653,
    "identity_note": "Identity verified: feed 2025 / TMDB 2026-07-02 The Condor Daughter / OMDb 2025 La Hija Cóndor (dir Alvaro Olmos Torrico) agree. TMDB 1459062 / tt37813097, origin BO/UY/PE, votes 3, popularity 1.3122. 3 links (1080p,480p,720p; RezFlix). Persian: 'دختر کندور' (feed description)."
@@ -10409,7 +10409,7 @@
    "imdb": "tt43515101",
    "year": 2026,
    "num": 15821,
-   "links": 3,
+   "links": 5,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36679,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-07-10 All Wishes Come True! / OMDb 2026 All Wishes Come True! (dir Zhengyang Mu) agree. TMDB 1633056 / tt43515101, origin CN, votes 43, popularity 7.9693. 3 links (1080p,480p,720p; ZarFilm). Persian: 'همه آرزوها برآورده می\\u200cشوند' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
@@ -10545,6 +10545,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36692,
    "identity_note": "Identity verified: feed 2025 / TMDB 2025-05-30 Endless Journey of Love / OMDb 2025 Endless Journey of Love (dir Ao Yu, Tienan Zhou, Kuo Liu) agree. TMDB 1155234 / tt35657512, origin CN, votes 79, popularity 2.618. 3 links (1080p,480p,720p; RezFlix). Persian: 'سفر بی\\u200cپایان عشق' (feed description)."
+  },
+  {
+   "title": "After the Silence",
+   "tmdb": 1393964,
+   "imdb": "tt32637236",
+   "year": 2026,
+   "num": 15839,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36696,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-18 After the Silence / OMDb 2026 After the Silence (dir Michael Marantz) agree. TMDB 1393964 / tt32637236, origin US, votes 8, popularity 11.1013. 3 links (1080p,480p,720p; RezFlix). Persian: 'پس از سکوت' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10797,7 +10808,8 @@
   "movie:1699756",
   "movie:1558049",
   "movie:1046965",
-  "movie:1155234"
+  "movie:1155234",
+  "movie:1393964"
  ],
  "queued_titles": [
   {
@@ -13052,6 +13064,64 @@
     "1080p": 1,
     "480p": 1,
     "720p": 1
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 12664,
+   "title": "Valentina and the 12 Signs",
+   "imdb": "tt39161219",
+   "links_before": 10,
+   "links_after": 16,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 13039,
+   "title": "Detective Conan",
+   "imdb": "tt0131179",
+   "links_before": 1201,
+   "links_after": 1202,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15427,
+   "title": "El laberinto de las mariposas",
+   "imdb": "tt38781281",
+   "links_before": 16,
+   "links_after": 18,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15794,
+   "title": "The Condor Daughter",
+   "imdb": "tt37813097",
+   "links_before": 3,
+   "links_after": 5,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15821,
+   "title": "All Wishes Come True",
+   "imdb": "tt43515101",
+   "links_before": 3,
+   "links_after": 5,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 4,
+    "480p": 4,
+    "720p": 5
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
