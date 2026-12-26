@@ -3190,13 +3190,34 @@ function fnP3BakeShard(ds, type, id) {
 function fnP3BakeKey(type, id) { return (type === 'tv' ? 'tv:' : 'movie:') + id; }
 /* null = unknown (not baked / shard failed); a string/array/object =
    the baked answer (an empty keyword array is a KNOWN-empty answer). */
-function fnP3BakeSynopsis(type, id) {
+/* FN-B1 v1 (2026-12-26): batch1 100k film synopses, fine shards
+   b1-syn-{000..255}.json (shard = tmdb_id % 256, ~207KB raw each) so a
+   detail open fetches ONE small shard. Consulted only when the p3 bake
+   misses; existing stored Persian always wins. Fail-open. */
+var B1_P = {};
+function fnB1Shard(prefix, id) {
+  var shard = (Math.abs(+id || 0)) % 256;
+  var name = prefix + '-' + ('00' + shard).slice(-3) + '.json';
+  if (!B1_P[name]) B1_P[name] = fnStaticJson(name, 1).catch(function () { return null; });
+  return B1_P[name];
+}
+function fnB1Lookup(prefix, type, id) {
   if (!id) return Promise.resolve(null);
-  return fnP3BakeShard('syn', type, id).then(function (m) {
+  return fnB1Shard(prefix, id).then(function (m) {
     if (!m || typeof m !== 'object') return null;
     var v = m[fnP3BakeKey(type, id)];
     return (typeof v === 'string' && v) ? v : null;
   }).catch(function () { return null; });
+}
+function fnP3BakeSynopsis(type, id) {
+  if (!id) return Promise.resolve(null);
+  return fnP3BakeShard('syn', type, id).then(function (m) {
+    if (m && typeof m === 'object') {
+      var v = m[fnP3BakeKey(type, id)];
+      if (typeof v === 'string' && v) return v;
+    }
+    return fnB1Lookup('b1-syn', type, id);
+  }).catch(function () { return fnB1Lookup('b1-syn', type, id); });
 }
 function fnP3BakeKeywords(type, id) {
   if (!id) return Promise.resolve(null);
@@ -3299,6 +3320,18 @@ function fnSynHasFa(s) {
 }
 async function fnP3BakeFillOverview(d, type, id) {
   if (!d || !id) return d;
+  /* FN-B1 v1: stored Persian title (titles-fa 256 shards, same data the
+     bot reads) fills a non-Persian detail title before render — no
+     English flash. A TMDB Persian title is never overridden. */
+  try {
+    var _t = d.title || d.name || '';
+    if (!/[\u0600-\u06ff]/.test(_t)) {
+      var _shard = (Math.abs(+id || 0)) % 256;
+      var _m = await fnWithDeadline(fnStaticJson('titles-fa/shard-' + ('00' + _shard).slice(-3) + '.json', 1, 'download-data/'), 3000).catch(function () { return null; });
+      var _fa = _m && _m[(type === 'tv' ? 'tv:' : 'movie:') + id];
+      if (typeof _fa === 'string' && _fa) { if (d.title != null || type !== 'tv') d.title = _fa; if (d.name != null) d.name = _fa; d._b1Title = true; }
+    }
+  } catch (e) {}
   /* FN-TVSYN v1: a stored Persian synopsis wins over an English
      overview too, not only over an empty one — otherwise the detail
      page paints English and live-translates it (Tulsa King flash,
@@ -3816,11 +3849,20 @@ function fnPersianDetails() {
        NOT used (it would mark every work Iranian). */
     fnPersianDetailsPromise = Promise.all([
       fnStaticJson('persian-details.json', 2),
-      fnStaticJson('people-fa.json', 2)
+      fnStaticJson('people-fa.json', 2),
+      fnStaticJson('people-fa-b1.json', 2)
     ]).then(function (res) {
-      var m = res[0], pf = res[1];
+      var m = res[0], pf = res[1], pfB1 = res[2];
       try {
         var names = {};
+        /* FN-B1 v1: batch1 100k people names in people-fa-b1.json
+           (merged people-fa would exceed the 25MiB asset limit);
+           loaded UNDER existing people-fa + curated, existing wins. */
+        var b1Map = (pfB1 && typeof pfB1 === 'object') ? (pfB1.people || pfB1) : null;
+        if (b1Map) Object.keys(b1Map).forEach(function (k) {
+          var v = b1Map[k];
+          if (typeof v === 'string' && v) names[k] = v;
+        });
         var srcMap = (pf && typeof pf === 'object') ? (pf.people || pf) : null;
         if (srcMap) Object.keys(srcMap).forEach(function (k) {
           var v = srcMap[k];
