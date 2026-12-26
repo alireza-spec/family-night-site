@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 324249,
+ "joined": 324288,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1089,
  "mp4_total": 10727,
@@ -39,20 +39,20 @@
    "play_entries": 12728
   },
   {
-   "bytes": 9990668,
+   "bytes": 9991092,
    "entries": 1595,
    "file": "play-index-part-4.json",
    "part": 4,
-   "md5": "c6c3ec4e8c06d7584d2b241ff9369524",
+   "md5": "e0292a3c67e8b83cac3279dcb8814176",
    "play_entries": 15882
   },
   {
-   "bytes": 10297869,
+   "bytes": 10301542,
    "entries": 128,
    "file": "play-index-part-5.json",
    "part": 5,
-   "md5": "f68ca24c0f8d70978ec258af7f121ad0",
-   "play_entries": 17353
+   "md5": "cc44a5d7f6dbd450149ec58a5a88cf6c",
+   "play_entries": 17360
   },
   {
    "bytes": 8355095,
@@ -135,20 +135,20 @@
    "play_entries": 14022
   },
   {
-   "bytes": 8343030,
+   "bytes": 8348747,
    "entries": 738,
    "file": "play-index-part-16.json",
    "part": 16,
-   "md5": "0b45902721a5324f0c999a2e6005df22",
-   "play_entries": 16008
+   "md5": "30b0574a10faacc9d1f3d0d378e9a94a",
+   "play_entries": 16019
   },
   {
-   "bytes": 5778366,
-   "entries": 208,
+   "bytes": 5788346,
+   "entries": 209,
    "file": "play-index-part-17.json",
    "part": 17,
-   "md5": "ff2f63163e52655c91cda651fe62b888",
-   "play_entries": 13492
+   "md5": "19769dfdb5627c4a66eaf59586e38fe1",
+   "play_entries": 13513
   },
   {
    "bytes": 91209,
@@ -157,12 +157,12 @@
    "part": "ao"
   },
   {
-   "bytes": 1351684,
+   "bytes": 1352205,
    "entries": 79,
    "file": "mbm/play-index-mbm.json",
    "part": "mbm",
-   "md5": "457ebab3eac8183c8bb52372ca7bf5f1",
-   "play_entries": 2752
+   "md5": "0cc08ee85abc8972528aabc41ea2c934",
+   "play_entries": 2753
   },
   {
    "bytes": 13437264,
@@ -181,12 +181,12 @@
    "play_entries": 789
   },
   {
-   "bytes": 1826561,
+   "bytes": 1827871,
    "entries": 86,
    "file": "sm/play-index-sm.json",
    "part": "sm",
-   "md5": "534cb8d8e7fad205e1168d3a79e0ac49",
-   "play_entries": 4356
+   "md5": "e1d457c4577804b1e30d2aad0c3e01d6",
+   "play_entries": 4359
   },
   {
    "bytes": 659586,
@@ -209,12 +209,12 @@
    "part": "fh"
   },
   {
-   "bytes": 21775279,
+   "bytes": 21778482,
    "entries": 948,
    "file": "rz/play-index-rz.json",
    "part": "rz",
-   "md5": "576d5f954bcb5450cbaff28a36e8db24",
-   "play_entries": 52128
+   "md5": "3828795c0a11e89482e33e1d264034ef",
+   "play_entries": 52134
   },
   {
    "bytes": 113193,
@@ -233,7 +233,7 @@
    "play_entries": 0
   }
  ],
- "total_entries": 15353,
- "total_play_entries": 330377,
+ "total_entries": 15354,
+ "total_play_entries": 330416,
  "unjoined": 3823
 }
