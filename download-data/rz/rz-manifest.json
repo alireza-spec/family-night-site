@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15833,
- "live_base_head": "0d824fcd04ea9015ea5ab335f508e41e18922ed0 (run 20261225T215708Z)",
- "generated": "2026-12-26 (RezFlix run 20261225T215708Z - 8 new RZ titles (#15826,#15827,#15828,#15829,#15830,#15831,#15832,#15833, 23 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15836,
+ "live_base_head": "99b1a2d663efdc84c045cce5193e28b9b1ea6c7d (run 20261226T045731Z)",
+ "generated": "2026-12-26 (RezFlix run 20261226T045731Z - 1 new RZ titles (#15836, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 947,
-  "movies": 267,
+  "total_titles": 948,
+  "movies": 268,
   "series": 680,
-  "total_links": 52073,
+  "total_links": 52076,
   "by_year": {
    "2024": 12,
    "2026": 177,
    "2023": 16,
-   "2025": 37,
+   "2025": 38,
    "2014": 4,
    "1955": 2,
    "1960": 3,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5737,
+   "1080p": 5738,
    "1080p x265": 1,
    "2160p": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 17047,
+   "480p": 17048,
    "540p": 303,
    "544p": 140,
    "576p": 181,
-   "720p": 24093,
+   "720p": 24094,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -10534,6 +10534,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36689,
    "identity_note": "Identity verified: feed 2024 / TMDB 2024-06-06 The French Italian / OMDb 2024 The French Italian (dir Rachel Wolther) agree. TMDB 1046965 / tt22475596, origin US, votes 1, popularity 0.8604. 3 links (1080p,480p,720p; RezFlix). Persian: 'فرانسوی ایتالیایی' (feed description)."
+  },
+  {
+   "title": "Endless Journey of Love",
+   "tmdb": 1155234,
+   "imdb": "tt35657512",
+   "year": 2025,
+   "num": 15836,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36692,
+   "identity_note": "Identity verified: feed 2025 / TMDB 2025-05-30 Endless Journey of Love / OMDb 2025 Endless Journey of Love (dir Ao Yu, Tienan Zhou, Kuo Liu) agree. TMDB 1155234 / tt35657512, origin CN, votes 79, popularity 2.618. 3 links (1080p,480p,720p; RezFlix). Persian: 'سفر بی\\u200cپایان عشق' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10785,7 +10796,8 @@
   "movie:848700",
   "movie:1699756",
   "movie:1558049",
-  "movie:1046965"
+  "movie:1046965",
+  "movie:1155234"
  ],
  "queued_titles": [
   {
