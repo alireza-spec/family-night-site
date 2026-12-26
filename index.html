@@ -889,6 +889,8 @@ box-shadow:0 0 26px rgba(229,169,60,.28),inset 0 0 14px rgba(0,0,0,.65);animatio
 .eps{display:flex;flex-direction:column;gap:.6rem}
 .ep{display:flex;gap:.9rem;background:var(--surface2);border:1px solid var(--line);border-radius:var(--r-lg);padding:.6rem;align-items:center;text-align:right;width:100%}
 .ep img{width:7.2rem;aspect-ratio:16/9;object-fit:cover;border-radius:.6rem;flex:none;background:var(--surface3)}
+.ep img.epposter{object-position:50% 22%}
+.ep .eprate{color:var(--gold);font-weight:800;white-space:nowrap;unicode-bidi:isolate}
 .ep .n{font-family:var(--display);color:var(--gold2);font-weight:800;font-size:.8rem}
 .ep b{font-size:.9rem}
 .ep p{margin:.15rem 0 0;color:var(--pearl);font-size:.78rem;line-height:1.7;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -3398,13 +3400,94 @@ function fnP3BakeCredits(d, en) {
    qualities for this episode in the meta line when the play rows
    have them. data-trtxt keeps the standing live translation sweep
    working on baked English names/overviews. */
-function fnP3BakeEpRowHTML(ep, quals, d) {
+/* FN-EP-POSTER-RATE v1 (2026-12-26): episode-row poster fallback +
+   real episode rating. A row with no still shows the season poster,
+   else the series poster; the rating is the episode's own TMDB
+   vote_average only — 0/absent renders nothing, never a made-up
+   number. ep[6] is read when a future bake carries the vote. */
+function fnEpRateNum(v) {
+  var n = (typeof v === 'number') ? v : parseFloat(v);
+  return (isFinite(n) && n > 0) ? n : 0;
+}
+function fnEpRateHTML(v) {
+  var n = fnEpRateNum(v);
+  return n ? '<span class="eprate">⭐ ' + n.toFixed(1) + '</span>' : '';
+}
+function fnEpFallbackPoster(d, seasonNum, seasonPoster) {
+  if (seasonPoster) return seasonPoster;
+  var seasons = (d && d.seasons) || [];
+  for (var i = 0; i < seasons.length; i++) {
+    if (+seasons[i].season_number === +seasonNum && seasons[i].poster_path) return seasons[i].poster_path;
+  }
+  var enSeasons = (d && d._en && d._en.seasons) || [];
+  for (var j = 0; j < enSeasons.length; j++) {
+    if (+enSeasons[j].season_number === +seasonNum && enSeasons[j].poster_path) return enSeasons[j].poster_path;
+  }
+  return (d && d.poster_path) || '';
+}
+function fnEpImgHTML(still, fallbackPoster) {
+  if (still) return '<img loading="lazy" data-ep-img="still" src="' + IMG(still, 'w300') + '" alt="">';
+  if (fallbackPoster) return '<img loading="lazy" class="epposter" data-ep-img="poster" src="' + IMG(fallbackPoster, 'w300') + '" alt="">';
+  return '<img data-ep-img="empty" alt="">';
+}
+var FN_EP_LIVE_P = {};
+/* Baked rows carry no vote/season poster in the p3-ep tuple, so one
+   cached live season call (same-origin TMDB proxy, en-US: vote and
+   poster paths are language-independent) fills the real rating and
+   the season poster in place. Fail-open: rows already show the
+   detail's season/series poster, and an unrated episode stays
+   numberless. A newer season render wins (render-token guard). */
+function fnEpEnrichBakedRows(epsBox, d, seasonNum, renderTok) {
+  if (!epsBox || !d || !d.id || typeof tmdb !== 'function') return;
+  var key = d.id + ':' + seasonNum;
+  if (!FN_EP_LIVE_P[key]) {
+    FN_EP_LIVE_P[key] = tmdb('tv/' + d.id + '/season/' + seasonNum, {}, 'en-US').catch(function () { return null; });
+  }
+  FN_EP_LIVE_P[key].then(function (sd) {
+    if (!sd || epsBox._fnEpRender !== renderTok) return;
+    var byNum = {};
+    (sd.episodes || []).forEach(function (e) { byNum[e.episode_number] = e; });
+    epsBox.querySelectorAll('button.ep[data-ep]').forEach(function (row) {
+      var e = byNum[+row.dataset.ep];
+      if (!e) return;
+      var img = row.querySelector('img[data-ep-img]');
+      if (img && img.dataset.epImg !== 'still') {
+        var want = e.still_path || sd.poster_path || '';
+        if (want) {
+          img.src = IMG(want, 'w300');
+          img.dataset.epImg = e.still_path ? 'still' : 'poster';
+          img.classList.toggle('epposter', !e.still_path);
+        }
+      }
+      var rate = fnEpRateNum(e.vote_average);
+      if (rate && !row.querySelector('.eprate')) {
+        var meta = row.querySelector('.epmeta');
+        if (!meta) {
+          meta = document.createElement('span');
+          meta.className = 'epmeta';
+          var flex = row.querySelector('span[style]');
+          var ov = flex ? flex.querySelector('p') : null;
+          if (flex) { if (ov) flex.insertBefore(meta, ov); else flex.appendChild(meta); }
+        }
+        if (meta) {
+          if (meta.textContent) meta.appendChild(document.createTextNode(' · '));
+          var rs = document.createElement('span');
+          rs.className = 'eprate';
+          rs.textContent = '⭐ ' + rate.toFixed(1);
+          meta.appendChild(rs);
+        }
+      }
+    });
+  }).catch(function () {});
+}
+function fnP3BakeEpRowHTML(ep, quals, d, seasonNum) {
   var num = ep[0], nm = ep[1] || '', ov = ep[2] || '', air = ep[3] || '', rt = ep[4] || '', st = ep[5] || '';
   var showNm = nm && !fnEpNameIsGeneric(nm, num);
   var meta = [air ? 'پخش: ' + air : '', rt ? rt + ' دقیقه' : '', (quals && quals.length) ? quals.join(' · ') : ''].filter(Boolean).join(' · ');
-  return '<button class="ep" data-ep="' + num + '">' + (st ? '<img loading="lazy" src="' + IMG(st, 'w300') + '" alt="">' : '<img alt="">')
+  var rate = fnEpRateHTML(ep[6]);
+  return '<button class="ep" data-ep="' + num + '">' + fnEpImgHTML(st, fnEpFallbackPoster(d, seasonNum))
     + '<span style="flex:1;min-width:0"><span class="n">قسمت E' + num + '</span>' + (showNm ? ' <b data-trtxt="' + esc(nm) + '">' + esc(nm) + '</b>' : '')
-    + (meta ? '<span class="epmeta">' + esc(meta) + '</span>' : '')
+    + ((meta || rate) ? '<span class="epmeta">' + esc(meta) + (meta && rate ? ' · ' : '') + rate + '</span>' : '')
     + (ov ? '<p data-trtxt="' + esc(ov) + '">' + esc(ov) + '</p>' : '') + '</span>'
     + '<span class="playic"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></button>';
 }
@@ -10467,14 +10550,17 @@ async function loadDetailEpisodes(d, token) {
       var _count = _rec[1] || 0, _eps = _rec[2] || null;
       var _play = (_p3ep.p && (_p3ep.p[String(n)] || _p3ep.p[n])) || {};
       if (_eps && _eps.length) {
-        epsBox.innerHTML = _eps.map(function (ep) { return fnP3BakeEpRowHTML(ep, _play[String(ep[0])] || _play[ep[0]] || null, d); }).join('');
+        epsBox.innerHTML = _eps.map(function (ep) { return fnP3BakeEpRowHTML(ep, _play[String(ep[0])] || _play[ep[0]] || null, d, n); }).join('');
       } else if (_count > 0) {
         var _rows = [];
-        for (var _i = 1; _i <= _count; _i++) _rows.push(fnP3BakeEpRowHTML([_i, '', '', '', '', ''], _play[String(_i)] || _play[_i] || null, d));
+        for (var _i = 1; _i <= _count; _i++) _rows.push(fnP3BakeEpRowHTML([_i, '', '', '', '', ''], _play[String(_i)] || _play[_i] || null, d, n));
         epsBox.innerHTML = _rows.join('');
       } else {
         epsBox.innerHTML = '<div class="state">قسمتی برای این فصل ثبت نشده است.</div>';
       }
+      /* FN-EP-POSTER-RATE v1: real vote + season poster fill-in. */
+      epsBox._fnEpRender = (epsBox._fnEpRender || 0) + 1;
+      fnEpEnrichBakedRows(epsBox, d, n, epsBox._fnEpRender);
       /* FN-R18: batch-translate this season's episodes, then
          pre-translate the following seasons in the background. */
       fnTranslateEpBox(epsBox).then(function () {
@@ -10525,7 +10611,8 @@ async function loadDetailEpisodes(d, token) {
           overview: ep.overview || en.overview || '',
           still_path: ep.still_path || en.still_path || '',
           air_date: ep.air_date || en.air_date || '',
-          runtime: ep.runtime || en.runtime || ''
+          runtime: ep.runtime || en.runtime || '',
+          vote_average: fnEpRateNum(ep.vote_average) || fnEpRateNum(en.vote_average)
         });
       });
       /* FN-EPSYN v1: baked Persian episode synopses override English
@@ -10540,13 +10627,15 @@ async function loadDetailEpisodes(d, token) {
         });
       } catch (e) {}
       if (token !== detailToken) return;
+      const _seasonPoster = (sd && sd.poster_path) || (enS && enS.poster_path) || (faS && faS.poster_path) || '';
       epsBox.innerHTML = eps.length ? eps.map(ep => {
         const nm = ep.name || '';
         const showNm = nm && !fnEpNameIsGeneric(nm, ep.episode_number);
         const meta = [ep.air_date ? 'پخش: ' + ep.air_date : '', ep.runtime ? ep.runtime + ' دقیقه' : ''].filter(Boolean).join(' · ');
-        return '<button class="ep" data-ep="' + ep.episode_number + '">' + (ep.still_path ? '<img loading="lazy" src="' + IMG(ep.still_path, 'w300') + '" alt="">' : '<img alt="">')
+        const rate = fnEpRateHTML(ep.vote_average);
+        return '<button class="ep" data-ep="' + ep.episode_number + '">' + fnEpImgHTML(ep.still_path, fnEpFallbackPoster(d, n, _seasonPoster))
           + '<span style="flex:1;min-width:0"><span class="n">قسمت E' + ep.episode_number + '</span>' + (showNm ? ' <b data-trtxt="' + esc(nm) + '">' + esc(nm) + '</b>' : '')
-          + (meta ? '<span class="epmeta">' + esc(meta) + '</span>' : '')
+          + ((meta || rate) ? '<span class="epmeta">' + esc(meta) + (meta && rate ? ' · ' : '') + rate + '</span>' : '')
           + (ep.overview ? '<p data-trtxt="' + esc(ep.overview) + '">' + esc(ep.overview) + '</p>' : '') + '</span>'
           + '<span class="playic"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></button>';
       }).join('')
@@ -21047,7 +21136,7 @@ function dlaFiltered() {
    a deploy keeps the old JS in memory; max-age=0 only revalidates on
    document load). Bump on every shell change; the next phone report
    must quote this value. */
-window.FN_SHELL_VERSION = 'r25-20261225';
+window.FN_SHELL_VERSION = 'r26-20261226';
 /* FN-R15: stamp the footer/About version HERE too — the boot snippet
    runs before this definition executes, so it read 'unknown'. */
 try { var _sv3 = document.querySelector('#fn-shell-ver'); if (_sv3) _sv3.textContent = window.FN_SHELL_VERSION; var _sv4 = document.querySelector('#fn-shell-ver2'); if (_sv4) _sv4.textContent = window.FN_SHELL_VERSION; } catch (e) {}
