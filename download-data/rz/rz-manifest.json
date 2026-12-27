@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15848,
- "live_base_head": "d347ac5aac7025e71fd1dc690d41bfb43c443672 (run 20261227T095746Z)",
- "generated": "2026-12-27 (RezFlix run 20261227T095746Z - 2 new RZ titles (#15847,#15848, 5 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15850,
+ "live_base_head": "b8c0acf092cf2aa261bc8ae5580e025f4d12f96e (run 20261227T121302Z)",
+ "generated": "2026-12-27 (RezFlix run 20261227T121302Z - 2 new RZ titles (#15849,#15850, 6 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 953,
-  "movies": 272,
+  "total_titles": 955,
+  "movies": 274,
   "series": 681,
-  "total_links": 52148,
+  "total_links": 52154,
   "by_year": {
    "2024": 12,
    "2026": 180,
    "2023": 16,
-   "2025": 40,
+   "2025": 41,
    "2014": 4,
    "1955": 2,
    "1960": 3,
@@ -46,7 +46,7 @@
    "1989": 5,
    "1990": 9,
    "1998": 22,
-   "1991": 7,
+   "1991": 8,
    "1992": 7,
    "1993": 9,
    "1994": 13,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5764,
+   "1080p": 5766,
    "1080p x265": 1,
    "2160p": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 17060,
+   "480p": 17062,
    "540p": 304,
    "544p": 140,
    "576p": 181,
-   "720p": 24123,
+   "720p": 24125,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -10600,6 +10600,28 @@
    "quality": "CAM 1080p,CAM 720p",
    "rezflix_id": 36701,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-23 Jumanji: Open World / OMDb 2026 Jumanji: Open World (dir Jake Kasdan) agree. TMDB 1260649 / tt26735127, origin US, votes 67, popularity 164.0736. 2 links (CAM 1080p,CAM 720p; Film2Media). Persian: 'جومانجی دنیای آزاد' (feed description)."
+  },
+  {
+   "title": "New Money",
+   "tmdb": 1528901,
+   "imdb": "tt37923632",
+   "year": 2025,
+   "num": 15849,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36702,
+   "identity_note": "Identity verified: feed 2025 / TMDB 2025-10-07 New Money / OMDb 2025 Uus raha (dir Rain Rannu) agree. TMDB 1528901 / tt37923632, origin EE, votes 3, popularity 0.8208. 3 links (1080p,480p,720p; Film2Media). Persian: 'پول جدید' (feed description)."
+  },
+  {
+   "title": "Dragon Ball Z Lord Slug",
+   "tmdb": 39102,
+   "imdb": "tt0142244",
+   "year": 1991,
+   "num": 15850,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36703,
+   "identity_note": "Identity verified: feed 1991 / TMDB 1991-03-19 Dragon Ball Z: Lord Slug / OMDb 2001 Dragon Ball Z: Lord Slug (dir Mitsuo Hashimoto) agree. TMDB 39102 / tt0142244, origin JP, votes 611, popularity 6.4401. 3 links (1080p,480p,720p; ZarFilm). Persian: 'دراگون بال زد: لرد اسلاگ' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -10856,7 +10878,9 @@
   "movie:1393964",
   "movie:1145110",
   "movie:1204889",
-  "movie:1260649"
+  "movie:1260649",
+  "movie:1528901",
+  "movie:39102"
  ],
  "queued_titles": [
   {
