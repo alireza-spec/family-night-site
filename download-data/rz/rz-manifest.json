@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15846,
- "live_base_head": "1652d3af4b3b18171f254afb6712c8ca9dbd4746 (run 20261226T225744Z)",
- "generated": "2026-12-27 (RezFlix run 20261226T225744Z - 1 new RZ titles (#15846, 2 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 7)",
+ "end_num": 15848,
+ "live_base_head": "d347ac5aac7025e71fd1dc690d41bfb43c443672 (run 20261227T095746Z)",
+ "generated": "2026-12-27 (RezFlix run 20261227T095746Z - 2 new RZ titles (#15847,#15848, 5 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 951,
-  "movies": 270,
+  "total_titles": 953,
+  "movies": 272,
   "series": 681,
-  "total_links": 52143,
+  "total_links": 52148,
   "by_year": {
    "2024": 12,
-   "2026": 179,
+   "2026": 180,
    "2023": 16,
-   "2025": 39,
+   "2025": 40,
    "2014": 4,
    "1955": 2,
    "1960": 3,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5763,
+   "1080p": 5764,
    "1080p x265": 1,
    "2160p": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 17059,
+   "480p": 17060,
    "540p": 304,
    "544p": 140,
    "576p": 181,
-   "720p": 24122,
+   "720p": 24123,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -100,9 +100,9 @@
    "BluRay 480p Film2Media": 1,
    "BluRay 720p": 1,
    "BluRay 720p YIFY": 1,
-   "CAM 1080p": 122,
+   "CAM 1080p": 123,
    "CAM 480p": 5,
-   "CAM 720p": 41,
+   "CAM 720p": 42,
    "CAM ?": 4,
    "Cam 1080p": 1,
    "HDCAM 1080p": 1,
@@ -10578,6 +10578,28 @@
    "quality": "CAM 480p,CAM 720p",
    "rezflix_id": 36698,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-23 King / OMDb 2026 King (dir Siddharth Anand) agree. TMDB 1145110 / tt28228084, origin IN, votes 17, popularity 169.4161. 2 links (CAM 480p,CAM 720p; RezFlix). Persian: 'پادشاه' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Crypto Man",
+   "tmdb": 1204889,
+   "imdb": "tt35311650",
+   "year": 2025,
+   "num": 15847,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36700,
+   "identity_note": "Identity verified: feed 2025 / TMDB 2025-01-15 Crypto Man / OMDb 2025 Crypto Man (dir Harry Hyun) agree. TMDB 1204889 / tt35311650, origin KR, votes 7, popularity 1.7178. 3 links (1080p,480p,720p; Film2Media). Persian: 'مرد رمزنگار' (feed description)."
+  },
+  {
+   "title": "Jumanji: Open World",
+   "tmdb": 1260649,
+   "imdb": "tt26735127",
+   "year": 2026,
+   "num": 15848,
+   "links": 2,
+   "quality": "CAM 1080p,CAM 720p",
+   "rezflix_id": 36701,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-23 Jumanji: Open World / OMDb 2026 Jumanji: Open World (dir Jake Kasdan) agree. TMDB 1260649 / tt26735127, origin US, votes 67, popularity 164.0736. 2 links (CAM 1080p,CAM 720p; Film2Media). Persian: 'جومانجی دنیای آزاد' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10832,7 +10854,9 @@
   "movie:1046965",
   "movie:1155234",
   "movie:1393964",
-  "movie:1145110"
+  "movie:1145110",
+  "movie:1204889",
+  "movie:1260649"
  ],
  "queued_titles": [
   {
