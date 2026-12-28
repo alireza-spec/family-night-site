@@ -11381,6 +11381,34 @@ function dlHideCam(list) {
   if (!hasGood) return list;
   return list.filter(function (r) { return !dlIsCam(r); });
 }
+/* FN-DEADHOST v1 (2026-12-28, host-health run 450): 7 abrtech hosts are
+   proven dead (503 since 2026-12-07..10, 392-437 consecutive dead runs,
+   88,498 play links). Their options are HIDDEN when a non-dead option
+   exists for the same work/episode/version group, and sorted LAST when
+   they are the only option (nothing deleted, a work never vanishes).
+   bvxbbajdhgxd9g87jwb463wx.abrtech.top (125,189 play links) is alive but
+   flapping 502/timeout: demoted below every other host, never hidden.
+   Unproven hosts (dlserver family etc.) keep their exact current
+   position: class 0, stable order. archive.org left alone (1 sample
+   404 only). Display/order only: stream vs download and mkv vs mp4 are
+   never mixed, playback still uses only the direct play_url. */
+var FN_DEAD_HOSTS = { 'qpd2b8fxntfab8d5s3n9qtnc.abrtech.top': 1, 'bnrhd3fvb374s4bkwzxm54xf.abrtech.top': 1, 'gnjx4q9pgkzymnchqbc3fy74.abrtech.top': 1, 'ymnyrfzzs84wqjrdxmmh85rn.abrtech.top': 1, 'zz6rb5sa7t84cqpedeeqwjw5.abrtech.top': 1, '8u2b7r5zyxq4ng4dcg3bgh4q.abrtech.top': 1, 'hg4qjjmsn69twmtjk8va28kd.abrtech.top': 1 };
+var FN_UNSTABLE_HOSTS = { 'bvxbbajdhgxd9g87jwb463wx.abrtech.top': 1 };
+function fnHostClass(url) {
+  var m = String(url || '').match(/^[a-z][a-z0-9+.-]*:\/\/([^\/?#:]+)/i);
+  if (!m) return 0;
+  var h = m[1].toLowerCase();
+  if (FN_DEAD_HOSTS[h]) return 2;
+  if (FN_UNSTABLE_HOSTS[h]) return 1;
+  return 0;
+}
+function dlHideDead(list) {
+  /* per version label: dead links hide only when THAT label has a
+     non-dead link; a dead-only label keeps its links (sorted last). */
+  var aliveLabel = {};
+  list.forEach(function (r) { if (fnHostClass(r.x && r.x.url) < 2) aliveLabel[r.label] = 1; });
+  return list.filter(function (r) { return fnHostClass(r.x && r.x.url) < 2 || !aliveLabel[r.label]; });
+}
 
 function sizeToMB(s) { const m = String(s || '').match(/([\d.]+)\s*(GB|MB)/i); if (!m) return 0; return m[2].toUpperCase() === 'GB' ? parseFloat(m[1]) * 1024 : parseFloat(m[1]); }
 function fmtTotalMB(mb) { return mb >= 1024 ? (mb / 1024).toFixed(2) + ' GB' : Math.round(mb) + ' MB'; }
@@ -11482,7 +11510,8 @@ function dlLinkSel(l) {
   return { url: l.x.url, res: l.sp.res, size: l.x.size, group: l.label, source: l.sp.source, codec: l.sp.codec, enc: l.sp.enc, ext: l.sp.ext, s1: !!l.s1 };
 }
 function dlSortLinksDesc(a, b) {
-  return sizeToMB(b.x.size) - sizeToMB(a.x.size)
+  return fnHostClass(a.x.url) - fnHostClass(b.x.url) /* FN-DEADHOST v1 */
+    || sizeToMB(b.x.size) - sizeToMB(a.x.size)
     || resRank(parseDlSpecs(b.x).res) - resRank(parseDlSpecs(a.x).res)
     || String(a.x.quality || '').localeCompare(String(b.x.quality || ''));
 }
@@ -11604,7 +11633,7 @@ function dlTilesHtml(rec, opts) {
      dlHideCam). Applied here — before the header counts, total size,
      copy-all list and tiles are built — so every number and every tile
      sees the same visible set. */
-  all = dlHideCam(all);
+  all = dlHideDead(dlHideCam(all)); /* FN-DEADHOST v1 */
   var isSeries = all.some(function (r) { return r.x.season || r.x.episode; });
   var totalMB = all.reduce(function (s, r) { return s + sizeToMB(r.x.size); }, 0);
   var allUrls = all.map(function (r) { return r.x.url; });
@@ -11716,7 +11745,7 @@ function dlSeriesHtml(groups, posterUrl, title, ctx) {
   });
   /* FN-CAM-HIDE v1: per episode — hide CAM links when THAT episode
      has a good encode; a CAM-only episode keeps its CAM links. */
-  Object.keys(eps).forEach(function (k) { eps[k].links = dlHideCam(eps[k].links); });
+  Object.keys(eps).forEach(function (k) { eps[k].links = dlHideDead(dlHideCam(eps[k].links)); }); /* FN-DEADHOST v1 */
   /* FN-SM-SRC v1: an SM box shows the SM code in the episode sheets, not
      the file's encoder token — the `all` override (E7a) never reaches here:
      dlSeriesHtml parses its own specs per link. */
@@ -13596,7 +13625,8 @@ function fnPlayOrd(n) { n = +n || 0; return (n >= 1 && n <= FN_ORD.length) ? FN_
 function fnPlayResRank(r) { try { return resRank(r); } catch (e) { return ({ '2160p': 6, '1440p': 5, '1080p': 4, '720p': 3, '576p': 2, '480p': 1, '360p': 0 })[r] != null ? ({ '2160p': 6, '1440p': 5, '1080p': 4, '720p': 3, '576p': 2, '480p': 1, '360p': 0 })[r] : -1; } }
 function fnPlaySizeMB(p) { try { return sizeToMB(p.size_text || ''); } catch (e) { var m = String(p.size_text || '').match(/([\d.]+)\s*(GB|MB|KB)/i); if (!m) return 0; var u = m[2].toUpperCase(); return u === 'GB' ? parseFloat(m[1]) * 1024 : u === 'MB' ? parseFloat(m[1]) : parseFloat(m[1]) / 1024; } }
 function fnPlaySort(a, b) {
-  var d = fnPlayResRank(fnPlayResOf(b)) - fnPlayResRank(fnPlayResOf(a)); if (d) return d;
+  var d = fnHostClass(a.play_url) - fnHostClass(b.play_url); if (d) return d; /* FN-DEADHOST v1 */
+  d = fnPlayResRank(fnPlayResOf(b)) - fnPlayResRank(fnPlayResOf(a)); if (d) return d;
   var sp = { 'BluRay': 4, 'WEB-DL': 3, 'WEBRip': 2, 'HDTV': 1 };
   d = (sp[fnPlaySourceOf(b)] || 0) - (sp[fnPlaySourceOf(a)] || 0); if (d) return d;
   d = fnPlaySizeMB(b) - fnPlaySizeMB(a); if (d) return d;
@@ -13681,6 +13711,12 @@ function fnPlayVisibleRows(rows) {
     g = groups[order[gi]]; hasGood = false;
     for (i = 0; i < g.length; i++) if (!fnPlayIsCamRow(list[g[i]])) { hasGood = true; break; }
     for (i = 0; i < g.length; i++) if (!hasGood || !fnPlayIsCamRow(list[g[i]])) keep[g[i]] = 1;
+    /* FN-DEADHOST v1: within this episode, per version group, dead-host
+       rows hide when the group has a non-dead row; dead-only groups
+       keep theirs (fnPlaySort puts them last). */
+    var aliveGrp = {};
+    for (i = 0; i < g.length; i++) if (keep[g[i]] && fnHostClass(list[g[i]].play_url) < 2) aliveGrp[list[g[i]].group || ''] = 1;
+    for (i = 0; i < g.length; i++) if (keep[g[i]] && fnHostClass(list[g[i]].play_url) === 2 && aliveGrp[list[g[i]].group || '']) delete keep[g[i]];
   }
   var out = [];
   for (i = 0; i < list.length; i++) if (keep[i]) out.push(list[i]);
