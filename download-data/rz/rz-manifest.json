@@ -3,13 +3,13 @@
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
  "end_num": 15867,
- "live_base_head": "4125e87f7c9cde48f2e936f225d601a1f5f354c3 (run 20261228T152315Z)",
- "generated": "2026-12-28 (RezFlix run 20261228T152315Z - 1 new RZ titles (#15867, 18 links); 2 completions (+0, CAM removed 0); trailers below; drift repairs 6)",
+ "live_base_head": "2f27c957c50cb346239720391026b0b23f095e3b (run 20261228T172452Z, rebased over deadhost 2f27c957)",
+ "generated": "2026-12-28 (RezFlix run 20261228T172452Z - 0 new RZ titles; 1 completion #13430 Monogatari +54 SoftSub S03 links; drift repairs 1)",
  "counts": {
   "total_titles": 959,
   "movies": 277,
   "series": 682,
-  "total_links": 52234,
+  "total_links": 52288,
   "by_year": {
    "2024": 12,
    "2026": 184,
@@ -82,7 +82,7 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5794,
+   "1080p": 5822,
    "1080p x265": 1,
    "2160p": 1,
    "240p": 104,
@@ -91,7 +91,7 @@
    "540p": 304,
    "544p": 140,
    "576p": 181,
-   "720p": 24159,
+   "720p": 24185,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -5931,8 +5931,8 @@
    "imdb": "tt1480925",
    "year": 2009,
    "num": 13430,
-   "links": 15,
-   "quality": "720p",
+   "links": 69,
+   "quality": "1080p,720p",
    "rezflix_id": 13980,
    "identity_note": "TMDB+IMDb+OMDb agree (feed 2009, tmdb 46195, tt1480925). Persian name مونوگاتاری."
   },
@@ -13471,6 +13471,18 @@
     "Cam 1080p": -1
    },
    "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 13430,
+   "title": "Monogatari",
+   "imdb": "tt1480925",
+   "links_before": 15,
+   "links_after": 69,
+   "added_quality": {
+    "1080p": 28,
+    "720p": 26
+   },
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
   }
  ],
  "sources_check_2026_12_04_1526": {
