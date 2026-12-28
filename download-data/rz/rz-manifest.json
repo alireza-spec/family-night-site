@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15856,
- "live_base_head": "38753f73dbfc5c92aa137da1410dbadd1a721cef (run 20261228T071307Z)",
- "generated": "2026-12-28 (RezFlix run 20261228T071307Z - 0 new RZ titles (, 0 links); 1 completions (+2, CAM removed 0); trailers below; drift repairs 3)",
+ "end_num": 15867,
+ "live_base_head": "4125e87f7c9cde48f2e936f225d601a1f5f354c3 (run 20261228T152315Z)",
+ "generated": "2026-12-28 (RezFlix run 20261228T152315Z - 1 new RZ titles (#15867, 18 links); 2 completions (+0, CAM removed 0); trailers below; drift repairs 6)",
  "counts": {
-  "total_titles": 958,
+  "total_titles": 959,
   "movies": 277,
-  "series": 681,
-  "total_links": 52197,
+  "series": 682,
+  "total_links": 52234,
   "by_year": {
    "2024": 12,
-   "2026": 183,
+   "2026": 184,
    "2023": 16,
    "2025": 41,
    "2014": 4,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5780,
+   "1080p": 5794,
    "1080p x265": 1,
    "2160p": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 17071,
+   "480p": 17083,
    "540p": 304,
    "544p": 140,
    "576p": 181,
-   "720p": 24145,
+   "720p": 24159,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -100,11 +100,10 @@
    "BluRay 480p Film2Media": 1,
    "BluRay 720p": 1,
    "BluRay 720p YIFY": 1,
-   "CAM 1080p": 123,
+   "CAM 1080p": 122,
    "CAM 480p": 5,
-   "CAM 720p": 42,
+   "CAM 720p": 41,
    "CAM ?": 4,
-   "Cam 1080p": 1,
    "HDCAM 1080p": 1,
    "HDCAM 720p": 1,
    "WEB-DL 1080p": 145,
@@ -168,7 +167,7 @@
    "imdb": "tt32558705",
    "year": 2026,
    "num": 12564,
-   "links": 5,
+   "links": 7,
    "quality": "CAM 1080p,CAM 720p,Cam 1080p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
@@ -8990,7 +8989,7 @@
    "imdb": "tt31614143",
    "year": 2026,
    "num": 15490,
-   "links": 42,
+   "links": 48,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36408,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-10 'The Murder of JonBenét Ramsey' / OMDb 2026 'The Murder of JonBenét Ramsey' all agree. TMDB 270596 / tt31614143, first aired 2026-12-10, origin US, vote_count 1, popularity 9.6862. 6 SoftSub mkv (S01E01+E02 x 480p/720p/1080p WEB-DL, Film2Media) + 1 teaser. Persian name in the feed description: 'قتل جان‌بنت رمزی' (not used in the H3 record — search row carries it)."
@@ -9243,7 +9242,7 @@
    "imdb": "tt37593192",
    "year": 2026,
    "num": 15513,
-   "links": 16,
+   "links": 21,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36449,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-11 Bad Day / OMDb 2026 Bad Day all agree. TMDB 1515392 / tt37593192, released 2026-12-11, origin US, vote_count 14, popularity 8.4007. 3 SoftSub mkv (480p Pahe / 720p+1080p YIFY, Film2Media; sizes 450 MB / 940 MB / 2 GB). Persian name in the feed description: 'روز بد' (search row only)."
@@ -9331,7 +9330,7 @@
    "imdb": "tt42690877",
    "year": 2026,
    "num": 15521,
-   "links": 5,
+   "links": 8,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36454,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-11-01 Death Before Dawn / OMDb 2026 Death Before Dawn (dir Matthew Garvin) all agree. TMDB 1873338 / tt42690877, released 2026-11-01, origin US, vote_count 2, popularity 4.1077. 2 links (1080p,720p; Film2Media). Persian name in the feed description: 'مرگ قبل از سپیده دم' (search row only)."
@@ -10541,7 +10540,7 @@
    "imdb": "tt35657512",
    "year": 2025,
    "num": 15836,
-   "links": 3,
+   "links": 6,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36692,
    "identity_note": "Identity verified: feed 2025 / TMDB 2025-05-30 Endless Journey of Love / OMDb 2025 Endless Journey of Love (dir Ao Yu, Tienan Zhou, Kuo Liu) agree. TMDB 1155234 / tt35657512, origin CN, votes 79, popularity 2.618. 3 links (1080p,480p,720p; RezFlix). Persian: 'سفر بی\\u200cپایان عشق' (feed description)."
@@ -10655,6 +10654,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36732,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-07-30 Pure Scum / OMDb 2026 Pure Scum (dir Gideon Aroni) agree. TMDB 1453343 / tt32677155, origin AU, votes 1, popularity 1.2383. 3 links (1080p,480p,720p; RezFlix). Persian: 'آشغال\\u200cهای واقعی' (feed description)."
+  },
+  {
+   "title": "Silent Night",
+   "tmdb": 305245,
+   "imdb": "tt38961437",
+   "year": 2026,
+   "num": 15867,
+   "links": 18,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36715,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-13 Silent Night / OMDb 2026– Wsrod nocnej ciszy (dir N/A) agree. TMDB 305245 / tt38961437, origin PL, votes 25, popularity 16.2057. 18 links (1080p,480p,720p; RezFlix). Persian: 'در سکوت شب' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10916,7 +10926,8 @@
   "movie:39102",
   "movie:1315994",
   "movie:1272405",
-  "movie:1453343"
+  "movie:1453343",
+  "tv:300398"
  ],
  "queued_titles": [
   {
@@ -13397,6 +13408,67 @@
     "1080p": 5,
     "480p": 3,
     "720p": 5
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 12564,
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "imdb": "tt32558705",
+   "links_before": 5,
+   "links_after": 7,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15490,
+   "title": "The Murder of JonBenet Ramsey",
+   "imdb": "tt31614143",
+   "links_before": 42,
+   "links_after": 48,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15513,
+   "title": "Bad Day",
+   "imdb": "tt37593192",
+   "links_before": 16,
+   "links_after": 21,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15521,
+   "title": "Death Before Dawn",
+   "imdb": "tt42690877",
+   "links_before": 5,
+   "links_after": 8,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15836,
+   "title": "Endless Journey of Love",
+   "imdb": "tt35657512",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 8,
+    "480p": 6,
+    "720p": 8,
+    "CAM 1080p": -1,
+    "CAM 720p": -1,
+    "Cam 1080p": -1
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
