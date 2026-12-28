@@ -2,20 +2,20 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15867,
- "live_base_head": "2f27c957c50cb346239720391026b0b23f095e3b (run 20261228T172452Z, rebased over deadhost 2f27c957)",
- "generated": "2026-12-28 (RezFlix run 20261228T172452Z - 0 new RZ titles; 1 completion #13430 Monogatari +54 SoftSub S03 links; drift repairs 1)",
+ "end_num": 15871,
+ "live_base_head": "1a497fe6c1d0449507510289e4323883e5521962 (run 20261228T210401Z)",
+ "generated": "2026-12-29 (RezFlix run 20261228T210401Z - 3 new RZ titles (#15869,#15870,#15871, 133 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 5)",
  "counts": {
-  "total_titles": 959,
+  "total_titles": 962,
   "movies": 277,
-  "series": 682,
-  "total_links": 52288,
+  "series": 685,
+  "total_links": 52444,
   "by_year": {
    "2024": 12,
    "2026": 184,
    "2023": 16,
    "2025": 41,
-   "2014": 4,
+   "2014": 7,
    "1955": 2,
    "1960": 3,
    "1962": 1,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5822,
+   "1080p": 5861,
    "1080p x265": 1,
    "2160p": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 17083,
+   "480p": 17117,
    "540p": 304,
    "544p": 140,
    "576p": 181,
-   "720p": 24185,
+   "720p": 24268,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -7878,7 +7878,7 @@
    "imdb": "tt36475261",
    "year": 2026,
    "num": 15151,
-   "links": 60,
+   "links": 65,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 1080p 10bit x265,WEB-DL 480p,WEB-DL 720p,WEB-DL 720p 10bit x265",
    "rezflix_id": 36303,
    "identity_note": "Check-script resolved: TMDB 288672 / tt36475261, feed 2026, TMDB 2026, OMDb 2026. date 2026-12-03; origin ['GB']; popularity 10.6448, votes 1; TMDB title 'Pride and Prejudice'. No Persian name and no sizes (feed description not fetched) — rows carry size_text '' / size_bytes None. 3 RezFlix links + 1 teaser."
@@ -9550,7 +9550,7 @@
    "imdb": "tt39749939",
    "year": 2026,
    "num": 15591,
-   "links": 30,
+   "links": 36,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 480p,WEB-DL 720p",
    "rezflix_id": 36496,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-03 Empress of Flames / OMDb 2026– Empress of Flames (dir N/A) all agree. TMDB 334379 / tt39749939, released 2026-12-03, origin TH, vote_count 6, popularity 12.0272. 6 links (1080p,480p,720p; Film2Media). Persian name in the feed description: 'ملکه\\u200cی شعله\\u200cها' (search row only)."
@@ -10067,7 +10067,7 @@
    "imdb": null,
    "year": 2026,
    "num": 15739,
-   "links": 7,
+   "links": 15,
    "quality": "720p",
    "rezflix_id": 36598,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-02-18 Fog Island / OMDb None None (dir None) agree. TMDB 314098 / None, origin SA (TMDB SA; feed+Arabic press: AE — identity unaffected), votes 1, popularity 0.8387. 7 links (720p; 9Movie). Persian: 'جزیره مه' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
@@ -10562,7 +10562,7 @@
    "imdb": "tt33298638",
    "year": 2025,
    "num": 15843,
-   "links": 28,
+   "links": 32,
    "quality": "1080p,720p",
    "rezflix_id": 36674,
    "identity_note": "Identity verified: feed 2025 / TMDB 2025-04-18 Art of Seduction / OMDb 2025–2026 Iskusstvo soblazna (dir N/A) agree. TMDB 289229 / tt33298638, origin RU, votes 1, popularity 2.4063. 28 links (1080p,720p; RezFlix). Persian: 'هنر اغواگری' (feed description)."
@@ -10665,6 +10665,39 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36715,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-11-13 Silent Night / OMDb 2026– Wsrod nocnej ciszy (dir N/A) agree. TMDB 305245 / tt38961437, origin PL, votes 25, popularity 16.2057. 18 links (1080p,480p,720p; RezFlix). Persian: 'در سکوت شب' (feed description)."
+  },
+  {
+   "title": "Terra Formars",
+   "tmdb": 61398,
+   "imdb": "tt3894916",
+   "year": 2014,
+   "num": 15869,
+   "links": 39,
+   "quality": "1080p,720p",
+   "rezflix_id": 36708,
+   "identity_note": "Identity verified: feed 2014 / TMDB 2014-09-26 Terra Formars / OMDb 2014–2016 Terra Formars (dir N/A) agree. TMDB 61398 / tt3894916, origin JP, votes 221, popularity 25.1221. 39 links (1080p,720p; RezFlix). Persian: 'ترا فورمارس' (feed description)."
+  },
+  {
+   "title": "Tonari no Seki-kun: The Master of Killing Time",
+   "tmdb": 70036,
+   "imdb": "tt3296884",
+   "year": 2014,
+   "num": 15870,
+   "links": 62,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36709,
+   "identity_note": "Identity verified: feed 2014 / TMDB 2014-01-06 Tonari no Seki-kun: The Master of Killing Time / OMDb 2014 Tonari no Seki-kun: The Master of Killing Time (dir N/A) agree. TMDB 70036 / tt3296884, origin JP, votes 75, popularity 20.2181. 62 links (1080p,480p,720p; RezFlix). Persian: 'همسایه من سکی استاد کشتن زمان' (feed description)."
+  },
+  {
+   "title": "Chaika The Coffin Princess",
+   "tmdb": 60825,
+   "imdb": "tt3517016",
+   "year": 2014,
+   "num": 15871,
+   "links": 32,
+   "quality": "480p,720p",
+   "rezflix_id": 36710,
+   "identity_note": "Identity verified: feed 2014 / TMDB 2014-04-09 Chaika - The Coffin Princess / OMDb 2014–2015 Chaika: The Coffin Princess (dir N/A) agree. TMDB 60825 / tt3517016, origin JP, votes 61, popularity 17.7125. 32 links (480p,720p; RezFlix). Persian: 'چایکا: شاهزاده تابوتی' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -13483,6 +13516,55 @@
     "720p": 26
    },
    "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15151,
+   "title": "Pride and Prejudice",
+   "imdb": "tt36475261",
+   "links_before": 60,
+   "links_after": 65,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15591,
+   "title": "Empress of Flames",
+   "imdb": "tt39749939",
+   "links_before": 30,
+   "links_after": 36,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15739,
+   "title": "Fog Island",
+   "imdb": null,
+   "links_before": 7,
+   "links_after": 15,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15843,
+   "title": "Iskusstvo soblazna",
+   "imdb": "tt33298638",
+   "links_before": 28,
+   "links_after": 32,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 6,
+    "480p": 3,
+    "720p": 14
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
   }
  ],
  "sources_check_2026_12_04_1526": {
