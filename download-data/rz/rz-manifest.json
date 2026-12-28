@@ -3,13 +3,13 @@
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
  "end_num": 15856,
- "live_base_head": "623b466aefcde475a67c8640d76bd419aab47b10 (run 20261227T215808Z)",
- "generated": "2026-12-28 (RezFlix run 20261227T215808Z - 3 new RZ titles (#15854,#15855,#15856, 8 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 7)",
+ "live_base_head": "38753f73dbfc5c92aa137da1410dbadd1a721cef (run 20261228T071307Z)",
+ "generated": "2026-12-28 (RezFlix run 20261228T071307Z - 0 new RZ titles (, 0 links); 1 completions (+2, CAM removed 0); trailers below; drift repairs 3)",
  "counts": {
   "total_titles": 958,
   "movies": 277,
   "series": 681,
-  "total_links": 52184,
+  "total_links": 52197,
   "by_year": {
    "2024": 12,
    "2026": 183,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 5775,
+   "1080p": 5780,
    "1080p x265": 1,
    "2160p": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 17068,
+   "480p": 17071,
    "540p": 304,
    "544p": 140,
    "576p": 181,
-   "720p": 24140,
+   "720p": 24145,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -7879,7 +7879,7 @@
    "imdb": "tt36475261",
    "year": 2026,
    "num": 15151,
-   "links": 50,
+   "links": 60,
    "quality": "1080p,480p,720p,WEB-DL 1080p,WEB-DL 1080p 10bit x265,WEB-DL 480p,WEB-DL 720p,WEB-DL 720p 10bit x265",
    "rezflix_id": 36303,
    "identity_note": "Check-script resolved: TMDB 288672 / tt36475261, feed 2026, TMDB 2026, OMDb 2026. date 2026-12-03; origin ['GB']; popularity 10.6448, votes 1; TMDB title 'Pride and Prejudice'. No Persian name and no sizes (feed description not fetched) — rows carry size_text '' / size_bytes None. 3 RezFlix links + 1 teaser."
@@ -8407,7 +8407,7 @@
    "imdb": "tt47963072",
    "year": 2026,
    "num": 15402,
-   "links": 29,
+   "links": 32,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36328,
    "identity_note": "AGENT-CORRECTED identity: check script picked TMDB 314647 / tt42498501 — the WRONG work (Japanese GIFT, 2026-04-12, astrophysicist + wheelchair rugby, OMDb Country Japan). Correct work is the KOREAN series TMDB 302987 / tt47963072: ko, KR, first_air_date 2026-12-05, tvN, 12 eps, overview identical to the feed synopsis (baseball coach, Kim Woo Bin, directors Kim Kyu Tae / Ham Seung Hun). IMDb tt47963072 from Wikipedia's 'Gift at IMDb' external link, VERIFIED via OMDb (Title Gift, Year 2026-, Country South Korea, Language Korean, Genre Drama/Fantasy/Sport, Plot verbatim = TMDB overview, Actors Kim Woo-bin/Seo Eun-su/Seo Hyun-woo, Type series). TMDB external_ids for 302987 returns imdb_id null (TMDB lag for a title premiered today) — code is sourced + OMDb-confirmed, not fabricated. First aired TODAY 2026-12-05; origin KR; popularity 5.41, votes 0. 2 NoSub links S01E01 480/720 (BaroMovie); 1 teaser. Persian name موهبت. Persian name موهبت (feed description «نام پارسی»)."
@@ -13366,6 +13366,37 @@
     "1080p": 6,
     "480p": 4,
     "720p": 8
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15151,
+   "title": "Pride and Prejudice",
+   "imdb": "tt36475261",
+   "links_before": 50,
+   "links_after": 60,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15402,
+   "title": "Gift",
+   "imdb": "tt47963072",
+   "links_before": 29,
+   "links_after": 32,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 5,
+    "480p": 3,
+    "720p": 5
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
