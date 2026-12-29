@@ -2252,6 +2252,82 @@
   "tier": 1,
   "verified_at": "2026-12-29T06:52:26Z"
  },
+ "https://bvxbbajdhgxd9g87jwb463wx.abrtech.top/yA3f/Series/Chicago.Fire/Chicago.Fire.S14E18.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 60600,
+  "cues": 720,
+  "display_name": "Chicago.Fire.S14E18.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "1453c0a2184f11b8e2dcff7a43898914",
+  "probe": {
+   "duration": 2525.566,
+   "streams": [
+    {
+     "codec": "hevc",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Chicago.Fire.S14E18.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/Chicago.Fire.S14E18.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-29T12:32:39Z"
+ },
+ "https://bvxbbajdhgxd9g87jwb463wx.abrtech.top/yA3f/Series/Chicago.Fire/Chicago.Fire.S14E21.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 63681,
+  "cues": 769,
+  "display_name": "Chicago.Fire.S14E21.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "f38fb9affe28a0b9b78ba3ae8d254eec",
+  "probe": {
+   "duration": 2523.219,
+   "streams": [
+    {
+     "codec": "hevc",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "Chicago.Fire.S14E21.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/Chicago.Fire.S14E21.720p.10bit.WEB-DL.x265.PSA.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-29T12:32:39Z"
+ },
  "https://dl.moviezland.ir/animations/5-1400/Tad.and.the.Magic.Lamp.2026.480p.Sub.Farsi.mkv": {
   "aggregator_src": null,
   "bytes": 173063,

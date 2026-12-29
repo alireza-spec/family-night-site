@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 325362,
+ "joined": 325370,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1089,
  "mp4_total": 10727,
@@ -79,12 +79,12 @@
    "play_entries": 14483
   },
   {
-   "bytes": 9109352,
+   "bytes": 9110776,
    "entries": 168,
    "file": "play-index-part-9.json",
    "part": 9,
-   "md5": "1209f7e32c908d5c1bbcb7d89f4e7be3",
-   "play_entries": 14233
+   "md5": "7f4d58f8c712962df02fb11202ff9f20",
+   "play_entries": 14236
   },
   {
    "bytes": 8770104,
@@ -135,20 +135,20 @@
    "play_entries": 14022
   },
   {
-   "bytes": 8536952,
+   "bytes": 8537590,
    "entries": 738,
    "file": "play-index-part-16.json",
    "part": 16,
-   "md5": "7ea8497a32cc5292b430750187b11fec",
+   "md5": "1bcae7e66cb3c5f2f043cdd177dcdc79",
    "play_entries": 16394
   },
   {
-   "bytes": 5934993,
-   "entries": 227,
+   "bytes": 5937871,
+   "entries": 228,
    "file": "play-index-part-17.json",
    "part": 17,
-   "md5": "b38fc41791dd355e10506ea28b47e0ea",
-   "play_entries": 13822
+   "md5": "b1648ff0d97afb687727986509958577",
+   "play_entries": 13827
   },
   {
    "bytes": 91209,
@@ -165,12 +165,12 @@
    "play_entries": 2791
   },
   {
-   "bytes": 13445368,
+   "bytes": 13448027,
    "entries": 1729,
    "file": "dn/play-index-dn.json",
    "part": "dn",
-   "md5": "158f4c9684b8aade2b34e84ff21d1151",
-   "play_entries": 32343
+   "md5": "43d5221fdc03fc08a28b5c12e3d9b1c0",
+   "play_entries": 32347
   },
   {
    "bytes": 412388,
@@ -209,11 +209,11 @@
    "part": "fh"
   },
   {
-   "bytes": 21934380,
+   "bytes": 21935436,
    "entries": 960,
    "file": "rz/play-index-rz.json",
    "part": "rz",
-   "md5": "a43991a6be9ab252e8904d33981f002e",
+   "md5": "d406cac7953892f6160273fe52624f21",
    "play_entries": 52439
   },
   {
@@ -233,7 +233,7 @@
    "play_entries": 0
   }
  ],
- "total_entries": 15372,
- "total_play_entries": 331490,
+ "total_entries": 15373,
+ "total_play_entries": 331498,
  "unjoined": 3823
 }
