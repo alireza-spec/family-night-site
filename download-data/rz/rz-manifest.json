@@ -3,13 +3,13 @@
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
  "end_num": 15886,
- "live_base_head": "d3867b36235300d048165281c84873225227ff59 (run 20261229T180542Z)",
- "generated": "2026-12-29 (RezFlix run 20261229T180542Z - 1 new RZ titles (#15886, 8 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
+ "live_base_head": "c90fe7e2f3030856d088d455e33a68b36d403b5f (run 20261229T135711Z)",
+ "generated": "2026-12-29 (RezFlix run 20261229T135711Z - 0 new RZ titles (, 0 links); 1 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
  "counts": {
   "total_titles": 965,
   "movies": 277,
   "series": 688,
-  "total_links": 52945,
+  "total_links": 53082,
   "by_year": {
    "2024": 12,
    "2026": 185,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 6005,
+   "1080p": 6051,
    "1080p x265": 1,
    "2160p": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 17296,
+   "480p": 17341,
    "540p": 304,
    "544p": 140,
    "576p": 181,
-   "720p": 24446,
+   "720p": 24492,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -10485,7 +10485,7 @@
    "imdb": "tt37118301",
    "year": 2026,
    "num": 15829,
-   "links": 3,
+   "links": 5,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36684,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-10-14 Minotaur / OMDb 2026 Minotaur (dir Andrey Zvyagintsev) agree. TMDB 848700 / tt37118301, origin FR, votes 81, popularity 9.7946. 3 links (1080p,480p,720p; RezFlix). Persian: 'مینوتور' (feed description)."
@@ -10716,7 +10716,7 @@
    "imdb": "tt3604232",
    "year": 2014,
    "num": 15883,
-   "links": 77,
+   "links": 212,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36712,
    "identity_note": "Identity verified: feed 2014 / TMDB 2015-03-14 Transformers: Robots In Disguise / OMDb 2014–2020 Transformers: Robots in Disguise (dir N/A) agree. TMDB 63090 / tt3604232, origin US, votes 61, popularity 15.7108. 77 links (1080p,480p,720p; RezFlix). Persian: 'تبدیل\\u200cشوندگان ربات\\u200cهای مبدل' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
@@ -10997,7 +10997,8 @@
   "movie:1785611",
   "movie:39101",
   "movie:75821",
-  "tv:282894"
+  "tv:282894",
+  "tv:289729"
  ],
  "queued_titles": [
   {
@@ -13631,6 +13632,37 @@
     "1080p": 2,
     "480p": 2,
     "720p": 2
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15829,
+   "title": "Minotaur",
+   "imdb": "tt37118301",
+   "links_before": 3,
+   "links_after": 5,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15883,
+   "title": "Transformers Robots in Disguise",
+   "imdb": "tt3604232",
+   "links_before": 77,
+   "links_after": 212,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 46,
+    "480p": 45,
+    "720p": 46
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
