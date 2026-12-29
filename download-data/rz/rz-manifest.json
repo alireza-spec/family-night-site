@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15883,
- "live_base_head": "64a2183bd683afbc2516049084d388a750d4f964 (run 20261229T135711Z)",
- "generated": "2026-12-29 (RezFlix run 20261229T135711Z - 2 new RZ titles (#15882,#15883, 487 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15886,
+ "live_base_head": "d3867b36235300d048165281c84873225227ff59 (run 20261229T180542Z)",
+ "generated": "2026-12-29 (RezFlix run 20261229T180542Z - 1 new RZ titles (#15886, 8 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
  "counts": {
-  "total_titles": 964,
+  "total_titles": 965,
   "movies": 277,
-  "series": 687,
-  "total_links": 52931,
+  "series": 688,
+  "total_links": 52945,
   "by_year": {
    "2024": 12,
-   "2026": 184,
+   "2026": 185,
    "2023": 16,
    "2025": 41,
    "2014": 9,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 6003,
+   "1080p": 6005,
    "1080p x265": 1,
    "2160p": 1,
    "240p": 104,
    "360p": 9,
-   "480p": 17290,
+   "480p": 17296,
    "540p": 304,
    "544p": 140,
    "576p": 181,
-   "720p": 24440,
+   "720p": 24446,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -9440,7 +9440,7 @@
    "imdb": "tt53142050",
    "year": 2026,
    "num": 15578,
-   "links": 3,
+   "links": 6,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36483,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026-12-09 Sing: Holiday Dance-Off / OMDb 2026 Sing: Holiday Dance-Off (dir Garth Jennings) all agree. TMDB 1866031 / tt53142050, released 2026-12-09, origin US, vote_count 11, popularity 9.8491. 3 links (1080p,480p,720p; RezFlix). Persian name in the feed description: 'رقابت رقص تعطیلات با آواز' (search row only)."
@@ -10639,7 +10639,7 @@
    "imdb": "tt32080771",
    "year": 2026,
    "num": 15855,
-   "links": 3,
+   "links": 6,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36731,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-02-06 Kung Fu / OMDb 2026 Kung Fu (dir Giddens Ko) agree. TMDB 1272405 / tt32080771, origin TW, votes 12, popularity 20.7388. 3 links (1080p,480p,720p; RezFlix). Persian: 'کونگ\\u200cفو' (feed description)."
@@ -10720,6 +10720,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36712,
    "identity_note": "Identity verified: feed 2014 / TMDB 2015-03-14 Transformers: Robots In Disguise / OMDb 2014–2020 Transformers: Robots in Disguise (dir N/A) agree. TMDB 63090 / tt3604232, origin US, votes 61, popularity 15.7108. 77 links (1080p,480p,720p; RezFlix). Persian: 'تبدیل\\u200cشوندگان ربات\\u200cهای مبدل' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Soldiers of Glory",
+   "tmdb": 282894,
+   "imdb": null,
+   "year": 2026,
+   "num": 15886,
+   "links": 8,
+   "quality": "480p,720p",
+   "rezflix_id": 36758,
+   "identity_note": "TMDB-only no-IMDb (Alireza approved 2026-12-29 21:34 Tehran; never fabricate code/score): feed %(fy)s / TMDB %(rd)s %(tn)s. TMDB 282894 / None, origin CN, votes 0, popularity 2.0082. 8 links (480p,720p; Simba). Persian: 'سربازان افتخار' (feed description, verified)."
   }
  ],
  "trailer_keys_added": [
@@ -10985,7 +10996,8 @@
   "tv:300398",
   "movie:1785611",
   "movie:39101",
-  "movie:75821"
+  "movie:75821",
+  "tv:282894"
  ],
  "queued_titles": [
   {
@@ -13588,6 +13600,37 @@
     "1080p": 6,
     "480p": 3,
     "720p": 14
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15578,
+   "title": "Sing Holiday Dance Off",
+   "imdb": "tt53142050",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15855,
+   "title": "Kung Fu",
+   "imdb": "tt32080771",
+   "links_before": 3,
+   "links_after": 6,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 2,
+    "480p": 2,
+    "720p": 2
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
