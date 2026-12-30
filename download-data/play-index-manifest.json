@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 326068,
+ "joined": 326079,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1089,
  "mp4_total": 10727,
@@ -39,20 +39,20 @@
    "play_entries": 12731
   },
   {
-   "bytes": 10009976,
+   "bytes": 10010842,
    "entries": 1595,
    "file": "play-index-part-4.json",
    "part": 4,
-   "md5": "22731c789d3cd0a0190a8df35f33876d",
-   "play_entries": 15937
+   "md5": "455f6aebefa53949e5702e060f89be96",
+   "play_entries": 15939
   },
   {
-   "bytes": 10346050,
+   "bytes": 10346493,
    "entries": 128,
    "file": "play-index-part-5.json",
    "part": 5,
-   "md5": "bbd7d4fbb02e950b35d89b779f2aad74",
-   "play_entries": 17462
+   "md5": "039d8b070eda7e95760c80da1c9f227e",
+   "play_entries": 17463
   },
   {
    "bytes": 8352109,
@@ -135,20 +135,20 @@
    "play_entries": 14040
   },
   {
-   "bytes": 8543796,
+   "bytes": 8546558,
    "entries": 738,
    "file": "play-index-part-16.json",
    "part": 16,
-   "md5": "a753639118894e41211cc3676f6bea0b",
-   "play_entries": 16403
+   "md5": "62975c5d33ceb94bf1f43ec6bed6a3db",
+   "play_entries": 16409
   },
   {
-   "bytes": 6008785,
+   "bytes": 6009663,
    "entries": 239,
    "file": "play-index-part-17.json",
    "part": 17,
-   "md5": "031509f0fa89252519dc5e56d4748ac5",
-   "play_entries": 13972
+   "md5": "42a875cf3003a043af4be7379031d3d9",
+   "play_entries": 13974
   },
   {
    "bytes": 91209,
@@ -181,12 +181,12 @@
    "play_entries": 881
   },
   {
-   "bytes": 1836643,
+   "bytes": 1840536,
    "entries": 86,
    "file": "sm/play-index-sm.json",
    "part": "sm",
-   "md5": "2799dc29d87a4b5ecf72215906df7fd0",
-   "play_entries": 4379
+   "md5": "a768d22acbf7cbd52c10de92b142be8c",
+   "play_entries": 4387
   },
   {
    "bytes": 659586,
@@ -234,6 +234,6 @@
   }
  ],
  "total_entries": 15384,
- "total_play_entries": 332196,
+ "total_play_entries": 332207,
  "unjoined": 3823
 }
