@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15900,
- "live_base_head": "44cd5ff8f696837a493e5630104ac9ae7506acaa (run 20261230T205656Z)",
- "generated": "2026-12-31 (RezFlix run 20261230T205656Z - 4 new RZ titles (#15897,#15898,#15899,#15900, 11 links); 1 completions (+0, CAM removed 0); trailers below; drift repairs 5)",
+ "end_num": 15906,
+ "live_base_head": "e733638134dcf1f14ad4d613b5ee68faa3242e7c (run 20261230T215718Z)",
+ "generated": "2026-12-31 (RezFlix run 20261230T215718Z - 1 new RZ titles (#15906, 3 links); 2 completions (+3, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 969,
-  "movies": 281,
+  "total_titles": 970,
+  "movies": 282,
   "series": 688,
-  "total_links": 53113,
+  "total_links": 53116,
   "by_year": {
    "2024": 12,
-   "2026": 186,
+   "2026": 187,
    "2023": 16,
    "2025": 43,
    "2014": 9,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 6058,
+   "1080p": 6059,
    "1080p x265": 1,
    "2160p": 3,
    "240p": 104,
    "360p": 9,
-   "480p": 17349,
+   "480p": 17350,
    "540p": 304,
    "544p": 140,
    "576p": 181,
-   "720p": 24506,
+   "720p": 24507,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -10775,6 +10775,17 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36779,
    "identity_note": "Identity verified: feed 2025 / TMDB 2026-10-02 Bird in Hand / OMDb 2025 Bird in Hand (dir Melody C. Roscher) agree. TMDB 1453227 / tt36298555, origin US, votes 1, popularity 1.653. 3 links (1080p,480p,720p; RezFlix). Persian: 'پرنده\\u200cای در دست' (feed description)."
+  },
+  {
+   "title": "Abel",
+   "tmdb": 1291649,
+   "imdb": "tt33290598",
+   "year": 2026,
+   "num": 15906,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36771,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-01-14 Abel / OMDb 2024 Abel (dir Elzat Eskendir) agree. TMDB 1291649 / tt33290598, origin KZ, votes 1, popularity 0.6735. 3 links (1080p,480p,720p; RezFlix). Persian: 'هابیل' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -11047,7 +11058,13 @@
   "movie:1410399",
   "movie:1437612",
   "movie:1219529",
-  "movie:1453227"
+  "movie:1453227",
+  "movie:1308361",
+  "movie:1291649",
+  "movie:1395907",
+  "movie:1322273",
+  "movie:1315245",
+  "movie:846580"
  ],
  "queued_titles": [
   {
