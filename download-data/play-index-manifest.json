@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 326196,
+ "joined": 326502,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1089,
  "mp4_total": 10727,
@@ -71,12 +71,12 @@
    "play_entries": 14871
   },
   {
-   "bytes": 9153777,
+   "bytes": 9155041,
    "entries": 135,
    "file": "play-index-part-8.json",
    "part": 8,
-   "md5": "b53de425b9fdd88a944531eb8d315e9b",
-   "play_entries": 14483
+   "md5": "6230459d4a19e1002543ce715ff62114",
+   "play_entries": 14486
   },
   {
    "bytes": 9113945,
@@ -143,12 +143,12 @@
    "play_entries": 16409
   },
   {
-   "bytes": 6036534,
-   "entries": 244,
+   "bytes": 6174831,
+   "entries": 246,
    "file": "play-index-part-17.json",
    "part": 17,
-   "md5": "7ca236bf9de51b712607c6cdbc3cb703",
-   "play_entries": 14024
+   "md5": "fb3ee0b3c3f97e6585f098586da7ab89",
+   "play_entries": 14327
   },
   {
    "bytes": 91209,
@@ -181,12 +181,12 @@
    "play_entries": 881
   },
   {
-   "bytes": 1841932,
+   "bytes": 1844398,
    "entries": 86,
    "file": "sm/play-index-sm.json",
    "part": "sm",
-   "md5": "7e6ead07088b9b088f3cebc99e859e9e",
-   "play_entries": 4390
+   "md5": "a2ded24bf4637f2b5fcce8f070b5724f",
+   "play_entries": 4396
   },
   {
    "bytes": 659586,
@@ -209,12 +209,12 @@
    "part": "fh"
   },
   {
-   "bytes": 22252201,
+   "bytes": 22254001,
    "entries": 963,
    "file": "rz/play-index-rz.json",
    "part": "rz",
-   "md5": "468dd1c24907584da3205f11bc66aba2",
-   "play_entries": 53093
+   "md5": "60d566e1c4ce23695bc6abb66a024abc",
+   "play_entries": 53097
   },
   {
    "bytes": 113193,
@@ -233,7 +233,7 @@
    "play_entries": 0
   }
  ],
- "total_entries": 15389,
- "total_play_entries": 332324,
+ "total_entries": 15391,
+ "total_play_entries": 332630,
  "unjoined": 3823
 }
