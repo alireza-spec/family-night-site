@@ -2328,6 +2328,88 @@
   "tier": 1,
   "verified_at": "2026-12-29T12:32:39Z"
  },
+ "https://bvxbbajdhgxd9g87jwb463wx.abrtech.top/yA3f/Series/Enteghal/The.Melody.of.Love/The.Melody.of.Love.S01E31.480p.WEB-DL.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 45793,
+  "cues": 540,
+  "display_name": "The.Melody.of.Love.S01E31.480p.WEB-DL.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "2e0d5b8c9ca1c3f8f4b5a42f2ffce126",
+  "probe": {
+   "duration": 2820.523,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": null,
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "The.Melody.of.Love.S01E31.480p.WEB-DL.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/The.Melody.of.Love.S01E31.480p.WEB-DL.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-30T18:44:03Z"
+ },
+ "https://bvxbbajdhgxd9g87jwb463wx.abrtech.top/yA3f/Series/The.Cage/The.Cage.S01E01.Dual-Audio.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 68726,
+  "cues": 749,
+  "display_name": "The.Cage.S01E01.Dual-Audio.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "5ce3660e2dc6a172548cf0d292568ccb",
+  "probe": {
+   "duration": 2562.36,
+   "streams": [
+    {
+     "codec": "hevc",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "fre",
+     "type": "audio"
+    },
+    {
+     "codec": "aac",
+     "index": 2,
+     "lang": "eng",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 3,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "The.Cage.S01E01.Dual-Audio.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/The.Cage.S01E01.Dual-Audio.720p.10bit.WEB-DL.2CH.x265.HEVC-PSA.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-30T18:59:41Z"
+ },
  "https://dl.moviezland.ir/animations/5-1400/Tad.and.the.Magic.Lamp.2026.480p.Sub.Farsi.mkv": {
   "aggregator_src": null,
   "bytes": 173063,

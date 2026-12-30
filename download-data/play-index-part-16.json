@@ -76004,7 +76004,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -76018,7 +76019,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -76032,7 +76034,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -76046,7 +76049,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -76060,7 +76064,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -76074,7 +76079,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -76088,7 +76094,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -76102,7 +76109,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -76116,7 +76124,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -76130,7 +76139,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -76144,7 +76154,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -76158,7 +76169,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -147725,7 +147737,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": null,
-    "size_text": "1.9 GB"
+    "size_text": "1.9 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -147739,7 +147752,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": 981467136,
-    "size_text": "936 MB"
+    "size_text": "936 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -147753,7 +147767,8 @@
     "quality_label": "480p",
     "season": null,
     "size_bytes": 523239424,
-    "size_text": "499 MB"
+    "size_text": "499 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -148004,7 +148019,8 @@
     "quality_label": "1080p",
     "season": null,
     "size_bytes": null,
-    "size_text": "2.25 GB"
+    "size_text": "2.25 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "RezFlix",
@@ -148018,7 +148034,8 @@
     "quality_label": "720p",
     "season": null,
     "size_bytes": null,
-    "size_text": "1 GB"
+    "size_text": "1 GB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "RezFlix",
@@ -148032,7 +148049,8 @@
     "quality_label": "480p",
     "season": null,
     "size_bytes": 536870912,
-    "size_text": "512 MB"
+    "size_text": "512 MB",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Film2Media",
@@ -155284,21 +155302,24 @@
     "quality_label": "web-dl 1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "queued"
    },
    {
     "encoder": "Film2Media",
     "episode": 31,
     "group": "SoftSub",
     "join_tier": 1,
-    "play_type": "hardsub",
+    "play_type": "softsub",
     "play_url": "https://bvxbbajdhgxd9g87jwb463wx.abrtech.top/yA3f/Series/Enteghal/The.Melody.of.Love/The.Melody.of.Love.S01E31.480p.WEB-DL.Farsi.Sub.Film2Media.mkv?v=622731266876",
     "playit_url": null,
     "quality": "WEB-DL 480p",
     "quality_label": "web-dl 480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "wired",
+    "sub_url": "/download-data/subs/The.Melody.of.Love.S01E31.480p.WEB-DL.Farsi.Sub.Film2Media.srt"
    },
    {
     "encoder": "Film2Media",
@@ -155312,7 +155333,8 @@
     "quality_label": "web-dl 720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "queued"
    },
    {
     "encoder": "BaroMoviz",
@@ -157160,7 +157182,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "ValaMovie",
@@ -157174,7 +157197,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "ValaMovie",
@@ -157188,7 +157212,8 @@
     "quality_label": "1080p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "ValaMovie",
@@ -214909,7 +214934,7 @@
     "size_text": "",
     "join_tier": 1,
     "sub_url": "/download-data/subs/DreamQuil.2026.2026.1080p.WEB-DL.6CH.YIFY.Farsi.Sub.Film2Media.srt",
-    "sub_status": "wired"
+    "sub_status": "unverified"
    },
    {
     "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/DreamQuil.2026/SUB/DreamQuil.2026.1080p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv?v=303355724514",
@@ -214941,7 +214966,7 @@
     "size_text": "",
     "join_tier": 1,
     "sub_url": "/download-data/subs/DreamQuil.2026.2026.720p.WEB-DL.YIFY.Farsi.Sub.Film2Media.srt",
-    "sub_status": "wired"
+    "sub_status": "unverified"
    },
    {
     "play_url": "https://bnrhd3fvb374s4bkwzxm54xf.abrtech.top/pnot/Movie/2026/DreamQuil.2026/SUB/DreamQuil.2026.720p.10bit.WEB-DL.6CH.x265.PSA.Farsi.Sub.Film2Media.mkv?v=683292579552",
@@ -242220,7 +242245,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -242234,7 +242260,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -242248,7 +242275,8 @@
     "quality_label": "720p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    },
    {
     "encoder": "Simba",
@@ -242262,7 +242290,8 @@
     "quality_label": "480p",
     "season": 1,
     "size_bytes": null,
-    "size_text": ""
+    "size_text": "",
+    "sub_status": "unverified"
    }
   ],
   "title": "Accidentally Come Back",
