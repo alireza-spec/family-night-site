@@ -2,19 +2,19 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15886,
- "live_base_head": "c90fe7e2f3030856d088d455e33a68b36d403b5f (run 20261229T135711Z)",
- "generated": "2026-12-29 (RezFlix run 20261229T135711Z - 0 new RZ titles (, 0 links); 1 completions (+0, CAM removed 0); trailers below; drift repairs 3)",
+ "end_num": 15900,
+ "live_base_head": "44cd5ff8f696837a493e5630104ac9ae7506acaa (run 20261230T205656Z)",
+ "generated": "2026-12-31 (RezFlix run 20261230T205656Z - 4 new RZ titles (#15897,#15898,#15899,#15900, 11 links); 1 completions (+0, CAM removed 0); trailers below; drift repairs 5)",
  "counts": {
-  "total_titles": 965,
-  "movies": 277,
+  "total_titles": 969,
+  "movies": 281,
   "series": 688,
-  "total_links": 53082,
+  "total_links": 53113,
   "by_year": {
    "2024": 12,
-   "2026": 185,
+   "2026": 186,
    "2023": 16,
-   "2025": 41,
+   "2025": 43,
    "2014": 9,
    "1955": 2,
    "1960": 3,
@@ -34,7 +34,7 @@
    "1978": 4,
    "1979": 3,
    "2015": 11,
-   "1980": 2,
+   "1980": 3,
    "1981": 6,
    "1982": 7,
    "1983": 8,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 6051,
+   "1080p": 6058,
    "1080p x265": 1,
-   "2160p": 1,
+   "2160p": 3,
    "240p": 104,
    "360p": 9,
-   "480p": 17341,
+   "480p": 17349,
    "540p": 304,
    "544p": 140,
    "576p": 181,
-   "720p": 24492,
+   "720p": 24506,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -167,7 +167,7 @@
    "imdb": "tt32558705",
    "year": 2026,
    "num": 12564,
-   "links": 7,
+   "links": 17,
    "quality": "CAM 1080p,CAM 720p,Cam 1080p",
    "rezflix_id": null,
    "identity_note": "Pre-existing live rz title (in play-index before this batch)."
@@ -7779,7 +7779,7 @@
    "imdb": "tt45737169",
    "year": 2026,
    "num": 15068,
-   "links": 20,
+   "links": 22,
    "quality": "1080p,480p,540p,720p",
    "rezflix_id": 36279,
    "identity_note": "Check-script resolved: TMDB 340591 / tt45737169, years feed 2026 / TMDB 2026, OMDb SILENT — user-approved merge on TMDB+IMDb agreement (Cicekci Kiz precedent; user order 2026-12-02 14:49). first_air_date 2026-12-01; origin TR; popularity 2.32, votes 0. 2 HardSub links S01E01 480/720. Sizes from the feed حجم lines (480: 604 MB, 720: 1.1 GB). No teaser. Encoder RezFlix (no encoder token in filename). Season 1 has 3 episodes (TMDB); feed carries S01E01 only. Persian name تابستان بی‌ آب (feed description «نام پارسی»)."
@@ -9693,7 +9693,7 @@
    "imdb": "tt36109780",
    "year": 2025,
    "num": 15620,
-   "links": 14,
+   "links": 18,
    "quality": "1080p,720p",
    "rezflix_id": 36539,
    "identity_note": "Identity verified: feed 2025 / TMDB 2025-05-07 Kız Babası / OMDb 2025– Kiz Babasi (dir N/A) agree. TMDB 290761 / tt36109780, origin TR, votes 1, popularity 5.6107. 4 links (1080p; RezFlix). Persian: 'پدر دختر' (feed description)."
@@ -10727,10 +10727,54 @@
    "imdb": null,
    "year": 2026,
    "num": 15886,
-   "links": 8,
+   "links": 12,
    "quality": "480p,720p",
    "rezflix_id": 36758,
    "identity_note": "TMDB-only no-IMDb (Alireza approved 2026-12-29 21:34 Tehran; never fabricate code/score): feed %(fy)s / TMDB %(rd)s %(tn)s. TMDB 282894 / None, origin CN, votes 0, popularity 2.0082. 8 links (480p,720p; Simba). Persian: 'سربازان افتخار' (feed description, verified)."
+  },
+  {
+   "title": "The Private Eyes",
+   "tmdb": 13762,
+   "imdb": "tt0081376",
+   "year": 1980,
+   "num": 15897,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36764,
+   "identity_note": "Identity verified: feed 1980 / TMDB 1980-04-17 The Private Eyes / OMDb 1980 The Private Eyes (dir Lang Elliott) agree. TMDB 13762 / tt0081376, origin US, votes 53, popularity 1.2397. 3 links (1080p,480p,720p; ZarFilm). Persian: 'چشم خصوصی' (feed description)."
+  },
+  {
+   "title": "Death Whisperer 3",
+   "tmdb": 1410399,
+   "imdb": "tt34704729",
+   "year": 2025,
+   "num": 15898,
+   "links": 2,
+   "quality": "1080p,720p",
+   "rezflix_id": 36765,
+   "identity_note": "Identity verified: feed 2025 / TMDB 2025-09-30 Death Whisperer 3 / OMDb 2025 Death Whisperer 3 (dir Thanadet Pradit, Narit Yuvaboon) agree. TMDB 1410399 / tt34704729, origin TH, votes 46, popularity 2.7299. 2 links (1080p,720p; YTS). Persian: 'نجواگر مرگ 3' (feed description)."
+  },
+  {
+   "title": "Dont Let the Sun",
+   "tmdb": 1437612,
+   "imdb": "tt14908624",
+   "year": 2026,
+   "num": 15899,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36776,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-03-19 Don't Let the Sun / OMDb 2026 Don't Let the Sun (dir Jacqueline Zünd) agree. TMDB 1437612 / tt14908624, origin IT/CH, votes 4, popularity 0.8969. 3 links (1080p,480p,720p; RezFlix). Persian: 'نگذار خورشید غروب کند' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Bird in Hand",
+   "tmdb": 1453227,
+   "imdb": "tt36298555",
+   "year": 2025,
+   "num": 15900,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36779,
+   "identity_note": "Identity verified: feed 2025 / TMDB 2026-10-02 Bird in Hand / OMDb 2025 Bird in Hand (dir Melody C. Roscher) agree. TMDB 1453227 / tt36298555, origin US, votes 1, popularity 1.653. 3 links (1080p,480p,720p; RezFlix). Persian: 'پرنده\\u200cای در دست' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -10998,7 +11042,12 @@
   "movie:39101",
   "movie:75821",
   "tv:282894",
-  "tv:289729"
+  "tv:289729",
+  "movie:13762",
+  "movie:1410399",
+  "movie:1437612",
+  "movie:1219529",
+  "movie:1453227"
  ],
  "queued_titles": [
   {
@@ -13663,6 +13712,56 @@
     "1080p": 46,
     "480p": 45,
     "720p": 46
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 12564,
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "imdb": "tt32558705",
+   "links_before": 7,
+   "links_after": 17,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15068,
+   "title": "Susuz Yaz",
+   "imdb": "tt45737169",
+   "links_before": 20,
+   "links_after": 22,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15620,
+   "title": "Kiz Babasi",
+   "imdb": "tt36109780",
+   "links_before": 14,
+   "links_after": 18,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15886,
+   "title": "Soldiers of Glory",
+   "imdb": null,
+   "links_before": 8,
+   "links_after": 12,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 3,
+    "2160p": 2,
+    "480p": 5,
+    "720p": 10
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
