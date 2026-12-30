@@ -2,7 +2,7 @@
  "description": "Split by download-archive part because the single play-index.json (118 MB) exceeds GitHub's 100 MB single-file limit.",
  "generated": "2026-11-29",
  "groups": "SoftSub = hardsub files grouped under SoftSub per the archive convention; Dubbed = dubbed; NoSub = no subtitle. Unjoined entries have play_url null and group null.",
- "joined": 326059,
+ "joined": 326064,
  "lookup": "Find the part via download-index.json (IMDb -> part) or download-title-index.json (tmdb -> part), then fetch play-index-part-<part>.json. Part 0 holds the 68 titles with no download-archive record.",
  "mp4_sized": 1089,
  "mp4_total": 10727,
@@ -15,12 +15,12 @@
    "part": 0
   },
   {
-   "bytes": 9530166,
+   "bytes": 9532879,
    "entries": 2194,
    "file": "play-index-part-1.json",
    "part": 1,
-   "md5": "2cfa28bb7d766d41d5cca5b691fa3016",
-   "play_entries": 14586
+   "md5": "74660aa0faf376d218448f74e892dcf8",
+   "play_entries": 14591
   },
   {
    "bytes": 9217162,
@@ -135,19 +135,19 @@
    "play_entries": 14040
   },
   {
-   "bytes": 8542060,
+   "bytes": 8542768,
    "entries": 738,
    "file": "play-index-part-16.json",
    "part": 16,
-   "md5": "ca465856d66580d383ecc791016712ef",
+   "md5": "0ba528edda8224e08d4e5d451ec35bbf",
    "play_entries": 16403
   },
   {
-   "bytes": 6007344,
+   "bytes": 6008112,
    "entries": 238,
    "file": "play-index-part-17.json",
    "part": 17,
-   "md5": "04b792cb0a39cc2143e997f80467603e",
+   "md5": "90cf91f9125b146a2bf4eea5baee0838",
    "play_entries": 13971
   },
   {
@@ -209,12 +209,12 @@
    "part": "fh"
   },
   {
-   "bytes": 22246437,
+   "bytes": 22247100,
    "entries": 963,
    "file": "rz/play-index-rz.json",
    "part": "rz",
-   "md5": "6d94e91aec7785667c554893a4c8a3a4",
-   "play_entries": 53085
+   "md5": "779c808a5fb5c59309a6deb6850c916d",
+   "play_entries": 53086
   },
   {
    "bytes": 113193,
@@ -234,6 +234,6 @@
   }
  ],
  "total_entries": 15383,
- "total_play_entries": 332187,
+ "total_play_entries": 332192,
  "unjoined": 3823
 }
