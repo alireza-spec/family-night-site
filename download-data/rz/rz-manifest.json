@@ -2,14 +2,14 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15926,
- "live_base_head": "0c8951a63d9d8639c1a2fd388a2f58784122a909 (run 20261231T215704Z)",
- "generated": "2027-01-01 (RezFlix run 20261231T215704Z - 2 new RZ titles (#15925,#15926, 42 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15929,
+ "live_base_head": "e1fc0a5f5f00610a5aef3fa3313fa8d5ab0d542a (run 20261231T215704Z)",
+ "generated": "2027-01-01 (RezFlix run 20261231T215704Z - 1 new RZ titles (#15929, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
  "counts": {
-  "total_titles": 974,
-  "movies": 284,
+  "total_titles": 975,
+  "movies": 285,
   "series": 690,
-  "total_links": 53173,
+  "total_links": 53176,
   "by_year": {
    "2024": 13,
    "2026": 187,
@@ -44,7 +44,7 @@
    "1987": 4,
    "1988": 4,
    "1989": 5,
-   "1990": 9,
+   "1990": 10,
    "1998": 22,
    "1991": 8,
    "1992": 7,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 6079,
+   "1080p": 6080,
    "1080p x265": 1,
    "2160p": 3,
    "240p": 104,
    "360p": 9,
-   "480p": 17365,
+   "480p": 17366,
    "540p": 305,
    "544p": 140,
    "576p": 181,
-   "720p": 24528,
+   "720p": 24529,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -10830,6 +10830,17 @@
    "quality": "1080p,720p",
    "rezflix_id": 36796,
    "identity_note": "Identity verified: feed 2023 / TMDB 2024-02-14 Alice & Jack / OMDb 2023–2024 Alice & Jack (dir N/A) agree. TMDB 232315 / tt28625003, origin US/GB, votes 25, popularity 6.6589. 12 links (1080p,720p; 9Movie). Persian: 'آلیس و جک' (feed description)."
+  },
+  {
+   "title": "Dragon Ball Z The Worlds Strongest",
+   "tmdb": 39100,
+   "imdb": "tt0142240",
+   "year": 1990,
+   "num": 15929,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36805,
+   "identity_note": "Identity verified: feed 1990 / TMDB 1990-03-10 Dragon Ball Z: The World's Strongest / OMDb 1998 Dragon Ball Z: The World's Strongest (dir Daisuke Nishio) agree. TMDB 39100 / tt0142240, origin JP, votes 572, popularity 4.8533. 3 links (1080p,480p,720p; ZarFilm). Persian: 'دراگون بال زد: قوی\\u200cترین در جهان' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -11109,7 +11120,8 @@
   "movie:1322273",
   "movie:1315245",
   "movie:846580",
-  "movie:1354845"
+  "movie:1354845",
+  "movie:39100"
  ],
  "queued_titles": [
   {
