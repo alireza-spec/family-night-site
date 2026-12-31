@@ -2,16 +2,16 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15907,
- "live_base_head": "8afec57b7c8201cd4b220056bc4db0ee66a1aff0 (run 20261230T230202Z)",
- "generated": "2026-12-31 (RezFlix run 20261230T230202Z - 1 new RZ titles (#15907, 2 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15923,
+ "live_base_head": "165e567b3dea142cf6326ab5fad0eed50ae1fa86 (run 20261231T195711Z)",
+ "generated": "2026-12-31 (RezFlix run 20261231T195711Z - 1 new RZ titles (#15923, 3 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 5)",
  "counts": {
-  "total_titles": 971,
-  "movies": 283,
+  "total_titles": 972,
+  "movies": 284,
   "series": 688,
-  "total_links": 53118,
+  "total_links": 53131,
   "by_year": {
-   "2024": 12,
+   "2024": 13,
    "2026": 187,
    "2023": 17,
    "2025": 43,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 6059,
+   "1080p": 6063,
    "1080p x265": 1,
    "2160p": 3,
    "240p": 104,
    "360p": 9,
-   "480p": 17351,
-   "540p": 304,
+   "480p": 17355,
+   "540p": 305,
    "544p": 140,
    "576p": 181,
-   "720p": 24508,
+   "720p": 24512,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -8615,7 +8615,7 @@
    "imdb": "tt38781281",
    "year": 2026,
    "num": 15427,
-   "links": 18,
+   "links": 21,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36358,
    "identity_note": "Identity verified (check script): feed 2026 / TMDB 2026 / OMDb 2026 all agree. TMDB tv 305487 / tt38781281, first aired 2026-11-13, ES origin, vote_count 6, popularity 6.5258. 6 SoftSub mkv links S01E01-E02 x 480p/720p/1080p (sizes are ranges across episodes per the feed حجم lines, so size_bytes null); 0 teasers. Persian name هزارتوی پروانه ها (feed نام پارسی سریال). Section SoftSub per the filename-primary rule (filenames carry '.SoftSub.')."
@@ -9803,7 +9803,7 @@
    "imdb": "tt29007226",
    "year": 2023,
    "num": 15644,
-   "links": 57,
+   "links": 60,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36540,
    "identity_note": "Identity verified: feed 2023 / TMDB 2023-07-19 The First Order / OMDb 2023– The First Order (dir N/A) agree. TMDB 230246 / tt29007226, origin CN, votes 8, popularity 4.5861. 51 links (1080p,480p,720p; RezFlix). Persian: 'اولین مأموریت' (feed description)."
@@ -9825,7 +9825,7 @@
    "imdb": "tt50355411",
    "year": 2026,
    "num": 15646,
-   "links": 6,
+   "links": 8,
    "quality": "1080p,480p,540p,720p",
    "rezflix_id": 36553,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-17 Sunny Days / OMDb 2026– Günesli Günler (dir N/A) agree. TMDB 345187 / tt50355411, origin TR, votes 1, popularity 1.8422. 2 links (480p,720p; RezFlix). Persian: 'روزهای آفتابی' (feed description)."
@@ -10364,7 +10364,7 @@
    "imdb": "tt40435390",
    "year": 2026,
    "num": 15796,
-   "links": 3,
+   "links": 5,
    "quality": "1080p,480p,720p",
    "rezflix_id": 36657,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-05-13 Forsaken / OMDb 2026 Forsaken (dir Vincent Garenq) agree. TMDB 1645368 / tt40435390, origin FR, votes 77, popularity 3.734. 3 links (1080p,480p,720p; RezFlix). Persian: 'رهاشده' (feed description)."
@@ -10797,6 +10797,17 @@
    "quality": "480p,720p",
    "rezflix_id": 36783,
    "identity_note": "Identity verified: feed 2023 / TMDB 2024-02-11 Miraculous World: Paris, Tales of Shadybug and Claw Noir / OMDb 2023 Miraculous World: Paris, les aventures de Toxinelle et Griffe Noire (dir Thomas Astruc) agree. TMDB 1147400 / tt29259099, origin FR, votes 554, popularity 4.1016. 2 links (480p,720p; RezFlix). Persian: 'دنیای معجزه\\u200cآسا: پاریس، ماجراهای شیدی\\u200cباگ و کلا نوآر' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "Monkey King Fight Lion Camel",
+   "tmdb": 1354845,
+   "imdb": "tt37804268",
+   "year": 2024,
+   "num": 15923,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36801,
+   "identity_note": "Identity verified: feed 2024 / TMDB 2024-09-11 Monkey King Fight Lion Camel / OMDb 2024 Monkey King Fight Lion Camel (dir Yulong Guo) agree. TMDB 1354845 / tt37804268, origin CN, votes 3, popularity 2.7259. 3 links (1080p,480p,720p; RezFlix). Persian: 'نبرد شاه میمون و شیر شتر' (feed description)."
   }
  ],
  "trailer_keys_added": [
@@ -11075,7 +11086,8 @@
   "movie:1395907",
   "movie:1322273",
   "movie:1315245",
-  "movie:846580"
+  "movie:846580",
+  "movie:1354845"
  ],
  "queued_titles": [
   {
@@ -13790,6 +13802,56 @@
     "2160p": 2,
     "480p": 5,
     "720p": 10
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15427,
+   "title": "El laberinto de las mariposas",
+   "imdb": "tt38781281",
+   "links_before": 18,
+   "links_after": 21,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15644,
+   "title": "The First Order",
+   "imdb": "tt29007226",
+   "links_before": 57,
+   "links_after": 60,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15646,
+   "title": "Gunesli Gunler",
+   "imdb": "tt50355411",
+   "links_before": 6,
+   "links_after": 8,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": 15796,
+   "title": "Forsaken",
+   "imdb": "tt40435390",
+   "links_before": 3,
+   "links_after": 5,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "1080p": 3,
+    "480p": 3,
+    "540p": 1,
+    "720p": 3
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
