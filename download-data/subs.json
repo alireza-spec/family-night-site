@@ -2410,6 +2410,120 @@
   "tier": 1,
   "verified_at": "2026-12-30T18:59:41Z"
  },
+ "https://bvxbbajdhgxd9g87jwb463wx.abrtech.top/yA3f/Series/The.Cage/The.Cage.S01E02.480p.WEB-DL.x264.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 85640,
+  "cues": 936,
+  "display_name": "The.Cage.S01E02.480p.WEB-DL.x264.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "4838f79db3f962103946c2af91574de2",
+  "probe": {
+   "duration": 3300.018,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "fre",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "The.Cage.S01E02.480p.WEB-DL.x264.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/The.Cage.S01E02.480p.WEB-DL.x264.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-31T06:41:02Z"
+ },
+ "https://bvxbbajdhgxd9g87jwb463wx.abrtech.top/yA3f/Series/The.Cage/The.Cage.S01E04.480p.WEB-DL.x264.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 51738,
+  "cues": 609,
+  "display_name": "The.Cage.S01E04.480p.WEB-DL.x264.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "77e544af48ed8568d7b409b14d4897ea",
+  "probe": {
+   "duration": 2923.972,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "fre",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "The.Cage.S01E04.480p.WEB-DL.x264.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/The.Cage.S01E04.480p.WEB-DL.x264.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-31T06:45:42Z"
+ },
+ "https://bvxbbajdhgxd9g87jwb463wx.abrtech.top/yA3f/Series/The.Cage/The.Cage.S01E05.480p.WEB-DL.x264.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 88009,
+  "cues": 1035,
+  "display_name": "The.Cage.S01E05.480p.WEB-DL.x264.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "229859d8005443a335f99e03156bb7f0",
+  "probe": {
+   "duration": 3941.679,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": "fre",
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "The.Cage.S01E05.480p.WEB-DL.x264.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/The.Cage.S01E05.480p.WEB-DL.x264.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-31T06:48:54Z"
+ },
  "https://dl.moviezland.ir/animations/5-1400/Tad.and.the.Magic.Lamp.2026.480p.Sub.Farsi.mkv": {
   "aggregator_src": null,
   "bytes": 173063,
