@@ -2524,6 +2524,44 @@
   "tier": 1,
   "verified_at": "2026-12-31T06:48:54Z"
  },
+ "https://bvxbbajdhgxd9g87jwb463wx.abrtech.top/yA3f/Series/The.Veil.Korean/The.Veil.S01E11.480p.WEB-DL.Farsi.Sub.Film2Media.mkv": {
+  "aggregator_src": null,
+  "bytes": 75550,
+  "cues": 844,
+  "display_name": "The.Veil.S01E11.480p.WEB-DL.Farsi.Sub.Film2Media",
+  "fallback": false,
+  "last_resort": false,
+  "md5": "85bfb6eb6e2d597fe9c57b3a7c89183c",
+  "probe": {
+   "duration": 4130.325,
+   "streams": [
+    {
+     "codec": "h264",
+     "index": 0,
+     "lang": null,
+     "type": "video"
+    },
+    {
+     "codec": "aac",
+     "index": 1,
+     "lang": null,
+     "type": "audio"
+    },
+    {
+     "codec": "subrip",
+     "index": 2,
+     "lang": "per",
+     "type": "subtitle"
+    }
+   ]
+  },
+  "release_match": true,
+  "source": "muxed",
+  "srt": "The.Veil.S01E11.480p.WEB-DL.Farsi.Sub.Film2Media.srt",
+  "sub_url": "/download-data/subs/The.Veil.S01E11.480p.WEB-DL.Farsi.Sub.Film2Media.srt",
+  "tier": 1,
+  "verified_at": "2026-12-31T15:53:51Z"
+ },
  "https://dl.moviezland.ir/animations/5-1400/Tad.and.the.Magic.Lamp.2026.480p.Sub.Farsi.mkv": {
   "aggregator_src": null,
   "bytes": 173063,
