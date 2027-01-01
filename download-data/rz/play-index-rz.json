@@ -734138,6 +734138,53 @@
   },
   "year": 2026
  },
+ "tt45373818": {
+  "imdb": "tt45373818",
+  "num": 15951,
+  "part": "rz",
+  "play": [
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E01",
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/tv2/Hamal/fasl1720/Hamal.E01.HardSub.720p.mp4",
+    "playit_url": null,
+    "quality": "720p",
+    "quality_label": "720p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
+   },
+   {
+    "encoder": "RezFlix",
+    "episode": "S01E01",
+    "group": "HardSub",
+    "join_tier": 1,
+    "play_type": "hardsub",
+    "play_url": "http://drive3.google.dlserver8080.info/tv2/Hamal/fasl1480/Hamal.E01.HardSub.480p.mkv",
+    "playit_url": null,
+    "quality": "480p",
+    "quality_label": "480p",
+    "season": 1,
+    "size_bytes": null,
+    "size_text": "",
+    "sub_status": "unverified"
+   }
+  ],
+  "title": "Hamal",
+  "tmdb_key": "tv:337982",
+  "type": "series",
+  "video_mp4": {
+   "is_trailer": false,
+   "size_bytes": null,
+   "size_text": "",
+   "url": null
+  },
+  "year": 2026
+ },
  "tt4556804": {
   "imdb": "tt4556804",
   "num": 15729,
