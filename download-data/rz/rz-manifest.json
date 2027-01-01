@@ -2,17 +2,17 @@
  "code": "RZ",
  "source": "RezFlix APK API http://server-win-iran.info (poster feed + seasons, static mkv, no token/expiry in file URLs)",
  "start_num": 12560,
- "end_num": 15929,
- "live_base_head": "e1fc0a5f5f00610a5aef3fa3313fa8d5ab0d542a (run 20261231T215704Z)",
- "generated": "2027-01-01 (RezFlix run 20261231T215704Z - 1 new RZ titles (#15929, 3 links); 0 completions (+0, CAM removed 0); trailers below; no manifest drift)",
+ "end_num": 15934,
+ "live_base_head": "620286eaeb7afa31c8f58e7da1451ba453c3e9e3 (run 20270101T085719Z)",
+ "generated": "2027-01-01 (RezFlix run 20270101T085719Z - 2 new RZ titles (#15933,#15934, 5 links); 0 completions (+0, CAM removed 0); trailers below; drift repairs 2)",
  "counts": {
-  "total_titles": 975,
-  "movies": 285,
+  "total_titles": 977,
+  "movies": 287,
   "series": 690,
-  "total_links": 53176,
+  "total_links": 53183,
   "by_year": {
    "2024": 13,
-   "2026": 187,
+   "2026": 189,
    "2023": 18,
    "2025": 43,
    "2014": 9,
@@ -82,16 +82,16 @@
    "1935": 2
   },
   "by_quality": {
-   "1080p": 6080,
+   "1080p": 6081,
    "1080p x265": 1,
    "2160p": 3,
    "240p": 104,
    "360p": 9,
-   "480p": 17366,
-   "540p": 305,
+   "480p": 17368,
+   "540p": 306,
    "544p": 140,
    "576p": 181,
-   "720p": 24529,
+   "720p": 24532,
    "720p x265": 1280,
    "?": 3,
    "BluRay 1080p": 1,
@@ -9825,7 +9825,7 @@
    "imdb": "tt50355411",
    "year": 2026,
    "num": 15646,
-   "links": 8,
+   "links": 10,
    "quality": "1080p,480p,540p,720p",
    "rezflix_id": 36553,
    "identity_note": "Identity verified: feed 2026 / TMDB 2026-12-17 Sunny Days / OMDb 2026– Günesli Günler (dir N/A) agree. TMDB 345187 / tt50355411, origin TR, votes 1, popularity 1.8422. 2 links (480p,720p; RezFlix). Persian: 'روزهای آفتابی' (feed description)."
@@ -10841,6 +10841,28 @@
    "quality": "1080p,480p,720p",
    "rezflix_id": 36805,
    "identity_note": "Identity verified: feed 1990 / TMDB 1990-03-10 Dragon Ball Z: The World's Strongest / OMDb 1998 Dragon Ball Z: The World's Strongest (dir Daisuke Nishio) agree. TMDB 39100 / tt0142240, origin JP, votes 572, popularity 4.8533. 3 links (1080p,480p,720p; ZarFilm). Persian: 'دراگون بال زد: قوی\\u200cترین در جهان' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
+  },
+  {
+   "title": "In the Company of Wolves An American Journey",
+   "tmdb": 1689398,
+   "imdb": "tt41602864",
+   "year": 2026,
+   "num": 15933,
+   "links": 3,
+   "quality": "1080p,480p,720p",
+   "rezflix_id": 36808,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-07-17 In the Company of Wolves: An American Journey / OMDb 2026 In the Company of Wolves: An American Journey (dir Susan Kucera) agree. TMDB 1689398 / tt41602864, origin US, votes 0, popularity 1.4916. 3 links (1080p,480p,720p; RezFlix). Persian: 'هم\\u200cنشینی با گرگ\\u200cها' (feed description)."
+  },
+  {
+   "title": "Paket Santet",
+   "tmdb": 1716222,
+   "imdb": "tt42697813",
+   "year": 2026,
+   "num": 15934,
+   "links": 2,
+   "quality": "540p,720p",
+   "rezflix_id": 36809,
+   "identity_note": "Identity verified: feed 2026 / TMDB 2026-08-27 Paket Santet / OMDb 2026 Paket Santet (dir Dinna Jasanti) agree. TMDB 1716222 / tt42697813, origin ID, votes 4, popularity 4.7735. 2 links (540p,720p; RezFlix). Persian: 'بسته\\u200cای از دوزخ' (feed Persian name was wrong/copied/mistranslated; corrected, see FA_OVERRIDE notes)."
   }
  ],
  "trailer_keys_added": [
@@ -11121,7 +11143,8 @@
   "movie:1315245",
   "movie:846580",
   "movie:1354845",
-  "movie:39100"
+  "movie:39100",
+  "movie:1689398"
  ],
  "queued_titles": [
   {
@@ -13886,6 +13909,27 @@
     "480p": 3,
     "540p": 1,
     "720p": 3
+   },
+   "note": "by_quality drifted vs live play rows; recomputed"
+  },
+  {
+   "num": 15646,
+   "title": "Gunesli Gunler",
+   "imdb": "tt50355411",
+   "links_before": 8,
+   "links_after": 10,
+   "added_quality": {},
+   "note": "encode completion added rows without updating rz-manifest; repaired from live part diff"
+  },
+  {
+   "num": null,
+   "title": "MANIFEST-COUNTS by_quality",
+   "imdb": null,
+   "links_before": null,
+   "links_after": null,
+   "added_quality": {
+    "480p": 1,
+    "720p": 1
    },
    "note": "by_quality drifted vs live play rows; recomputed"
   }
